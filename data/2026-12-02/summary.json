@@ -1,0 +1,190 @@
+{
+  "date": "2026-12-02",
+  "exit_code": 2,
+  "generated_at": "2026-12-02T07:12:11Z",
+  "monitors": {
+    "kill-trigger": {
+      "degraded": [],
+      "sources": [
+        {
+          "hits": [],
+          "id": "agt-commits",
+          "moved": false,
+          "other_new_count": 19,
+          "status": "OK"
+        },
+        {
+          "hits": [],
+          "id": "agt-releases",
+          "moved": false,
+          "other_new_count": 0,
+          "status": "OK"
+        },
+        {
+          "hits": [],
+          "id": "cf-blog",
+          "moved": false,
+          "other_new_count": 1,
+          "status": "OK"
+        },
+        {
+          "hits": [],
+          "id": "cf-changelog",
+          "moved": false,
+          "other_new_count": 8,
+          "status": "OK"
+        }
+      ],
+      "verdict": "QUIET"
+    },
+    "mcp-registry": {
+      "degraded": [],
+      "sources": [
+        {
+          "hits": [],
+          "id": "mcp-commits",
+          "moved": false,
+          "other_new_count": 5,
+          "status": "OK"
+        },
+        {
+          "changes": [],
+          "id": "mcp-pr-2133",
+          "moved": false,
+          "status": "OK"
+        },
+        {
+          "hits": [
+            {
+              "html_url": "https://github.com/modelcontextprotocol/modelcontextprotocol/pull/3615",
+              "merged_at": null,
+              "number": 3615,
+              "state": "open",
+              "title": "docs: fit the extension support matrix without horizontal scrolling",
+              "updated_at": "2026-12-02T02:13:47Z"
+            },
+            {
+              "html_url": "https://github.com/modelcontextprotocol/modelcontextprotocol/pull/3616",
+              "merged_at": null,
+              "number": 3616,
+              "state": "open",
+              "title": "docs: group the extension support matrix by kind of client",
+              "updated_at": "2026-12-02T02:17:36Z"
+            }
+          ],
+          "id": "mcp-pulls-updated",
+          "moved": true,
+          "other_new_count": 8,
+          "status": "OK"
+        }
+      ],
+      "verdict": "MOVED"
+    },
+    "record": {
+      "checks": {
+        "advanced_since_previous": true,
+        "newest_is_expected": false,
+        "newest_is_yesterday": false,
+        "newest_url_ok": true,
+        "no_failed_steps": false,
+        "no_ots_failed": true,
+        "not_late": true,
+        "sequence_not_regressed": true
+      },
+      "degraded": [],
+      "sources": [
+        {
+          "id": "ho-record",
+          "moved": false,
+          "status": "OK"
+        }
+      ],
+      "verdict": "INCIDENT"
+    },
+    "x402-issues": {
+      "degraded": [],
+      "sources": [
+        {
+          "hits": [
+            {
+              "date": "2026-12-01T00:51:43Z",
+              "hit_terms": [],
+              "html_url": "https://github.com/giskard09/argentum-core/commit/17e6fc3675df4ac39125575375ca4500dc00d60b",
+              "sha": "17e6fc3675df4ac39125575375ca4500dc00d60b"
+            },
+            {
+              "date": "2026-12-01T00:50:00Z",
+              "hit_terms": [],
+              "html_url": "https://github.com/giskard09/argentum-core/commit/9ec0fbf5d02d90a407001addd0ea56c983a9151c",
+              "sha": "9ec0fbf5d02d90a407001addd0ea56c983a9151c"
+            },
+            {
+              "date": "2026-12-01T00:48:02Z",
+              "hit_terms": [],
+              "html_url": "https://github.com/giskard09/argentum-core/commit/bdc7f9d6fabd07fce51a550367983f10ef54ef4d",
+              "sha": "bdc7f9d6fabd07fce51a550367983f10ef54ef4d"
+            },
+            {
+              "date": "2026-12-01T00:50:14Z",
+              "hit_terms": [],
+              "html_url": "https://github.com/giskard09/argentum-core/commit/d7278bf051dceb1d0a9e4452fa1125a80e7d33a6",
+              "sha": "d7278bf051dceb1d0a9e4452fa1125a80e7d33a6"
+            },
+            {
+              "date": "2026-12-01T12:53:42Z",
+              "hit_terms": [],
+              "html_url": "https://github.com/giskard09/argentum-core/commit/f701fc648465d2335bfd177f7b5718ec19767aae",
+              "sha": "f701fc648465d2335bfd177f7b5718ec19767aae"
+            },
+            {
+              "date": "2026-12-01T12:55:43Z",
+              "hit_terms": [],
+              "html_url": "https://github.com/giskard09/argentum-core/commit/fcc88572f594731a3aa9fc7af6dd16d495525c11",
+              "sha": "fcc88572f594731a3aa9fc7af6dd16d495525c11"
+            }
+          ],
+          "id": "argentum-core-commits",
+          "moved": true,
+          "other_new_count": 0,
+          "status": "OK"
+        },
+        {
+          "hits": [],
+          "id": "argentum-core-releases",
+          "moved": false,
+          "other_new_count": 0,
+          "status": "OK"
+        },
+        {
+          "changes": [],
+          "id": "x402-issue-2291",
+          "moved": false,
+          "status": "OK"
+        },
+        {
+          "changes": [
+            "comments",
+            "last_comment",
+            "updated_at"
+          ],
+          "id": "x402-issue-2332",
+          "moved": true,
+          "status": "OK"
+        },
+        {
+          "changes": [
+            "comments",
+            "last_comment",
+            "updated_at"
+          ],
+          "id": "x402-issue-2357",
+          "moved": true,
+          "status": "OK"
+        }
+      ],
+      "verdict": "MOVED"
+    }
+  },
+  "previous_date": "2026-11-30",
+  "schema": "ho-radar-summary/1"
+}
