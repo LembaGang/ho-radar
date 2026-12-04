@@ -1,0 +1,153 @@
+{
+  "date": "2026-12-04",
+  "exit_code": 0,
+  "generated_at": "2026-12-04T18:17:49Z",
+  "monitors": {
+    "kill-trigger": {
+      "degraded": [],
+      "sources": [
+        {
+          "hits": [],
+          "id": "agt-commits",
+          "moved": false,
+          "other_new_count": 0,
+          "status": "OK"
+        },
+        {
+          "hits": [],
+          "id": "agt-releases",
+          "moved": false,
+          "other_new_count": 0,
+          "status": "OK"
+        },
+        {
+          "hits": [],
+          "id": "cf-blog",
+          "moved": false,
+          "other_new_count": 1,
+          "status": "OK"
+        },
+        {
+          "hits": [
+            {
+              "guid": "https://developers.cloudflare.com/changelog/post/2026-12-02-stream-binding-clips-captions-tokens/",
+              "link": "https://developers.cloudflare.com/changelog/post/2026-12-02-stream-binding-clips-captions-tokens/",
+              "pub_date": "Wed, 02 Dec 2026 00:00:00 GMT",
+              "title": "Stream - Clip videos, get caption files, and customize signed tokens with the Stream binding"
+            }
+          ],
+          "id": "cf-changelog",
+          "moved": true,
+          "other_new_count": 7,
+          "status": "OK"
+        }
+      ],
+      "verdict": "MOVED"
+    },
+    "mcp-registry": {
+      "degraded": [],
+      "sources": [
+        {
+          "hits": [
+            {
+              "date": "2026-12-03T17:38:46Z",
+              "hit_terms": [
+                "extension"
+              ],
+              "html_url": "https://github.com/modelcontextprotocol/modelcontextprotocol/commit/123a3b3615887ae3d7694fda8adf49eba006b722",
+              "sha": "123a3b3615887ae3d7694fda8adf49eba006b722"
+            }
+          ],
+          "id": "mcp-commits",
+          "moved": true,
+          "other_new_count": 1,
+          "status": "OK"
+        },
+        {
+          "changes": [],
+          "id": "mcp-pr-2133",
+          "moved": false,
+          "status": "OK"
+        },
+        {
+          "hits": [
+            {
+              "html_url": "https://github.com/modelcontextprotocol/modelcontextprotocol/pull/3617",
+              "merged_at": "2026-12-03T17:38:48Z",
+              "number": 3617,
+              "state": "closed",
+              "title": "docs: add agentgateway to the extension client matrix",
+              "updated_at": "2026-12-03T17:38:51Z"
+            }
+          ],
+          "id": "mcp-pulls-updated",
+          "moved": true,
+          "other_new_count": 3,
+          "status": "OK"
+        }
+      ],
+      "verdict": "MOVED"
+    },
+    "record": {
+      "checks": {
+        "advanced_since_previous": true,
+        "newest_is_expected": true,
+        "newest_is_yesterday": true,
+        "newest_url_ok": true,
+        "no_failed_steps": true,
+        "no_ots_failed": true,
+        "not_late": true,
+        "sequence_not_regressed": true
+      },
+      "degraded": [],
+      "sources": [
+        {
+          "id": "ho-record",
+          "moved": false,
+          "status": "OK"
+        }
+      ],
+      "verdict": "OK"
+    },
+    "x402-issues": {
+      "degraded": [],
+      "sources": [
+        {
+          "hits": [],
+          "id": "argentum-core-commits",
+          "moved": false,
+          "other_new_count": 0,
+          "status": "OK"
+        },
+        {
+          "hits": [],
+          "id": "argentum-core-releases",
+          "moved": false,
+          "other_new_count": 0,
+          "status": "OK"
+        },
+        {
+          "changes": [],
+          "id": "x402-issue-2291",
+          "moved": false,
+          "status": "OK"
+        },
+        {
+          "changes": [],
+          "id": "x402-issue-2332",
+          "moved": false,
+          "status": "OK"
+        },
+        {
+          "changes": [],
+          "id": "x402-issue-2357",
+          "moved": false,
+          "status": "OK"
+        }
+      ],
+      "verdict": "QUIET"
+    }
+  },
+  "previous_date": "2026-12-03",
+  "schema": "ho-radar-summary/1"
+}
