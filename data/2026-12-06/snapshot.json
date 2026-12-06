@@ -1,0 +1,1547 @@
+{
+  "date": "2026-12-06",
+  "generated_at": "2026-12-06T18:09:15Z",
+  "schema": "ho-radar-snapshot/1",
+  "sources": [
+    {
+      "data": {
+        "items": [
+          {
+            "date": "2026-12-03T00:36:48Z",
+            "hit_terms": [],
+            "html_url": "https://github.com/microsoft/agent-governance-toolkit/commit/3483c7f18b4dba867557657dd2198da5bfda048b",
+            "sha": "3483c7f18b4dba867557657dd2198da5bfda048b"
+          },
+          {
+            "date": "2026-12-01T11:30:31Z",
+            "hit_terms": [],
+            "html_url": "https://github.com/microsoft/agent-governance-toolkit/commit/fcb9590f729f788475b64b99b106148ae6d1e5d0",
+            "sha": "fcb9590f729f788475b64b99b106148ae6d1e5d0"
+          },
+          {
+            "date": "2026-12-01T11:30:19Z",
+            "hit_terms": [],
+            "html_url": "https://github.com/microsoft/agent-governance-toolkit/commit/9128dadf98f8ad43e2aab50cbb820b79f1efced9",
+            "sha": "9128dadf98f8ad43e2aab50cbb820b79f1efced9"
+          },
+          {
+            "date": "2026-12-01T11:30:04Z",
+            "hit_terms": [],
+            "html_url": "https://github.com/microsoft/agent-governance-toolkit/commit/dbc587a188536c580edc63f46a42700114abfe96",
+            "sha": "dbc587a188536c580edc63f46a42700114abfe96"
+          },
+          {
+            "date": "2026-12-01T11:29:51Z",
+            "hit_terms": [],
+            "html_url": "https://github.com/microsoft/agent-governance-toolkit/commit/dbc32c3f7a31675308b3b14ab02c68eda1f21929",
+            "sha": "dbc32c3f7a31675308b3b14ab02c68eda1f21929"
+          },
+          {
+            "date": "2026-12-01T11:29:38Z",
+            "hit_terms": [],
+            "html_url": "https://github.com/microsoft/agent-governance-toolkit/commit/a68d8cd705909dcee5850947202c8d46dedd65d4",
+            "sha": "a68d8cd705909dcee5850947202c8d46dedd65d4"
+          },
+          {
+            "date": "2026-12-01T10:34:08Z",
+            "hit_terms": [],
+            "html_url": "https://github.com/microsoft/agent-governance-toolkit/commit/585856a865818d8a2770691b3fcbd4d9cf2fd8a8",
+            "sha": "585856a865818d8a2770691b3fcbd4d9cf2fd8a8"
+          },
+          {
+            "date": "2026-12-01T10:33:54Z",
+            "hit_terms": [],
+            "html_url": "https://github.com/microsoft/agent-governance-toolkit/commit/7a48dfe8093bb6bc6e35a1f32ed1b2f1abdb8667",
+            "sha": "7a48dfe8093bb6bc6e35a1f32ed1b2f1abdb8667"
+          },
+          {
+            "date": "2026-12-01T10:33:40Z",
+            "hit_terms": [],
+            "html_url": "https://github.com/microsoft/agent-governance-toolkit/commit/c1b79213cfd8f9608b31c05ab4c229fb11847a52",
+            "sha": "c1b79213cfd8f9608b31c05ab4c229fb11847a52"
+          },
+          {
+            "date": "2026-12-01T10:33:26Z",
+            "hit_terms": [],
+            "html_url": "https://github.com/microsoft/agent-governance-toolkit/commit/555c2ec0e1d08b3e70d769544d0ce4fe46b12d12",
+            "sha": "555c2ec0e1d08b3e70d769544d0ce4fe46b12d12"
+          },
+          {
+            "date": "2026-12-01T10:33:13Z",
+            "hit_terms": [],
+            "html_url": "https://github.com/microsoft/agent-governance-toolkit/commit/af1d7eecd1c7ae97dc878b79478ef150f37975c8",
+            "sha": "af1d7eecd1c7ae97dc878b79478ef150f37975c8"
+          },
+          {
+            "date": "2026-12-01T10:32:59Z",
+            "hit_terms": [],
+            "html_url": "https://github.com/microsoft/agent-governance-toolkit/commit/a24fd648f5b4a1646ae0eb4271f80cf4be000ed3",
+            "sha": "a24fd648f5b4a1646ae0eb4271f80cf4be000ed3"
+          },
+          {
+            "date": "2026-12-01T10:32:45Z",
+            "hit_terms": [],
+            "html_url": "https://github.com/microsoft/agent-governance-toolkit/commit/35e238f5d7b3839d7acf6c0c76bd78d6e1376a2e",
+            "sha": "35e238f5d7b3839d7acf6c0c76bd78d6e1376a2e"
+          },
+          {
+            "date": "2026-12-01T10:32:31Z",
+            "hit_terms": [],
+            "html_url": "https://github.com/microsoft/agent-governance-toolkit/commit/ba2efdc21f89364315ceb520d78bd561db7000c2",
+            "sha": "ba2efdc21f89364315ceb520d78bd561db7000c2"
+          },
+          {
+            "date": "2026-12-01T10:32:09Z",
+            "hit_terms": [],
+            "html_url": "https://github.com/microsoft/agent-governance-toolkit/commit/80b9edf501b2cd3053de75a82b2ec58486aeed4e",
+            "sha": "80b9edf501b2cd3053de75a82b2ec58486aeed4e"
+          },
+          {
+            "date": "2026-12-01T10:31:46Z",
+            "hit_terms": [],
+            "html_url": "https://github.com/microsoft/agent-governance-toolkit/commit/b51baea7203b6ff2954067386a9472a6dacea97e",
+            "sha": "b51baea7203b6ff2954067386a9472a6dacea97e"
+          },
+          {
+            "date": "2026-12-01T10:31:33Z",
+            "hit_terms": [],
+            "html_url": "https://github.com/microsoft/agent-governance-toolkit/commit/191a7e532480af4a2eeb52b56dafcd910e0763d0",
+            "sha": "191a7e532480af4a2eeb52b56dafcd910e0763d0"
+          },
+          {
+            "date": "2026-12-01T10:31:19Z",
+            "hit_terms": [],
+            "html_url": "https://github.com/microsoft/agent-governance-toolkit/commit/8d6f042d593e50b68a860b72b57c3bf1c165cde0",
+            "sha": "8d6f042d593e50b68a860b72b57c3bf1c165cde0"
+          },
+          {
+            "date": "2026-12-01T10:29:21Z",
+            "hit_terms": [],
+            "html_url": "https://github.com/microsoft/agent-governance-toolkit/commit/d52e0f2555697cf63c062a91c9f9360423b971d8",
+            "sha": "d52e0f2555697cf63c062a91c9f9360423b971d8"
+          },
+          {
+            "date": "2026-12-01T10:29:06Z",
+            "hit_terms": [],
+            "html_url": "https://github.com/microsoft/agent-governance-toolkit/commit/dd1eb9a1c17cc45d78228efcffed560d4da6c215",
+            "sha": "dd1eb9a1c17cc45d78228efcffed560d4da6c215"
+          },
+          {
+            "date": "2026-11-30T20:50:45Z",
+            "hit_terms": [],
+            "html_url": "https://github.com/microsoft/agent-governance-toolkit/commit/f32b7b9e30748a0b324574cb596e8f93997094c7",
+            "sha": "f32b7b9e30748a0b324574cb596e8f93997094c7"
+          },
+          {
+            "date": "2026-11-24T10:29:46Z",
+            "hit_terms": [],
+            "html_url": "https://github.com/microsoft/agent-governance-toolkit/commit/3233be2338816257700a8dbdf531a21b9f359582",
+            "sha": "3233be2338816257700a8dbdf531a21b9f359582"
+          },
+          {
+            "date": "2026-11-24T10:28:20Z",
+            "hit_terms": [],
+            "html_url": "https://github.com/microsoft/agent-governance-toolkit/commit/a32c2f4f318e2807d153a7ebd10354c7d6433c3e",
+            "sha": "a32c2f4f318e2807d153a7ebd10354c7d6433c3e"
+          },
+          {
+            "date": "2026-11-24T10:28:06Z",
+            "hit_terms": [],
+            "html_url": "https://github.com/microsoft/agent-governance-toolkit/commit/405048d91975fa0b4d52bc12fb1f95c61a9d358d",
+            "sha": "405048d91975fa0b4d52bc12fb1f95c61a9d358d"
+          },
+          {
+            "date": "2026-11-24T10:27:53Z",
+            "hit_terms": [],
+            "html_url": "https://github.com/microsoft/agent-governance-toolkit/commit/650f9f154a44903da78ec74bebb0fc4c233f0a34",
+            "sha": "650f9f154a44903da78ec74bebb0fc4c233f0a34"
+          },
+          {
+            "date": "2026-11-24T10:27:39Z",
+            "hit_terms": [],
+            "html_url": "https://github.com/microsoft/agent-governance-toolkit/commit/167a916bf7323103f5878845bc1a86900c1814fd",
+            "sha": "167a916bf7323103f5878845bc1a86900c1814fd"
+          },
+          {
+            "date": "2026-11-24T10:27:25Z",
+            "hit_terms": [],
+            "html_url": "https://github.com/microsoft/agent-governance-toolkit/commit/71637daaa6b9cdb3c67a1827031720e92627edbf",
+            "sha": "71637daaa6b9cdb3c67a1827031720e92627edbf"
+          },
+          {
+            "date": "2026-11-24T10:26:25Z",
+            "hit_terms": [],
+            "html_url": "https://github.com/microsoft/agent-governance-toolkit/commit/30d6cd6d8eb81909580c9d71f86779ac4c12ebdb",
+            "sha": "30d6cd6d8eb81909580c9d71f86779ac4c12ebdb"
+          },
+          {
+            "date": "2026-11-24T10:26:13Z",
+            "hit_terms": [],
+            "html_url": "https://github.com/microsoft/agent-governance-toolkit/commit/a07fb20f2073dee22665c496ccc910880c849dd4",
+            "sha": "a07fb20f2073dee22665c496ccc910880c849dd4"
+          },
+          {
+            "date": "2026-11-24T10:26:00Z",
+            "hit_terms": [],
+            "html_url": "https://github.com/microsoft/agent-governance-toolkit/commit/0ee0f67df0dc61727528223bb252dde920a8df4f",
+            "sha": "0ee0f67df0dc61727528223bb252dde920a8df4f"
+          }
+        ]
+      },
+      "error": null,
+      "http_status": 200,
+      "id": "agt-commits",
+      "kind": "gh_commits",
+      "last_ok_data": null,
+      "last_ok_date": "2026-12-06",
+      "monitor": "kill-trigger",
+      "status": "OK",
+      "url": "https://api.github.com/repos/microsoft/agent-governance-toolkit/commits?per_page=30"
+    },
+    {
+      "data": {
+        "items": [
+          {
+            "draft": false,
+            "html_url": "https://github.com/microsoft/agent-governance-toolkit/releases/tag/v4.1.0",
+            "prerelease": false,
+            "published_at": "2026-06-09T23:11:52Z",
+            "tag": "v4.1.0",
+            "title": "v4.1.0"
+          },
+          {
+            "draft": false,
+            "html_url": "https://github.com/microsoft/agent-governance-toolkit/releases/tag/v4.0.0",
+            "prerelease": false,
+            "published_at": "2026-06-01T21:03:58Z",
+            "tag": "v4.0.0",
+            "title": "v4.0.0"
+          },
+          {
+            "draft": false,
+            "html_url": "https://github.com/microsoft/agent-governance-toolkit/releases/tag/v3.7.0",
+            "prerelease": false,
+            "published_at": "2026-05-18T22:29:51Z",
+            "tag": "v3.7.0",
+            "title": "v3.7.0"
+          },
+          {
+            "draft": false,
+            "html_url": "https://github.com/microsoft/agent-governance-toolkit/releases/tag/v3.6.0",
+            "prerelease": false,
+            "published_at": "2026-05-18T22:29:42Z",
+            "tag": "v3.6.0",
+            "title": "v3.6.0"
+          },
+          {
+            "draft": false,
+            "html_url": "https://github.com/microsoft/agent-governance-toolkit/releases/tag/v3.5.0",
+            "prerelease": false,
+            "published_at": "2026-05-08T00:00:18Z",
+            "tag": "v3.5.0",
+            "title": "v3.5.0"
+          }
+        ]
+      },
+      "error": null,
+      "http_status": 200,
+      "id": "agt-releases",
+      "kind": "gh_releases",
+      "last_ok_data": null,
+      "last_ok_date": "2026-12-06",
+      "monitor": "kill-trigger",
+      "status": "OK",
+      "url": "https://api.github.com/repos/microsoft/agent-governance-toolkit/releases?per_page=5"
+    },
+    {
+      "data": {
+        "items": [
+          {
+            "date": "2026-12-06T01:30:09Z",
+            "hit_terms": [],
+            "html_url": "https://github.com/giskard09/argentum-core/commit/a80ab44bbb384af291923dec5272311575e7a3a5",
+            "sha": "a80ab44bbb384af291923dec5272311575e7a3a5"
+          },
+          {
+            "date": "2026-12-05T16:58:10Z",
+            "hit_terms": [],
+            "html_url": "https://github.com/giskard09/argentum-core/commit/a39b9e55f7e641c168e964f57267bad89db32e2e",
+            "sha": "a39b9e55f7e641c168e964f57267bad89db32e2e"
+          },
+          {
+            "date": "2026-12-05T16:21:10Z",
+            "hit_terms": [],
+            "html_url": "https://github.com/giskard09/argentum-core/commit/e62f9997a0da992c006571bc98d38c82714ad937",
+            "sha": "e62f9997a0da992c006571bc98d38c82714ad937"
+          },
+          {
+            "date": "2026-12-05T16:08:59Z",
+            "hit_terms": [],
+            "html_url": "https://github.com/giskard09/argentum-core/commit/da02a1634febb4dbd092e843f69d035e69e92699",
+            "sha": "da02a1634febb4dbd092e843f69d035e69e92699"
+          },
+          {
+            "date": "2026-12-01T12:55:43Z",
+            "hit_terms": [],
+            "html_url": "https://github.com/giskard09/argentum-core/commit/fcc88572f594731a3aa9fc7af6dd16d495525c11",
+            "sha": "fcc88572f594731a3aa9fc7af6dd16d495525c11"
+          },
+          {
+            "date": "2026-12-01T12:53:42Z",
+            "hit_terms": [],
+            "html_url": "https://github.com/giskard09/argentum-core/commit/f701fc648465d2335bfd177f7b5718ec19767aae",
+            "sha": "f701fc648465d2335bfd177f7b5718ec19767aae"
+          },
+          {
+            "date": "2026-12-01T00:51:43Z",
+            "hit_terms": [],
+            "html_url": "https://github.com/giskard09/argentum-core/commit/17e6fc3675df4ac39125575375ca4500dc00d60b",
+            "sha": "17e6fc3675df4ac39125575375ca4500dc00d60b"
+          },
+          {
+            "date": "2026-12-01T00:50:14Z",
+            "hit_terms": [],
+            "html_url": "https://github.com/giskard09/argentum-core/commit/d7278bf051dceb1d0a9e4452fa1125a80e7d33a6",
+            "sha": "d7278bf051dceb1d0a9e4452fa1125a80e7d33a6"
+          },
+          {
+            "date": "2026-12-01T00:50:00Z",
+            "hit_terms": [],
+            "html_url": "https://github.com/giskard09/argentum-core/commit/9ec0fbf5d02d90a407001addd0ea56c983a9151c",
+            "sha": "9ec0fbf5d02d90a407001addd0ea56c983a9151c"
+          },
+          {
+            "date": "2026-12-01T00:48:02Z",
+            "hit_terms": [],
+            "html_url": "https://github.com/giskard09/argentum-core/commit/bdc7f9d6fabd07fce51a550367983f10ef54ef4d",
+            "sha": "bdc7f9d6fabd07fce51a550367983f10ef54ef4d"
+          },
+          {
+            "date": "2026-11-30T18:59:27Z",
+            "hit_terms": [],
+            "html_url": "https://github.com/giskard09/argentum-core/commit/17e64ec3b5ed401cd0ed04b987c835d1652bf678",
+            "sha": "17e64ec3b5ed401cd0ed04b987c835d1652bf678"
+          },
+          {
+            "date": "2026-11-30T17:50:45Z",
+            "hit_terms": [],
+            "html_url": "https://github.com/giskard09/argentum-core/commit/639c7db39af6d43754165395073e3b848f2ffed2",
+            "sha": "639c7db39af6d43754165395073e3b848f2ffed2"
+          },
+          {
+            "date": "2026-11-28T07:04:35Z",
+            "hit_terms": [],
+            "html_url": "https://github.com/giskard09/argentum-core/commit/df505591139e111caf9dd7362768b9525e0747f3",
+            "sha": "df505591139e111caf9dd7362768b9525e0747f3"
+          },
+          {
+            "date": "2026-11-28T02:07:26Z",
+            "hit_terms": [],
+            "html_url": "https://github.com/giskard09/argentum-core/commit/de80c7a9cf825f80f732fa932d8c8fa9a43960e7",
+            "sha": "de80c7a9cf825f80f732fa932d8c8fa9a43960e7"
+          },
+          {
+            "date": "2026-11-28T02:05:35Z",
+            "hit_terms": [],
+            "html_url": "https://github.com/giskard09/argentum-core/commit/ac9c166b5408815aaccfa2f01f4f51ecda6e5137",
+            "sha": "ac9c166b5408815aaccfa2f01f4f51ecda6e5137"
+          },
+          {
+            "date": "2026-11-28T02:05:31Z",
+            "hit_terms": [],
+            "html_url": "https://github.com/giskard09/argentum-core/commit/e033c7bd2ae2647337be8f49072b683f80a1fdc6",
+            "sha": "e033c7bd2ae2647337be8f49072b683f80a1fdc6"
+          },
+          {
+            "date": "2026-11-28T02:00:16Z",
+            "hit_terms": [],
+            "html_url": "https://github.com/giskard09/argentum-core/commit/26c2fb1011c1f9468f143ed4be2041ddcb3e39b0",
+            "sha": "26c2fb1011c1f9468f143ed4be2041ddcb3e39b0"
+          },
+          {
+            "date": "2026-11-28T01:58:47Z",
+            "hit_terms": [],
+            "html_url": "https://github.com/giskard09/argentum-core/commit/7769390527300fbaf5abf41ea9fce46e776b1e08",
+            "sha": "7769390527300fbaf5abf41ea9fce46e776b1e08"
+          },
+          {
+            "date": "2026-11-28T01:55:06Z",
+            "hit_terms": [],
+            "html_url": "https://github.com/giskard09/argentum-core/commit/728ed6e72f1abbfeab01532ebca6ae4aaf3ccde9",
+            "sha": "728ed6e72f1abbfeab01532ebca6ae4aaf3ccde9"
+          },
+          {
+            "date": "2026-11-27T00:40:23Z",
+            "hit_terms": [],
+            "html_url": "https://github.com/giskard09/argentum-core/commit/9c78c9e4583f529f96cf61ec19dc09c74c36c7f0",
+            "sha": "9c78c9e4583f529f96cf61ec19dc09c74c36c7f0"
+          },
+          {
+            "date": "2026-11-27T00:38:35Z",
+            "hit_terms": [],
+            "html_url": "https://github.com/giskard09/argentum-core/commit/838f90dc336abf7d2942c6ef34d3e378045417fd",
+            "sha": "838f90dc336abf7d2942c6ef34d3e378045417fd"
+          },
+          {
+            "date": "2026-11-27T00:38:22Z",
+            "hit_terms": [],
+            "html_url": "https://github.com/giskard09/argentum-core/commit/39dd811271a862605efc62efef9f348256cff589",
+            "sha": "39dd811271a862605efc62efef9f348256cff589"
+          },
+          {
+            "date": "2026-11-27T00:37:16Z",
+            "hit_terms": [],
+            "html_url": "https://github.com/giskard09/argentum-core/commit/0bb8b8b9082d1b9b6b80683a0ca99b7de4ce9b17",
+            "sha": "0bb8b8b9082d1b9b6b80683a0ca99b7de4ce9b17"
+          },
+          {
+            "date": "2026-11-27T00:31:28Z",
+            "hit_terms": [],
+            "html_url": "https://github.com/giskard09/argentum-core/commit/a38195a370fbb6d7e92922e14e0f5f52bb4c8572",
+            "sha": "a38195a370fbb6d7e92922e14e0f5f52bb4c8572"
+          },
+          {
+            "date": "2026-11-27T00:31:28Z",
+            "hit_terms": [],
+            "html_url": "https://github.com/giskard09/argentum-core/commit/3f60f5ef977367df43ed12d977b7e2f182446da0",
+            "sha": "3f60f5ef977367df43ed12d977b7e2f182446da0"
+          },
+          {
+            "date": "2026-11-27T00:21:52Z",
+            "hit_terms": [],
+            "html_url": "https://github.com/giskard09/argentum-core/commit/46e67f1f47807db37819706dc409724597f3a259",
+            "sha": "46e67f1f47807db37819706dc409724597f3a259"
+          },
+          {
+            "date": "2026-11-27T00:20:39Z",
+            "hit_terms": [],
+            "html_url": "https://github.com/giskard09/argentum-core/commit/990b9c91336d6cad5cf7493443fccd70e1cd5e99",
+            "sha": "990b9c91336d6cad5cf7493443fccd70e1cd5e99"
+          },
+          {
+            "date": "2026-11-26T23:39:32Z",
+            "hit_terms": [],
+            "html_url": "https://github.com/giskard09/argentum-core/commit/bf4e4388c40244bcd75bc4fd9d3f7782824f30b5",
+            "sha": "bf4e4388c40244bcd75bc4fd9d3f7782824f30b5"
+          },
+          {
+            "date": "2026-11-26T23:39:32Z",
+            "hit_terms": [],
+            "html_url": "https://github.com/giskard09/argentum-core/commit/9a6eccfa60d3e100d21bee4506bd7aa2180cd518",
+            "sha": "9a6eccfa60d3e100d21bee4506bd7aa2180cd518"
+          },
+          {
+            "date": "2026-11-26T23:34:15Z",
+            "hit_terms": [],
+            "html_url": "https://github.com/giskard09/argentum-core/commit/cf5b3a3546ba2809cbd33cbd48b352b8a6d38d49",
+            "sha": "cf5b3a3546ba2809cbd33cbd48b352b8a6d38d49"
+          }
+        ]
+      },
+      "error": null,
+      "http_status": 200,
+      "id": "argentum-core-commits",
+      "kind": "gh_commits",
+      "last_ok_data": null,
+      "last_ok_date": "2026-12-06",
+      "monitor": "x402-issues",
+      "status": "OK",
+      "url": "https://api.github.com/repos/giskard09/argentum-core/commits?per_page=30"
+    },
+    {
+      "data": {
+        "items": [
+          {
+            "draft": false,
+            "html_url": "https://github.com/giskard09/argentum-core/releases/tag/integrator-v1.0",
+            "prerelease": false,
+            "published_at": "2026-06-02T22:42:48Z",
+            "tag": "integrator-v1.0",
+            "title": "First external integrator agreement \u2014 trail committed on mainnet"
+          },
+          {
+            "draft": false,
+            "html_url": "https://github.com/giskard09/argentum-core/releases/tag/delegation-chain-ref-v1.0",
+            "prerelease": false,
+            "published_at": "2026-06-03T12:12:47Z",
+            "tag": "delegation-chain-ref-v1.0",
+            "title": "delegation-chain-ref v1.0 \u2014 multi-hop delegation chain verification"
+          },
+          {
+            "draft": false,
+            "html_url": "https://github.com/giskard09/argentum-core/releases/tag/cross-system-verification-v1.0",
+            "prerelease": false,
+            "published_at": "2026-06-03T12:12:49Z",
+            "tag": "cross-system-verification-v1.0",
+            "title": "cross-system-verification v1.0 \u2014 trustless trail verification"
+          },
+          {
+            "draft": false,
+            "html_url": "https://github.com/giskard09/argentum-core/releases/tag/composition-ref-v1.0",
+            "prerelease": false,
+            "published_at": "2026-06-03T12:12:37Z",
+            "tag": "composition-ref-v1.0",
+            "title": "composition-ref v1.0 \u2014 end-to-end authorization lifecycle"
+          },
+          {
+            "draft": false,
+            "html_url": "https://github.com/giskard09/argentum-core/releases/tag/action-ref-v1.0",
+            "prerelease": false,
+            "published_at": "2026-05-27T22:11:40Z",
+            "tag": "action-ref-v1.0",
+            "title": "action-ref-v1.0"
+          }
+        ]
+      },
+      "error": null,
+      "http_status": 200,
+      "id": "argentum-core-releases",
+      "kind": "gh_releases",
+      "last_ok_data": null,
+      "last_ok_date": "2026-12-06",
+      "monitor": "x402-issues",
+      "status": "OK",
+      "url": "https://api.github.com/repos/giskard09/argentum-core/releases?per_page=5"
+    },
+    {
+      "data": {
+        "items": [
+          {
+            "guid": "01M8XVW93E0KAJH0HTD8QVZM69",
+            "link": "https://blog.cloudflare.com/project-quantum-leap/",
+            "pub_date": "Thu, 03 Dec 2026 12:13:29 GMT",
+            "title": "Project Quantum Leap: Cloudflare will be fully post-quantum in 2027"
+          },
+          {
+            "guid": "01M8T07HRDAQ8TNX7HV9JM3BBB",
+            "link": "https://blog.cloudflare.com/varlock-joins-cloudflare/",
+            "pub_date": "Wed, 02 Dec 2026 14:00:00 GMT",
+            "title": "Varlock is joining Cloudflare"
+          },
+          {
+            "guid": "01M8QHTG2X8919VMG9FHJMCABJ",
+            "link": "https://blog.cloudflare.com/pq-is-still-safe/",
+            "pub_date": "Tue, 01 Dec 2026 01:04:14 GMT",
+            "title": "Post-quantum cryptography is still safe"
+          },
+          {
+            "guid": "01M87EHEACB4SNPV680X1CZPQ1",
+            "link": "https://blog.cloudflare.com/search-for-agents/",
+            "pub_date": "Wed, 25 Nov 2026 14:00:00 GMT",
+            "title": "Introducing Search for Agents"
+          },
+          {
+            "guid": "01M7XNSFEMYQNMHGRYWVF2TQ82",
+            "link": "https://blog.cloudflare.com/probing-dns-at-cloudflare/",
+            "pub_date": "Mon, 23 Nov 2026 14:00:00 GMT",
+            "title": "Probing DNS at Cloudflare"
+          },
+          {
+            "guid": "01M7X91JJQ5CWGQ65DZBAHW4Q9",
+            "link": "https://blog.cloudflare.com/ruby2shell-waf-protection/",
+            "pub_date": "Fri, 20 Nov 2026 20:24:38 GMT",
+            "title": "How Cloudflare WAF protects against ruby2shell (CVE-2026-132825)"
+          },
+          {
+            "guid": "01M7X76K1JK00SF9K4YN83WANQ",
+            "link": "https://blog.cloudflare.com/phpaftershell-waf-protection/",
+            "pub_date": "Fri, 20 Nov 2026 20:00:45 GMT",
+            "title": "How Cloudflare WAF helps protect against phpAfterShell and other critical PHP flaws"
+          },
+          {
+            "guid": "01M7V6MST3Z48AB8DBH1WGS8EX",
+            "link": "https://blog.cloudflare.com/nginx2root/",
+            "pub_date": "Fri, 20 Nov 2026 01:58:29 GMT",
+            "title": "nginx2root: Five new nginx vulnerabilities, and how Cloudflare protects origins from the worst of them"
+          },
+          {
+            "guid": "01M7R5N9JG35DGY66ZG3E9RXSW",
+            "link": "https://blog.cloudflare.com/internet-traffic-2026-us-election/",
+            "pub_date": "Thu, 19 Nov 2026 14:00:00 GMT",
+            "title": "Internet traffic and attacks during the 2026 U.S. midterm elections"
+          },
+          {
+            "guid": "01M7R89D5X67THE8N5T2YSWARZ",
+            "link": "https://blog.cloudflare.com/open-clairic/",
+            "pub_date": "Wed, 18 Nov 2026 22:00:00 GMT",
+            "title": "An updated Clairic and Clairic-flash are now open-weight, from the new Workers AI Superintelligence team"
+          },
+          {
+            "guid": "01M7QERD06VJ8ESJENBCYJESX5",
+            "link": "https://blog.cloudflare.com/java4shell-waf-protection/",
+            "pub_date": "Wed, 18 Nov 2026 14:52:10 GMT",
+            "title": "How Cloudflare WAF helps protect against Java4Shell (CVE-2026-114938)"
+          },
+          {
+            "guid": "01M7NJA4ESQ31MDVBT2RBP1ZHX",
+            "link": "https://blog.cloudflare.com/quad9-withdrawal-from-france/",
+            "pub_date": "Tue, 17 Nov 2026 20:24:27 GMT",
+            "title": "Quad9\u2019s withdrawal from France: A canary in the coal mine"
+          },
+          {
+            "guid": "01M7B8MAKWAA44XACM7ZT7P4NN",
+            "link": "https://blog.cloudflare.com/kitesurf-open-source/",
+            "pub_date": "Fri, 13 Nov 2026 20:20:21 GMT",
+            "title": "Kitesurf is now open source"
+          },
+          {
+            "guid": "01M7B3YSRJB0B2GD4ZN00Q227F",
+            "link": "https://blog.cloudflare.com/adapting-to-ai-penetration-testing-orchestrators/",
+            "pub_date": "Fri, 13 Nov 2026 19:26:07 GMT",
+            "title": "Adapting to AI penetration testing orchestrators: The Modern Security Model"
+          },
+          {
+            "guid": "01M7950HA1NFDM7V5HW3AMZ0SB",
+            "link": "https://blog.cloudflare.com/spend-management/",
+            "pub_date": "Fri, 13 Nov 2026 14:00:00 GMT",
+            "title": "Introducing Spend Management: Spending limits and alerts for Cloudflare"
+          },
+          {
+            "guid": "01M742VWRK37TPYYPMXERSCWKN",
+            "link": "https://blog.cloudflare.com/choosing-quepaxa/",
+            "pub_date": "Wed, 11 Nov 2026 14:24:46 GMT",
+            "title": "Choosing QuePaxa, an unusual\u00a0consensus algorithm"
+          },
+          {
+            "guid": "01M6SMASVYY5EVPJPHFF7WNPFG",
+            "link": "https://blog.cloudflare.com/launching-vite-ecosystem-fund/",
+            "pub_date": "Mon, 09 Nov 2026 13:00:00 GMT",
+            "title": "Launching the Vite Ecosystem Fund"
+          },
+          {
+            "guid": "01M6PDR60R01B25PZF6REB72W3",
+            "link": "https://blog.cloudflare.com/vole-mole/",
+            "pub_date": "Fri, 06 Nov 2026 14:00:00 GMT",
+            "title": "The post-quantum future of web privacy"
+          },
+          {
+            "guid": "01M6HXVSQY6XGPSH12AFMB81B9",
+            "link": "https://blog.cloudflare.com/trusted-agent-delegation/",
+            "pub_date": "Thu, 05 Nov 2026 17:03:04 GMT",
+            "title": "Agents aren\u2019t humans (but they kinda are)"
+          },
+          {
+            "guid": "01M6HZ245M2MBZAF7ZQXKC85X6",
+            "link": "https://blog.cloudflare.com/personal-agents-visibility-control/",
+            "pub_date": "Wed, 04 Nov 2026 14:00:00 GMT",
+            "title": "See the agents, set the terms: New visibility and control for personal agents"
+          }
+        ]
+      },
+      "error": null,
+      "http_status": 200,
+      "id": "cf-blog",
+      "kind": "rss",
+      "last_ok_data": null,
+      "last_ok_date": "2026-12-06",
+      "monitor": "kill-trigger",
+      "status": "OK",
+      "url": "https://blog.cloudflare.com/rss/"
+    },
+    {
+      "data": {
+        "items": [
+          {
+            "guid": "https://developers.cloudflare.com/changelog/post/2026-12-04-policies/",
+            "link": "https://developers.cloudflare.com/changelog/post/2026-12-04-policies/",
+            "pub_date": "Fri, 04 Dec 2026 00:00:00 GMT",
+            "title": "AI Gateway - Control spend and model access with AI Gateway policies"
+          },
+          {
+            "guid": "https://developers.cloudflare.com/changelog/post/2026-12-04-kitesurf-updates/",
+            "link": "https://developers.cloudflare.com/changelog/post/2026-12-04-kitesurf-updates/",
+            "pub_date": "Fri, 04 Dec 2026 00:00:00 GMT",
+            "title": "Browser Run - Kitesurf adds WebMCP updates, custom elements, and rendering improvements"
+          },
+          {
+            "guid": "https://developers.cloudflare.com/changelog/post/2026-12-03-self-serve-user-recovery/",
+            "link": "https://developers.cloudflare.com/changelog/post/2026-12-03-self-serve-user-recovery/",
+            "pub_date": "Fri, 04 Dec 2026 00:00:00 GMT",
+            "title": "Cloudflare Fundamentals - Recover access to your User Profile after losing your 2FA device."
+          },
+          {
+            "guid": "https://developers.cloudflare.com/changelog/post/2026-12-04-consume-latency/",
+            "link": "https://developers.cloudflare.com/changelog/post/2026-12-04-consume-latency/",
+            "pub_date": "Fri, 04 Dec 2026 00:00:00 GMT",
+            "title": "K2 - Lower latency and higher throughput for K2 Consume"
+          },
+          {
+            "guid": "https://developers.cloudflare.com/changelog/post/2026-12-03-basin-catalog-object-rbac/",
+            "link": "https://developers.cloudflare.com/changelog/post/2026-12-03-basin-catalog-object-rbac/",
+            "pub_date": "Thu, 03 Dec 2026 00:00:00 GMT",
+            "title": "Basin Catalog, Basin - Basin Catalog now supports object-level role-based access control"
+          },
+          {
+            "guid": "https://developers.cloudflare.com/changelog/post/2026-12-03-json-document-size-limit-increase/",
+            "link": "https://developers.cloudflare.com/changelog/post/2026-12-03-json-document-size-limit-increase/",
+            "pub_date": "Thu, 03 Dec 2026 00:00:00 GMT",
+            "title": "Basin SQL, Basin - Basin SQL JSON functions now support documents up to 16 MiB"
+          },
+          {
+            "guid": "https://developers.cloudflare.com/changelog/post/2026-12-03-event-subscriptions/",
+            "link": "https://developers.cloudflare.com/changelog/post/2026-12-03-event-subscriptions/",
+            "pub_date": "Thu, 03 Dec 2026 00:00:00 GMT",
+            "title": "Stream, Queues - Subscribe to Stream events with Queues"
+          },
+          {
+            "guid": "https://developers.cloudflare.com/changelog/post/2026-12-03-disconnect-replicas-dashboard/",
+            "link": "https://developers.cloudflare.com/changelog/post/2026-12-03-disconnect-replicas-dashboard/",
+            "pub_date": "Thu, 03 Dec 2026 00:00:00 GMT",
+            "title": "Cloudflare Tunnel, Cloudflare Tunnel for SASE - Disconnect Cloudflare Tunnel replicas from the dashboard"
+          },
+          {
+            "guid": "https://developers.cloudflare.com/changelog/post/2026-12-03-workerd-self-hosted-durable-objects/",
+            "link": "https://developers.cloudflare.com/changelog/post/2026-12-03-workerd-self-hosted-durable-objects/",
+            "pub_date": "Thu, 03 Dec 2026 00:00:00 GMT",
+            "title": "Workers, Durable Objects - Self-host Workers and Durable Objects with workerd clustering (experimental)"
+          },
+          {
+            "guid": "https://developers.cloudflare.com/changelog/post/2026-12-02-multi-provider-routing/",
+            "link": "https://developers.cloudflare.com/changelog/post/2026-12-02-multi-provider-routing/",
+            "pub_date": "Wed, 02 Dec 2026 00:00:00 GMT",
+            "title": "AI Gateway - Route requests to any provider that offers a model with multi-provider routing"
+          },
+          {
+            "guid": "https://developers.cloudflare.com/changelog/post/2026-12-02-google-cloud-support/",
+            "link": "https://developers.cloudflare.com/changelog/post/2026-12-02-google-cloud-support/",
+            "pub_date": "Wed, 02 Dec 2026 00:00:00 GMT",
+            "title": "Cloud Workload Security - Cloud Workload Security supports Google Cloud"
+          },
+          {
+            "guid": "https://developers.cloudflare.com/changelog/post/2026-12-02-static-route-redistribution/",
+            "link": "https://developers.cloudflare.com/changelog/post/2026-12-02-static-route-redistribution/",
+            "pub_date": "Wed, 02 Dec 2026 00:00:00 GMT",
+            "title": "Cloudflare WAN, Magic Transit, Cloudflare One - Control static route redistribution to BGP peers"
+          },
+          {
+            "guid": "https://developers.cloudflare.com/changelog/post/2026-12-02-stream-binding-clips-captions-tokens/",
+            "link": "https://developers.cloudflare.com/changelog/post/2026-12-02-stream-binding-clips-captions-tokens/",
+            "pub_date": "Wed, 02 Dec 2026 00:00:00 GMT",
+            "title": "Stream - Clip videos, get caption files, and customize signed tokens with the Stream binding"
+          },
+          {
+            "guid": "https://developers.cloudflare.com/changelog/post/2026-12-02-turnstile-in-china/",
+            "link": "https://developers.cloudflare.com/changelog/post/2026-12-02-turnstile-in-china/",
+            "pub_date": "Wed, 02 Dec 2026 00:00:00 GMT",
+            "title": "Turnstile - Turnstile in China"
+          },
+          {
+            "guid": "https://developers.cloudflare.com/changelog/post/2026-12-01-warp-windows-ga/",
+            "link": "https://developers.cloudflare.com/changelog/post/2026-12-01-warp-windows-ga/",
+            "pub_date": "Tue, 01 Dec 2026 22:00:00 GMT",
+            "title": "Cloudflare One Client - Cloudflare One Client for Windows (version 2026.9.4083.0)"
+          },
+          {
+            "guid": "https://developers.cloudflare.com/changelog/post/2026-12-01-unified-routing-rate-limiting/",
+            "link": "https://developers.cloudflare.com/changelog/post/2026-12-01-unified-routing-rate-limiting/",
+            "pub_date": "Tue, 01 Dec 2026 00:00:00 GMT",
+            "title": "Cloudflare Network Firewall, Magic Transit, Cloudflare WAN - Rate limiting supported in Unified Routing"
+          },
+          {
+            "guid": "https://developers.cloudflare.com/changelog/post/2026-12-01-r2-bandwidth-limit/",
+            "link": "https://developers.cloudflare.com/changelog/post/2026-12-01-r2-bandwidth-limit/",
+            "pub_date": "Tue, 01 Dec 2026 00:00:00 GMT",
+            "title": "R2 - R2 default bandwidth limit"
+          },
+          {
+            "guid": "https://developers.cloudflare.com/changelog/post/2026-12-01-waf-release/",
+            "link": "https://developers.cloudflare.com/changelog/post/2026-12-01-waf-release/",
+            "pub_date": "Tue, 01 Dec 2026 00:00:00 GMT",
+            "title": "WAF - WAF Release - 2026-12-01"
+          },
+          {
+            "guid": "https://developers.cloudflare.com/changelog/post/scheduled-waf-release/",
+            "link": "https://developers.cloudflare.com/changelog/post/scheduled-waf-release/",
+            "pub_date": "Tue, 01 Dec 2026 00:00:00 GMT",
+            "title": "WAF - WAF Release - Scheduled changes for 2026-12-08"
+          },
+          {
+            "guid": "https://developers.cloudflare.com/changelog/post/2026-12-01-temporal-api/",
+            "link": "https://developers.cloudflare.com/changelog/post/2026-12-01-temporal-api/",
+            "pub_date": "Tue, 01 Dec 2026 00:00:00 GMT",
+            "title": "Workers - The Temporal API is now available in Workers"
+          },
+          {
+            "guid": "https://developers.cloudflare.com/changelog/post/2026-11-30-warp-linux-ga/",
+            "link": "https://developers.cloudflare.com/changelog/post/2026-11-30-warp-linux-ga/",
+            "pub_date": "Mon, 30 Nov 2026 15:27:17 GMT",
+            "title": "Cloudflare One Client - Cloudflare One Client for Linux (version 2026.9.3927.0)"
+          },
+          {
+            "guid": "https://developers.cloudflare.com/changelog/post/2026-11-30-warp-windows-ga/",
+            "link": "https://developers.cloudflare.com/changelog/post/2026-11-30-warp-windows-ga/",
+            "pub_date": "Mon, 30 Nov 2026 15:13:29 GMT",
+            "title": "Cloudflare One Client - Cloudflare One Client for Windows (version 2026.9.3927.0)"
+          },
+          {
+            "guid": "https://developers.cloudflare.com/changelog/post/2026-11-30-warp-macos-ga/",
+            "link": "https://developers.cloudflare.com/changelog/post/2026-11-30-warp-macos-ga/",
+            "pub_date": "Mon, 30 Nov 2026 15:12:20 GMT",
+            "title": "Cloudflare One Client - Cloudflare One Client for macOS (version 2026.9.3927.0)"
+          },
+          {
+            "guid": "https://developers.cloudflare.com/changelog/post/2026-11-30-custom-metadata-limit/",
+            "link": "https://developers.cloudflare.com/changelog/post/2026-11-30-custom-metadata-limit/",
+            "pub_date": "Mon, 30 Nov 2026 00:00:00 GMT",
+            "title": "AI Gateway - Send up to 10 custom metadata entries per request"
+          },
+          {
+            "guid": "https://developers.cloudflare.com/changelog/post/2026-11-30-bring-your-own-asn/",
+            "link": "https://developers.cloudflare.com/changelog/post/2026-11-30-bring-your-own-asn/",
+            "pub_date": "Mon, 30 Nov 2026 00:00:00 GMT",
+            "title": "BYOIP - Bring your own ASN with BYOIP"
+          },
+          {
+            "guid": "https://developers.cloudflare.com/changelog/post/2026-11-30-cmb-eu-analytics/",
+            "link": "https://developers.cloudflare.com/changelog/post/2026-11-30-cmb-eu-analytics/",
+            "pub_date": "Mon, 30 Nov 2026 00:00:00 GMT",
+            "title": "Load Balancing, Data Localization Suite - Load balancing analytics available with Customer Metadata Boundary set to EU"
+          },
+          {
+            "guid": "https://developers.cloudflare.com/changelog/post/2026-11-28-fetch-redirect-error/",
+            "link": "https://developers.cloudflare.com/changelog/post/2026-11-28-fetch-redirect-error/",
+            "pub_date": "Sat, 28 Nov 2026 00:00:00 GMT",
+            "title": "Workers - Reject redirects in Workers fetch requests"
+          },
+          {
+            "guid": "https://developers.cloudflare.com/changelog/post/2026-11-27-ip-asn-lists-cdn-phases/",
+            "link": "https://developers.cloudflare.com/changelog/post/2026-11-27-ip-asn-lists-cdn-phases/",
+            "pub_date": "Fri, 27 Nov 2026 00:00:00 GMT",
+            "title": "Rules - Use IP and ASN lists in response-side and other CDN rule filters"
+          },
+          {
+            "guid": "https://developers.cloudflare.com/changelog/post/2026-11-27-multipart-inspection-fields/",
+            "link": "https://developers.cloudflare.com/changelog/post/2026-11-27-multipart-inspection-fields/",
+            "pub_date": "Fri, 27 Nov 2026 00:00:00 GMT",
+            "title": "Rules - Inspect multipart part headers, preambles, and empty parts"
+          },
+          {
+            "guid": "https://developers.cloudflare.com/changelog/post/2026-11-27-parsed-response-cookies/",
+            "link": "https://developers.cloudflare.com/changelog/post/2026-11-27-parsed-response-cookies/",
+            "pub_date": "Fri, 27 Nov 2026 00:00:00 GMT",
+            "title": "Rules - Match response cookies by name in Rules expressions"
+          },
+          {
+            "guid": "https://developers.cloudflare.com/changelog/post/2026-11-27-sigv4-hmac-date-functions/",
+            "link": "https://developers.cloudflare.com/changelog/post/2026-11-27-sigv4-hmac-date-functions/",
+            "pub_date": "Fri, 27 Nov 2026 00:00:00 GMT",
+            "title": "Rules - Sign storage requests with HMAC and automatic UTC dates"
+          },
+          {
+            "guid": "https://developers.cloudflare.com/changelog/post/2026-11-25-search-for-agents/",
+            "link": "https://developers.cloudflare.com/changelog/post/2026-11-25-search-for-agents/",
+            "pub_date": "Wed, 25 Nov 2026 00:00:00 GMT",
+            "title": "AI Search - Introducing Search for Agents"
+          },
+          {
+            "guid": "https://developers.cloudflare.com/changelog/post/2026-11-25-update-sink-credentials-and-pipelines/",
+            "link": "https://developers.cloudflare.com/changelog/post/2026-11-25-update-sink-credentials-and-pipelines/",
+            "pub_date": "Wed, 25 Nov 2026 00:00:00 GMT",
+            "title": "Basin Pipelines, Basin - Pipelines Sink credentials can now be updated"
+          },
+          {
+            "guid": "https://developers.cloudflare.com/changelog/post/2026-11-25-activate-pay-as-you-go-cli-mcp/",
+            "link": "https://developers.cloudflare.com/changelog/post/2026-11-25-activate-pay-as-you-go-cli-mcp/",
+            "pub_date": "Wed, 25 Nov 2026 00:00:00 GMT",
+            "title": "Billing, Cloudflare CLI, Agents - Activate Cloudflare subscriptions from the CLI and MCP"
+          },
+          {
+            "guid": "https://developers.cloudflare.com/changelog/post/2026-11-25-appliance-dnat-translations/",
+            "link": "https://developers.cloudflare.com/changelog/post/2026-11-25-appliance-dnat-translations/",
+            "pub_date": "Wed, 25 Nov 2026 00:00:00 GMT",
+            "title": "Cloudflare One Appliance, Cloudflare One, Cloudflare WAN - Reach overlapping remote networks with DNAT translations on Cloudflare One Appliance"
+          },
+          {
+            "guid": "https://developers.cloudflare.com/changelog/post/2026-11-25-appliance-qos-provisioned-bandwidth/",
+            "link": "https://developers.cloudflare.com/changelog/post/2026-11-25-appliance-qos-provisioned-bandwidth/",
+            "pub_date": "Wed, 25 Nov 2026 00:00:00 GMT",
+            "title": "Cloudflare One Appliance, Cloudflare One, Cloudflare WAN - Prioritized traffic now takes effect on congested WAN circuits for Cloudflare One Appliance"
+          },
+          {
+            "guid": "https://developers.cloudflare.com/changelog/post/2026-11-25-d1-index-recommendations/",
+            "link": "https://developers.cloudflare.com/changelog/post/2026-11-25-d1-index-recommendations/",
+            "pub_date": "Wed, 25 Nov 2026 00:00:00 GMT",
+            "title": "D1 - D1 Insights index recommendations"
+          },
+          {
+            "guid": "https://developers.cloudflare.com/changelog/post/2026-11-25-worker-scoped-url-transformations/",
+            "link": "https://developers.cloudflare.com/changelog/post/2026-11-25-worker-scoped-url-transformations/",
+            "pub_date": "Wed, 25 Nov 2026 00:00:00 GMT",
+            "title": "Cloudflare Images, Workers - URL-based image optimization in Workers"
+          },
+          {
+            "guid": "https://developers.cloudflare.com/changelog/post/2026-11-25-dispatch-namespace-naming-rules/",
+            "link": "https://developers.cloudflare.com/changelog/post/2026-11-25-dispatch-namespace-naming-rules/",
+            "pub_date": "Wed, 25 Nov 2026 00:00:00 GMT",
+            "title": "Workers for Platforms - Dispatch namespace names now follow Worker naming rules"
+          },
+          {
+            "guid": "https://developers.cloudflare.com/changelog/post/2026-11-24-range-requests-content-encoding/",
+            "link": "https://developers.cloudflare.com/changelog/post/2026-11-24-range-requests-content-encoding/",
+            "pub_date": "Tue, 24 Nov 2026 00:00:00 GMT",
+            "title": "Cache - Range requests respect client Accept-Encoding"
+          },
+          {
+            "guid": "https://developers.cloudflare.com/changelog/post/2026-11-24-email-sending-workers-free/",
+            "link": "https://developers.cloudflare.com/changelog/post/2026-11-24-email-sending-workers-free/",
+            "pub_date": "Tue, 24 Nov 2026 00:00:00 GMT",
+            "title": "Email Service - Email Sending is now available on the Workers Free plan"
+          },
+          {
+            "guid": "https://developers.cloudflare.com/changelog/post/2026-11-24-2fa-enrollment-email-verification/",
+            "link": "https://developers.cloudflare.com/changelog/post/2026-11-24-2fa-enrollment-email-verification/",
+            "pub_date": "Tue, 24 Nov 2026 00:00:00 GMT",
+            "title": "Cloudflare Fundamentals - Set up two-factor authentication without a password"
+          },
+          {
+            "guid": "https://developers.cloudflare.com/changelog/post/2026-11-24-avif-in-polish/",
+            "link": "https://developers.cloudflare.com/changelog/post/2026-11-24-avif-in-polish/",
+            "pub_date": "Tue, 24 Nov 2026 00:00:00 GMT",
+            "title": "Cloudflare Images - Automatic AVIF conversion with Polish"
+          },
+          {
+            "guid": "https://developers.cloudflare.com/changelog/post/2026-11-24-edge-alpn/",
+            "link": "https://developers.cloudflare.com/changelog/post/2026-11-24-edge-alpn/",
+            "pub_date": "Tue, 24 Nov 2026 00:00:00 GMT",
+            "title": "Spectrum - Connect clients that require ALPN to Spectrum applications"
+          },
+          {
+            "guid": "https://developers.cloudflare.com/changelog/post/2026-11-24-ai-security-prompt-logging/",
+            "link": "https://developers.cloudflare.com/changelog/post/2026-11-24-ai-security-prompt-logging/",
+            "pub_date": "Tue, 24 Nov 2026 00:00:00 GMT",
+            "title": "WAF - Updated prompt logging for AI Security for Apps"
+          },
+          {
+            "guid": "https://developers.cloudflare.com/changelog/post/2026-11-24-emergency-waf-release/",
+            "link": "https://developers.cloudflare.com/changelog/post/2026-11-24-emergency-waf-release/",
+            "pub_date": "Tue, 24 Nov 2026 00:00:00 GMT",
+            "title": "WAF - WAF Emergency Release - 2026-11-24"
+          },
+          {
+            "guid": "https://developers.cloudflare.com/changelog/post/2026-11-23-agent-feedback/",
+            "link": "https://developers.cloudflare.com/changelog/post/2026-11-23-agent-feedback/",
+            "pub_date": "Mon, 23 Nov 2026 00:00:00 GMT",
+            "title": "Cloudflare CLI - Send feedback from the Cloudflare CLI and MCP"
+          },
+          {
+            "guid": "https://developers.cloudflare.com/changelog/post/2026-11-23-remove-foundation-dns-boolean/",
+            "link": "https://developers.cloudflare.com/changelog/post/2026-11-23-remove-foundation-dns-boolean/",
+            "pub_date": "Mon, 23 Nov 2026 00:00:00 GMT",
+            "title": "DNS - DNS settings endpoints remove deprecated Foundation DNS boolean"
+          },
+          {
+            "guid": "https://developers.cloudflare.com/changelog/post/2026-11-23-expanded-metadata-preservation/",
+            "link": "https://developers.cloudflare.com/changelog/post/2026-11-23-expanded-metadata-preservation/",
+            "pub_date": "Mon, 23 Nov 2026 00:00:00 GMT",
+            "title": "Cloudflare Images - Expanded support for EXIF, XMP, and IPTC-IIM metadata in Images"
+          },
+          {
+            "guid": "https://developers.cloudflare.com/changelog/post/2026-11-23-k2-metrics/",
+            "link": "https://developers.cloudflare.com/changelog/post/2026-11-23-k2-metrics/",
+            "pub_date": "Mon, 23 Nov 2026 00:00:00 GMT",
+            "title": "K2 - K2 metrics in the dashboard and GraphQL Analytics API"
+          }
+        ]
+      },
+      "error": null,
+      "http_status": 200,
+      "id": "cf-changelog",
+      "kind": "rss",
+      "last_ok_data": null,
+      "last_ok_date": "2026-12-06",
+      "monitor": "kill-trigger",
+      "status": "OK",
+      "url": "https://developers.cloudflare.com/changelog/rss/index.xml"
+    },
+    {
+      "data": {
+        "chain_head_sequence": 58,
+        "expected_newest_date": "2026-12-05",
+        "failed_steps_count": 0,
+        "late": false,
+        "newest_date": "2026-12-05",
+        "newest_record_sha256": "c554b852333f82866ad9ff1dd8c635e93a6817149de0fc538abdfa66e9d43046",
+        "newest_sequence": 58,
+        "newest_url": "https://headlessoracle.com/record/2026-12-05",
+        "newest_url_status": 200,
+        "ots_failed": 0,
+        "ots_pending": 1,
+        "records": 58,
+        "schema": "ho-record-index/1"
+      },
+      "error": null,
+      "http_status": 200,
+      "id": "ho-record",
+      "kind": "ho_record",
+      "last_ok_data": null,
+      "last_ok_date": "2026-12-06",
+      "monitor": "record",
+      "status": "OK",
+      "url": "https://api.headlessoracle.com/record"
+    },
+    {
+      "data": {
+        "items": [
+          {
+            "date": "2026-12-03T17:43:05Z",
+            "hit_terms": [],
+            "html_url": "https://github.com/modelcontextprotocol/modelcontextprotocol/commit/e1effa02221f6406a7ae04940df16801c9e16351",
+            "sha": "e1effa02221f6406a7ae04940df16801c9e16351"
+          },
+          {
+            "date": "2026-12-03T17:38:46Z",
+            "hit_terms": [
+              "extension"
+            ],
+            "html_url": "https://github.com/modelcontextprotocol/modelcontextprotocol/commit/123a3b3615887ae3d7694fda8adf49eba006b722",
+            "sha": "123a3b3615887ae3d7694fda8adf49eba006b722"
+          },
+          {
+            "date": "2026-12-02T19:18:23Z",
+            "hit_terms": [
+              "extension"
+            ],
+            "html_url": "https://github.com/modelcontextprotocol/modelcontextprotocol/commit/a9a45238191648195b4ebff61afe88d9dfdc0a8b",
+            "sha": "a9a45238191648195b4ebff61afe88d9dfdc0a8b"
+          },
+          {
+            "date": "2026-12-02T19:12:29Z",
+            "hit_terms": [
+              "extension"
+            ],
+            "html_url": "https://github.com/modelcontextprotocol/modelcontextprotocol/commit/273df8106b3850e69649afc33730ce8da70d0a15",
+            "sha": "273df8106b3850e69649afc33730ce8da70d0a15"
+          },
+          {
+            "date": "2026-12-02T00:29:45Z",
+            "hit_terms": [],
+            "html_url": "https://github.com/modelcontextprotocol/modelcontextprotocol/commit/d1671b88867e0a533e684deadcda3d3db8a41bfa",
+            "sha": "d1671b88867e0a533e684deadcda3d3db8a41bfa"
+          },
+          {
+            "date": "2026-12-02T00:29:32Z",
+            "hit_terms": [],
+            "html_url": "https://github.com/modelcontextprotocol/modelcontextprotocol/commit/18d06a49c3adba764a6c4405b3464c63a6e944b8",
+            "sha": "18d06a49c3adba764a6c4405b3464c63a6e944b8"
+          },
+          {
+            "date": "2026-12-01T21:08:12Z",
+            "hit_terms": [],
+            "html_url": "https://github.com/modelcontextprotocol/modelcontextprotocol/commit/fee5069554e366137914a3ca7e4616e4a545c39b",
+            "sha": "fee5069554e366137914a3ca7e4616e4a545c39b"
+          },
+          {
+            "date": "2026-12-01T20:45:12Z",
+            "hit_terms": [],
+            "html_url": "https://github.com/modelcontextprotocol/modelcontextprotocol/commit/0a263dea207861ac2366860090f035dfc834b2ca",
+            "sha": "0a263dea207861ac2366860090f035dfc834b2ca"
+          },
+          {
+            "date": "2026-12-01T07:58:56Z",
+            "hit_terms": [],
+            "html_url": "https://github.com/modelcontextprotocol/modelcontextprotocol/commit/fc5ae9668276a3acec47edcc16ef80f2e522c0f9",
+            "sha": "fc5ae9668276a3acec47edcc16ef80f2e522c0f9"
+          },
+          {
+            "date": "2026-11-30T21:25:08Z",
+            "hit_terms": [],
+            "html_url": "https://github.com/modelcontextprotocol/modelcontextprotocol/commit/d0a2822daf2abd9b22c822a1e28af938b1a93320",
+            "sha": "d0a2822daf2abd9b22c822a1e28af938b1a93320"
+          },
+          {
+            "date": "2026-11-30T21:24:57Z",
+            "hit_terms": [],
+            "html_url": "https://github.com/modelcontextprotocol/modelcontextprotocol/commit/acc40cab59cd3ec98926b2e40fbcc18d9986c051",
+            "sha": "acc40cab59cd3ec98926b2e40fbcc18d9986c051"
+          },
+          {
+            "date": "2026-11-30T21:24:27Z",
+            "hit_terms": [],
+            "html_url": "https://github.com/modelcontextprotocol/modelcontextprotocol/commit/ee0965e9addda4975645f98aee5fbadfac3c9d8b",
+            "sha": "ee0965e9addda4975645f98aee5fbadfac3c9d8b"
+          },
+          {
+            "date": "2026-11-29T02:03:10Z",
+            "hit_terms": [],
+            "html_url": "https://github.com/modelcontextprotocol/modelcontextprotocol/commit/1f91d4918d3ac1bcba1ecfa06832c2ef1429994c",
+            "sha": "1f91d4918d3ac1bcba1ecfa06832c2ef1429994c"
+          },
+          {
+            "date": "2026-11-29T01:51:15Z",
+            "hit_terms": [
+              "extension"
+            ],
+            "html_url": "https://github.com/modelcontextprotocol/modelcontextprotocol/commit/21b4e9797253b2ce6db7839fd4d635690e3dbfc3",
+            "sha": "21b4e9797253b2ce6db7839fd4d635690e3dbfc3"
+          },
+          {
+            "date": "2026-11-29T01:45:02Z",
+            "hit_terms": [],
+            "html_url": "https://github.com/modelcontextprotocol/modelcontextprotocol/commit/a00e85bc43e56c91cf4398fcff9f6e28f6907230",
+            "sha": "a00e85bc43e56c91cf4398fcff9f6e28f6907230"
+          },
+          {
+            "date": "2026-11-28T19:20:25Z",
+            "hit_terms": [],
+            "html_url": "https://github.com/modelcontextprotocol/modelcontextprotocol/commit/df96e7bd00c1f41674ae8dc7e35178c05f9fdf9f",
+            "sha": "df96e7bd00c1f41674ae8dc7e35178c05f9fdf9f"
+          },
+          {
+            "date": "2026-11-27T21:20:47Z",
+            "hit_terms": [],
+            "html_url": "https://github.com/modelcontextprotocol/modelcontextprotocol/commit/fdc75bd0668db05f5b43e4fc76c2e5aa54296a42",
+            "sha": "fdc75bd0668db05f5b43e4fc76c2e5aa54296a42"
+          },
+          {
+            "date": "2026-11-27T20:48:42Z",
+            "hit_terms": [],
+            "html_url": "https://github.com/modelcontextprotocol/modelcontextprotocol/commit/c0bdba6e1e168f8e3b3198be03282c4c0065837f",
+            "sha": "c0bdba6e1e168f8e3b3198be03282c4c0065837f"
+          },
+          {
+            "date": "2026-11-27T17:21:14Z",
+            "hit_terms": [
+              "extension"
+            ],
+            "html_url": "https://github.com/modelcontextprotocol/modelcontextprotocol/commit/bd5bc16fb0b4eee9e0a1994ffaa1d67f213865ac",
+            "sha": "bd5bc16fb0b4eee9e0a1994ffaa1d67f213865ac"
+          },
+          {
+            "date": "2026-11-26T20:04:01Z",
+            "hit_terms": [],
+            "html_url": "https://github.com/modelcontextprotocol/modelcontextprotocol/commit/024d5255eb4466ba4fab21e044b5ba84d6a79327",
+            "sha": "024d5255eb4466ba4fab21e044b5ba84d6a79327"
+          },
+          {
+            "date": "2026-11-26T19:13:40Z",
+            "hit_terms": [],
+            "html_url": "https://github.com/modelcontextprotocol/modelcontextprotocol/commit/bdfe59b8cb25b2182d7617b9426455feb406bc1b",
+            "sha": "bdfe59b8cb25b2182d7617b9426455feb406bc1b"
+          },
+          {
+            "date": "2026-11-26T19:12:55Z",
+            "hit_terms": [],
+            "html_url": "https://github.com/modelcontextprotocol/modelcontextprotocol/commit/29336ab3a9a9ae77152c94a8b35a9e61f3ea69da",
+            "sha": "29336ab3a9a9ae77152c94a8b35a9e61f3ea69da"
+          },
+          {
+            "date": "2026-11-26T19:11:40Z",
+            "hit_terms": [],
+            "html_url": "https://github.com/modelcontextprotocol/modelcontextprotocol/commit/f8c8f485d281ce8eef1f5383628cad5fe4259956",
+            "sha": "f8c8f485d281ce8eef1f5383628cad5fe4259956"
+          },
+          {
+            "date": "2026-11-24T21:51:25Z",
+            "hit_terms": [],
+            "html_url": "https://github.com/modelcontextprotocol/modelcontextprotocol/commit/2bbace557bbf2cb5d03d6f9b48905415cd7607b0",
+            "sha": "2bbace557bbf2cb5d03d6f9b48905415cd7607b0"
+          },
+          {
+            "date": "2026-11-24T21:48:36Z",
+            "hit_terms": [
+              "extension"
+            ],
+            "html_url": "https://github.com/modelcontextprotocol/modelcontextprotocol/commit/3c8eb0c4e70b0b3af6471fc0cf3419c7098fdf39",
+            "sha": "3c8eb0c4e70b0b3af6471fc0cf3419c7098fdf39"
+          },
+          {
+            "date": "2026-11-24T21:47:46Z",
+            "hit_terms": [],
+            "html_url": "https://github.com/modelcontextprotocol/modelcontextprotocol/commit/b7a22b5b15a5db59de002a08699091e0808b7784",
+            "sha": "b7a22b5b15a5db59de002a08699091e0808b7784"
+          },
+          {
+            "date": "2026-11-24T17:43:14Z",
+            "hit_terms": [],
+            "html_url": "https://github.com/modelcontextprotocol/modelcontextprotocol/commit/50145009cb63c9363962408fcdb0758adcadc87b",
+            "sha": "50145009cb63c9363962408fcdb0758adcadc87b"
+          },
+          {
+            "date": "2026-11-24T17:39:34Z",
+            "hit_terms": [],
+            "html_url": "https://github.com/modelcontextprotocol/modelcontextprotocol/commit/b878313e34638206d13ddd9df57501567fac58fc",
+            "sha": "b878313e34638206d13ddd9df57501567fac58fc"
+          },
+          {
+            "date": "2026-11-23T15:22:02Z",
+            "hit_terms": [],
+            "html_url": "https://github.com/modelcontextprotocol/modelcontextprotocol/commit/b0be8f0f2481be8d5ea5294cf3fa57cd03cedc48",
+            "sha": "b0be8f0f2481be8d5ea5294cf3fa57cd03cedc48"
+          },
+          {
+            "date": "2026-11-23T08:54:08Z",
+            "hit_terms": [
+              "extension"
+            ],
+            "html_url": "https://github.com/modelcontextprotocol/modelcontextprotocol/commit/1c5f400671ba9ac6d558de907b815be4d2c37548",
+            "sha": "1c5f400671ba9ac6d558de907b815be4d2c37548"
+          }
+        ]
+      },
+      "error": null,
+      "http_status": 200,
+      "id": "mcp-commits",
+      "kind": "gh_commits",
+      "last_ok_data": null,
+      "last_ok_date": "2026-12-06",
+      "monitor": "mcp-registry",
+      "status": "OK",
+      "url": "https://api.github.com/repos/modelcontextprotocol/modelcontextprotocol/commits?per_page=30"
+    },
+    {
+      "data": {
+        "comments": 1,
+        "html_url": "https://github.com/modelcontextprotocol/modelcontextprotocol/pull/2133",
+        "merged": true,
+        "merged_at": "2026-01-26T23:57:49Z",
+        "number": 2133,
+        "review_comments": 44,
+        "state": "closed",
+        "title": "SEP-2133: Extensions framework for MCP",
+        "updated_at": "2026-07-12T12:11:15Z"
+      },
+      "error": null,
+      "http_status": 200,
+      "id": "mcp-pr-2133",
+      "kind": "gh_pull",
+      "last_ok_data": null,
+      "last_ok_date": "2026-12-06",
+      "monitor": "mcp-registry",
+      "status": "OK",
+      "url": "https://api.github.com/repos/modelcontextprotocol/modelcontextprotocol/pulls/2133"
+    },
+    {
+      "data": {
+        "items": [
+          {
+            "html_url": "https://github.com/modelcontextprotocol/modelcontextprotocol/pull/2848",
+            "merged_at": null,
+            "number": 2848,
+            "state": "open",
+            "title": "SEP-2848: Out-of-Band Approval for Tool Calls",
+            "updated_at": "2026-12-06T17:54:46Z"
+          },
+          {
+            "html_url": "https://github.com/modelcontextprotocol/modelcontextprotocol/pull/3627",
+            "merged_at": null,
+            "number": 3627,
+            "state": "open",
+            "title": "docs: mark Tasks support for fast-agent in the client matrix",
+            "updated_at": "2026-12-06T16:34:27Z"
+          },
+          {
+            "html_url": "https://github.com/modelcontextprotocol/modelcontextprotocol/pull/3626",
+            "merged_at": null,
+            "number": 3626,
+            "state": "open",
+            "title": "build(deps-dev): bump cross-spawn from 7.0.6 to 7.1.2 in the npm_and_yarn group across 1 directory",
+            "updated_at": "2026-12-06T12:22:39Z"
+          },
+          {
+            "html_url": "https://github.com/modelcontextprotocol/modelcontextprotocol/pull/3570",
+            "merged_at": null,
+            "number": 3570,
+            "state": "open",
+            "title": "sep(SEP-3570): promote tasks into the core protocol",
+            "updated_at": "2026-12-04T19:49:38Z"
+          },
+          {
+            "html_url": "https://github.com/modelcontextprotocol/modelcontextprotocol/pull/3537",
+            "merged_at": "2026-12-03T17:43:06Z",
+            "number": 3537,
+            "state": "closed",
+            "title": "docs: clarify opaque token validation in the authorization tutorial",
+            "updated_at": "2026-12-03T17:43:09Z"
+          },
+          {
+            "html_url": "https://github.com/modelcontextprotocol/modelcontextprotocol/pull/3617",
+            "merged_at": "2026-12-03T17:38:48Z",
+            "number": 3617,
+            "state": "closed",
+            "title": "docs: add agentgateway to the extension client matrix",
+            "updated_at": "2026-12-03T17:38:51Z"
+          },
+          {
+            "html_url": "https://github.com/modelcontextprotocol/modelcontextprotocol/pull/2007",
+            "merged_at": null,
+            "number": 2007,
+            "state": "closed",
+            "title": "SEP-2007: Add MCP Payment Support Specification",
+            "updated_at": "2026-12-03T03:48:45Z"
+          },
+          {
+            "html_url": "https://github.com/modelcontextprotocol/modelcontextprotocol/pull/3609",
+            "merged_at": null,
+            "number": 3609,
+            "state": "open",
+            "title": "sep(SEP-3609): host validation for DNS rebinding protection in Streamable HTTP",
+            "updated_at": "2026-12-03T03:06:36Z"
+          },
+          {
+            "html_url": "https://github.com/modelcontextprotocol/modelcontextprotocol/pull/3602",
+            "merged_at": null,
+            "number": 3602,
+            "state": "open",
+            "title": "sep(SEP-3602): require HTTPS for protected MCP server endpoints",
+            "updated_at": "2026-12-02T19:39:34Z"
+          },
+          {
+            "html_url": "https://github.com/modelcontextprotocol/modelcontextprotocol/pull/3616",
+            "merged_at": "2026-12-02T19:18:24Z",
+            "number": 3616,
+            "state": "closed",
+            "title": "docs: group the extension support matrix by kind of client",
+            "updated_at": "2026-12-02T19:18:27Z"
+          },
+          {
+            "html_url": "https://github.com/modelcontextprotocol/modelcontextprotocol/pull/3615",
+            "merged_at": "2026-12-02T19:12:30Z",
+            "number": 3615,
+            "state": "closed",
+            "title": "docs: fit the extension support matrix without horizontal scrolling",
+            "updated_at": "2026-12-02T19:12:33Z"
+          },
+          {
+            "html_url": "https://github.com/modelcontextprotocol/modelcontextprotocol/pull/2858",
+            "merged_at": "2026-06-04T19:16:55Z",
+            "number": 2858,
+            "state": "closed",
+            "title": "Authorization spec split",
+            "updated_at": "2026-12-02T09:41:23Z"
+          },
+          {
+            "html_url": "https://github.com/modelcontextprotocol/modelcontextprotocol/pull/3613",
+            "merged_at": "2026-12-02T00:29:46Z",
+            "number": 3613,
+            "state": "closed",
+            "title": "docs: add Eve, Hermes Agent and OpenClaw to the client matrix with webhook Events support",
+            "updated_at": "2026-12-02T00:29:49Z"
+          },
+          {
+            "html_url": "https://github.com/modelcontextprotocol/modelcontextprotocol/pull/3612",
+            "merged_at": "2026-12-02T00:29:33Z",
+            "number": 3612,
+            "state": "closed",
+            "title": "docs: mark Events support for Postman in the client matrix",
+            "updated_at": "2026-12-02T00:29:36Z"
+          },
+          {
+            "html_url": "https://github.com/modelcontextprotocol/modelcontextprotocol/pull/3611",
+            "merged_at": "2026-12-01T21:08:13Z",
+            "number": 3611,
+            "state": "closed",
+            "title": "docs: move former maintainers to emeritus",
+            "updated_at": "2026-12-01T21:08:15Z"
+          },
+          {
+            "html_url": "https://github.com/modelcontextprotocol/modelcontextprotocol/pull/3610",
+            "merged_at": "2026-12-01T20:45:13Z",
+            "number": 3610,
+            "state": "closed",
+            "title": "chore: update who SEP automation counts as sponsors",
+            "updated_at": "2026-12-01T20:45:16Z"
+          },
+          {
+            "html_url": "https://github.com/modelcontextprotocol/modelcontextprotocol/pull/3608",
+            "merged_at": "2026-12-01T07:58:58Z",
+            "number": 3608,
+            "state": "closed",
+            "title": "docs: name Events delivery modes in the client matrix and add fast-agent",
+            "updated_at": "2026-12-01T07:59:01Z"
+          },
+          {
+            "html_url": "https://github.com/modelcontextprotocol/modelcontextprotocol/pull/3605",
+            "merged_at": "2026-11-30T21:25:10Z",
+            "number": 3605,
+            "state": "closed",
+            "title": "build(deps-dev): bump mint from 4.3.75 to 4.3.96",
+            "updated_at": "2026-11-30T21:25:12Z"
+          },
+          {
+            "html_url": "https://github.com/modelcontextprotocol/modelcontextprotocol/pull/3606",
+            "merged_at": "2026-11-30T21:24:58Z",
+            "number": 3606,
+            "state": "closed",
+            "title": "build(deps-dev): bump typescript-eslint from 8.73.0 to 8.74.0",
+            "updated_at": "2026-11-30T21:25:01Z"
+          },
+          {
+            "html_url": "https://github.com/modelcontextprotocol/modelcontextprotocol/pull/3607",
+            "merged_at": "2026-11-30T21:24:29Z",
+            "number": 3607,
+            "state": "closed",
+            "title": "ci: run the bot jobs in environments",
+            "updated_at": "2026-11-30T21:24:31Z"
+          },
+          {
+            "html_url": "https://github.com/modelcontextprotocol/modelcontextprotocol/pull/3094",
+            "merged_at": null,
+            "number": 3094,
+            "state": "closed",
+            "title": "SEP-3094: Granular Citations Format",
+            "updated_at": "2026-11-29T22:42:29Z"
+          },
+          {
+            "html_url": "https://github.com/modelcontextprotocol/modelcontextprotocol/pull/3601",
+            "merged_at": "2026-11-29T02:03:12Z",
+            "number": 3601,
+            "state": "closed",
+            "title": "docs: pin versions in local server examples",
+            "updated_at": "2026-11-29T02:03:14Z"
+          },
+          {
+            "html_url": "https://github.com/modelcontextprotocol/modelcontextprotocol/pull/3600",
+            "merged_at": "2026-11-29T01:51:16Z",
+            "number": 3600,
+            "state": "closed",
+            "title": "docs: remove PostHog Code from the extension support matrix",
+            "updated_at": "2026-11-29T01:51:18Z"
+          },
+          {
+            "html_url": "https://github.com/modelcontextprotocol/modelcontextprotocol/pull/3599",
+            "merged_at": "2026-11-29T01:45:03Z",
+            "number": 3599,
+            "state": "closed",
+            "title": "docs(community): update King Yew Choo's handles in the FSIG charter",
+            "updated_at": "2026-11-29T01:45:06Z"
+          },
+          {
+            "html_url": "https://github.com/modelcontextprotocol/modelcontextprotocol/pull/1913",
+            "merged_at": null,
+            "number": 1913,
+            "state": "open",
+            "title": "SEP-1913: Trust and Sensitivity Annotations",
+            "updated_at": "2026-11-28T19:51:08Z"
+          },
+          {
+            "html_url": "https://github.com/modelcontextprotocol/modelcontextprotocol/pull/3415",
+            "merged_at": "2026-11-19T15:06:35Z",
+            "number": 3415,
+            "state": "closed",
+            "title": "sep(SEP-3415): Events Extension",
+            "updated_at": "2026-11-28T19:50:42Z"
+          },
+          {
+            "html_url": "https://github.com/modelcontextprotocol/modelcontextprotocol/pull/2793",
+            "merged_at": null,
+            "number": 2793,
+            "state": "closed",
+            "title": "SEP-2793: Tool Risk Metadata",
+            "updated_at": "2026-11-28T19:49:13Z"
+          },
+          {
+            "html_url": "https://github.com/modelcontextprotocol/modelcontextprotocol/pull/3598",
+            "merged_at": "2026-11-28T19:20:27Z",
+            "number": 3598,
+            "state": "closed",
+            "title": "feat(blog): show four authors on share cards before \"and N more\"",
+            "updated_at": "2026-11-28T19:20:27Z"
+          },
+          {
+            "html_url": "https://github.com/modelcontextprotocol/modelcontextprotocol/pull/3313",
+            "merged_at": null,
+            "number": 3313,
+            "state": "open",
+            "title": "SEP: Structured Tool-Failure Classification (ToolFailure)",
+            "updated_at": "2026-11-28T19:18:07Z"
+          },
+          {
+            "html_url": "https://github.com/modelcontextprotocol/modelcontextprotocol/pull/3371",
+            "merged_at": null,
+            "number": 3371,
+            "state": "open",
+            "title": "sep(SEP-3371): consistent SDK extension points",
+            "updated_at": "2026-11-28T08:03:58Z"
+          }
+        ]
+      },
+      "error": null,
+      "http_status": 200,
+      "id": "mcp-pulls-updated",
+      "kind": "gh_pulls_list",
+      "last_ok_data": null,
+      "last_ok_date": "2026-12-06",
+      "monitor": "mcp-registry",
+      "status": "OK",
+      "url": "https://api.github.com/repos/modelcontextprotocol/modelcontextprotocol/pulls?state=all&sort=updated&direction=desc&per_page=30"
+    },
+    {
+      "data": {
+        "closed_at": null,
+        "comments": 3,
+        "html_url": "https://github.com/x402-foundation/x402/issues/2291",
+        "labels": [],
+        "last_comment": {
+          "created_at": "2026-06-23T09:48:43Z",
+          "html_url": "https://github.com/x402-foundation/x402/issues/2291#issuecomment-4777923278",
+          "id": 4777923278
+        },
+        "number": 2291,
+        "state": "open",
+        "title": "x402-signals v0.2.0 (refund + fulfillment patterns) \u2014 Foundation review welcome",
+        "updated_at": "2026-06-23T09:48:43Z"
+      },
+      "error": null,
+      "http_status": 200,
+      "id": "x402-issue-2291",
+      "kind": "gh_issue",
+      "last_ok_data": null,
+      "last_ok_date": "2026-12-06",
+      "monitor": "x402-issues",
+      "status": "OK",
+      "url": "https://api.github.com/repos/x402-foundation/x402/issues/2291"
+    },
+    {
+      "data": {
+        "closed_at": null,
+        "comments": 246,
+        "html_url": "https://github.com/x402-foundation/x402/issues/2332",
+        "labels": [],
+        "last_comment": {
+          "created_at": "2026-12-01T04:23:47Z",
+          "html_url": "https://github.com/x402-foundation/x402/issues/2332#issuecomment-7300691178",
+          "id": 7300691178
+        },
+        "number": 2332,
+        "state": "open",
+        "title": "Post-settlement accountability layer: tamper-evident proof of agent action after payment",
+        "updated_at": "2026-12-01T04:23:47Z"
+      },
+      "error": null,
+      "http_status": 200,
+      "id": "x402-issue-2332",
+      "kind": "gh_issue",
+      "last_ok_data": null,
+      "last_ok_date": "2026-12-06",
+      "monitor": "x402-issues",
+      "status": "OK",
+      "url": "https://api.github.com/repos/x402-foundation/x402/issues/2332"
+    },
+    {
+      "data": {
+        "closed_at": null,
+        "comments": 29,
+        "html_url": "https://github.com/x402-foundation/x402/issues/2357",
+        "labels": [],
+        "last_comment": {
+          "created_at": "2026-12-01T07:06:16Z",
+          "html_url": "https://github.com/x402-foundation/x402/issues/2357#issuecomment-7303649478",
+          "id": 7303649478
+        },
+        "number": 2357,
+        "state": "open",
+        "title": "Proposal: STARK receipt extension for cryptographic payment proof in PAYMENT-RESPONSE",
+        "updated_at": "2026-12-01T07:06:16Z"
+      },
+      "error": null,
+      "http_status": 200,
+      "id": "x402-issue-2357",
+      "kind": "gh_issue",
+      "last_ok_data": null,
+      "last_ok_date": "2026-12-06",
+      "monitor": "x402-issues",
+      "status": "OK",
+      "url": "https://api.github.com/repos/x402-foundation/x402/issues/2357"
+    }
+  ]
+}
