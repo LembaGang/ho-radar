@@ -1,0 +1,241 @@
+{
+  "date": "2026-12-08",
+  "exit_code": 0,
+  "generated_at": "2026-12-08T21:32:01Z",
+  "monitors": {
+    "kill-trigger": {
+      "degraded": [],
+      "sources": [
+        {
+          "hits": [],
+          "id": "agt-commits",
+          "moved": false,
+          "other_new_count": 13,
+          "status": "OK"
+        },
+        {
+          "hits": [],
+          "id": "agt-releases",
+          "moved": false,
+          "other_new_count": 0,
+          "status": "OK"
+        },
+        {
+          "hits": [],
+          "id": "cf-blog",
+          "moved": false,
+          "other_new_count": 1,
+          "status": "OK"
+        },
+        {
+          "hits": [],
+          "id": "cf-changelog",
+          "moved": false,
+          "other_new_count": 8,
+          "status": "OK"
+        }
+      ],
+      "verdict": "QUIET"
+    },
+    "mcp-registry": {
+      "degraded": [],
+      "sources": [
+        {
+          "hits": [
+            {
+              "date": "2026-12-08T12:43:07Z",
+              "hit_terms": [
+                "extension"
+              ],
+              "html_url": "https://github.com/modelcontextprotocol/modelcontextprotocol/commit/8ac6f19d8ba53dde4860021ab9e7f3e1187f120f",
+              "sha": "8ac6f19d8ba53dde4860021ab9e7f3e1187f120f"
+            }
+          ],
+          "id": "mcp-commits",
+          "moved": true,
+          "other_new_count": 0,
+          "status": "OK"
+        },
+        {
+          "changes": [],
+          "id": "mcp-pr-2133",
+          "moved": false,
+          "status": "OK"
+        },
+        {
+          "hits": [
+            {
+              "html_url": "https://github.com/modelcontextprotocol/modelcontextprotocol/pull/3633",
+              "merged_at": null,
+              "number": 3633,
+              "state": "closed",
+              "title": "docs: add Mastra to the extension client matrix with Skills support",
+              "updated_at": "2026-12-08T03:37:25Z"
+            },
+            {
+              "html_url": "https://github.com/modelcontextprotocol/modelcontextprotocol/pull/3634",
+              "merged_at": "2026-12-08T12:43:07Z",
+              "number": 3634,
+              "state": "closed",
+              "title": "docs: add seven clients to the extension matrix",
+              "updated_at": "2026-12-08T12:43:11Z"
+            },
+            {
+              "html_url": "https://github.com/modelcontextprotocol/modelcontextprotocol/pull/3635",
+              "merged_at": null,
+              "number": 3635,
+              "state": "open",
+              "title": "sep(SEP-3635): propose file uploads and downloads extension",
+              "updated_at": "2026-12-08T13:16:30Z"
+            }
+          ],
+          "id": "mcp-pulls-updated",
+          "moved": true,
+          "other_new_count": 8,
+          "status": "OK"
+        }
+      ],
+      "verdict": "MOVED"
+    },
+    "record": {
+      "checks": {
+        "advanced_since_previous": true,
+        "newest_is_expected": true,
+        "newest_is_yesterday": true,
+        "newest_url_ok": true,
+        "no_failed_steps": true,
+        "no_ots_failed": true,
+        "not_late": true,
+        "sequence_not_regressed": true
+      },
+      "degraded": [],
+      "sources": [
+        {
+          "id": "ho-record",
+          "moved": false,
+          "status": "OK"
+        }
+      ],
+      "verdict": "OK"
+    },
+    "x402-issues": {
+      "degraded": [],
+      "sources": [
+        {
+          "hits": [
+            {
+              "date": "2026-12-08T15:34:38Z",
+              "hit_terms": [],
+              "html_url": "https://github.com/giskard09/argentum-core/commit/2ba2eed6bbad2594d1a1f12ede1678101fc7bd32",
+              "sha": "2ba2eed6bbad2594d1a1f12ede1678101fc7bd32"
+            },
+            {
+              "date": "2026-12-08T16:04:52Z",
+              "hit_terms": [],
+              "html_url": "https://github.com/giskard09/argentum-core/commit/2c4e611e1e02e13eda6e45f7a27f8ea75f9b31c1",
+              "sha": "2c4e611e1e02e13eda6e45f7a27f8ea75f9b31c1"
+            },
+            {
+              "date": "2026-12-08T21:13:28Z",
+              "hit_terms": [],
+              "html_url": "https://github.com/giskard09/argentum-core/commit/2d86975fff0ebb125604dab59006fdfa1b27412f",
+              "sha": "2d86975fff0ebb125604dab59006fdfa1b27412f"
+            },
+            {
+              "date": "2026-12-08T01:06:39Z",
+              "hit_terms": [],
+              "html_url": "https://github.com/giskard09/argentum-core/commit/4584f768c8d9b2e7141764d0aed86481ef6fc60e",
+              "sha": "4584f768c8d9b2e7141764d0aed86481ef6fc60e"
+            },
+            {
+              "date": "2026-12-08T15:45:01Z",
+              "hit_terms": [],
+              "html_url": "https://github.com/giskard09/argentum-core/commit/550f3ed34da9a3c8a5e342ddf1b43eefa8f2b581",
+              "sha": "550f3ed34da9a3c8a5e342ddf1b43eefa8f2b581"
+            },
+            {
+              "date": "2026-12-08T15:39:47Z",
+              "hit_terms": [],
+              "html_url": "https://github.com/giskard09/argentum-core/commit/6066005fa307771877ca7eb54a2e3e5e6a668727",
+              "sha": "6066005fa307771877ca7eb54a2e3e5e6a668727"
+            },
+            {
+              "date": "2026-12-08T15:41:26Z",
+              "hit_terms": [],
+              "html_url": "https://github.com/giskard09/argentum-core/commit/6f59cdac0f6e62894bbfa9f53e318be9722da10f",
+              "sha": "6f59cdac0f6e62894bbfa9f53e318be9722da10f"
+            },
+            {
+              "date": "2026-12-08T01:04:11Z",
+              "hit_terms": [],
+              "html_url": "https://github.com/giskard09/argentum-core/commit/ad7b3aecce3e77e0fd3857b0aa146e34e1afb4fe",
+              "sha": "ad7b3aecce3e77e0fd3857b0aa146e34e1afb4fe"
+            },
+            {
+              "date": "2026-12-08T16:02:48Z",
+              "hit_terms": [],
+              "html_url": "https://github.com/giskard09/argentum-core/commit/bc0b5da891a3e50cea81f37f7d247cc347d5bb0d",
+              "sha": "bc0b5da891a3e50cea81f37f7d247cc347d5bb0d"
+            },
+            {
+              "date": "2026-12-08T21:22:16Z",
+              "hit_terms": [],
+              "html_url": "https://github.com/giskard09/argentum-core/commit/d26b8e0950d8277bb245798e91662734b70a21f8",
+              "sha": "d26b8e0950d8277bb245798e91662734b70a21f8"
+            },
+            {
+              "date": "2026-12-08T15:36:01Z",
+              "hit_terms": [],
+              "html_url": "https://github.com/giskard09/argentum-core/commit/ee46fac6547dff394dc666b17f08b17656b566da",
+              "sha": "ee46fac6547dff394dc666b17f08b17656b566da"
+            },
+            {
+              "date": "2026-12-08T21:18:15Z",
+              "hit_terms": [],
+              "html_url": "https://github.com/giskard09/argentum-core/commit/f6fd94ed8d43602ecd77f55268065483d5a4609d",
+              "sha": "f6fd94ed8d43602ecd77f55268065483d5a4609d"
+            },
+            {
+              "date": "2026-12-08T16:01:56Z",
+              "hit_terms": [],
+              "html_url": "https://github.com/giskard09/argentum-core/commit/fe58373a4ba02921bf0d8642864d05c1376adf0e",
+              "sha": "fe58373a4ba02921bf0d8642864d05c1376adf0e"
+            }
+          ],
+          "id": "argentum-core-commits",
+          "moved": true,
+          "other_new_count": 0,
+          "status": "OK"
+        },
+        {
+          "hits": [],
+          "id": "argentum-core-releases",
+          "moved": false,
+          "other_new_count": 0,
+          "status": "OK"
+        },
+        {
+          "changes": [],
+          "id": "x402-issue-2291",
+          "moved": false,
+          "status": "OK"
+        },
+        {
+          "changes": [],
+          "id": "x402-issue-2332",
+          "moved": false,
+          "status": "OK"
+        },
+        {
+          "changes": [],
+          "id": "x402-issue-2357",
+          "moved": false,
+          "status": "OK"
+        }
+      ],
+      "verdict": "MOVED"
+    }
+  },
+  "previous_date": "2026-12-07",
+  "schema": "ho-radar-summary/1"
+}
