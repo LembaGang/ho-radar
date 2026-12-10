@@ -1,0 +1,165 @@
+{
+  "date": "2026-12-10",
+  "exit_code": 2,
+  "generated_at": "2026-12-10T00:18:48Z",
+  "monitors": {
+    "kill-trigger": {
+      "degraded": [],
+      "sources": [
+        {
+          "hits": [],
+          "id": "agt-commits",
+          "moved": false,
+          "other_new_count": 0,
+          "status": "OK"
+        },
+        {
+          "hits": [],
+          "id": "agt-releases",
+          "moved": false,
+          "other_new_count": 0,
+          "status": "OK"
+        },
+        {
+          "hits": [],
+          "id": "cf-blog",
+          "moved": false,
+          "other_new_count": 3,
+          "status": "OK"
+        },
+        {
+          "hits": [],
+          "id": "cf-changelog",
+          "moved": false,
+          "other_new_count": 11,
+          "status": "OK"
+        }
+      ],
+      "verdict": "QUIET"
+    },
+    "mcp-registry": {
+      "degraded": [],
+      "sources": [
+        {
+          "hits": [],
+          "id": "mcp-commits",
+          "moved": false,
+          "other_new_count": 0,
+          "status": "OK"
+        },
+        {
+          "changes": [],
+          "id": "mcp-pr-2133",
+          "moved": false,
+          "status": "OK"
+        },
+        {
+          "hits": [],
+          "id": "mcp-pulls-updated",
+          "moved": false,
+          "other_new_count": 4,
+          "status": "OK"
+        }
+      ],
+      "verdict": "QUIET"
+    },
+    "record": {
+      "checks": {
+        "advanced_since_previous": true,
+        "newest_is_expected": false,
+        "newest_is_yesterday": false,
+        "newest_url_ok": true,
+        "no_failed_steps": true,
+        "no_ots_failed": true,
+        "not_late": true,
+        "sequence_not_regressed": true
+      },
+      "degraded": [],
+      "sources": [
+        {
+          "id": "ho-record",
+          "moved": false,
+          "status": "OK"
+        }
+      ],
+      "verdict": "INCIDENT"
+    },
+    "x402-issues": {
+      "degraded": [],
+      "sources": [
+        {
+          "hits": [
+            {
+              "date": "2026-12-09T11:06:22Z",
+              "hit_terms": [],
+              "html_url": "https://github.com/giskard09/argentum-core/commit/51c73db2447e2f369c5a43063de657dcfc2304cd",
+              "sha": "51c73db2447e2f369c5a43063de657dcfc2304cd"
+            },
+            {
+              "date": "2026-12-09T11:04:14Z",
+              "hit_terms": [],
+              "html_url": "https://github.com/giskard09/argentum-core/commit/6018fa69b3e90b4b2c9a9dc16c12554e4e999b9a",
+              "sha": "6018fa69b3e90b4b2c9a9dc16c12554e4e999b9a"
+            },
+            {
+              "date": "2026-12-09T11:32:37Z",
+              "hit_terms": [],
+              "html_url": "https://github.com/giskard09/argentum-core/commit/8d1568977e4b516f04690ff7e9103217e2ed9700",
+              "sha": "8d1568977e4b516f04690ff7e9103217e2ed9700"
+            },
+            {
+              "date": "2026-12-09T11:07:53Z",
+              "hit_terms": [],
+              "html_url": "https://github.com/giskard09/argentum-core/commit/b4a768eb084dcde7c6a1eb2c63693afdbf47e0a4",
+              "sha": "b4a768eb084dcde7c6a1eb2c63693afdbf47e0a4"
+            },
+            {
+              "date": "2026-12-09T11:27:34Z",
+              "hit_terms": [],
+              "html_url": "https://github.com/giskard09/argentum-core/commit/c168b49d596b2f8d702cc2b8db4d25cf0a6f984d",
+              "sha": "c168b49d596b2f8d702cc2b8db4d25cf0a6f984d"
+            },
+            {
+              "date": "2026-12-09T11:30:23Z",
+              "hit_terms": [],
+              "html_url": "https://github.com/giskard09/argentum-core/commit/f24275ef766622c97d515fd68e107e27ec38a998",
+              "sha": "f24275ef766622c97d515fd68e107e27ec38a998"
+            }
+          ],
+          "id": "argentum-core-commits",
+          "moved": true,
+          "other_new_count": 0,
+          "status": "OK"
+        },
+        {
+          "hits": [],
+          "id": "argentum-core-releases",
+          "moved": false,
+          "other_new_count": 0,
+          "status": "OK"
+        },
+        {
+          "changes": [],
+          "id": "x402-issue-2291",
+          "moved": false,
+          "status": "OK"
+        },
+        {
+          "changes": [],
+          "id": "x402-issue-2332",
+          "moved": false,
+          "status": "OK"
+        },
+        {
+          "changes": [],
+          "id": "x402-issue-2357",
+          "moved": false,
+          "status": "OK"
+        }
+      ],
+      "verdict": "MOVED"
+    }
+  },
+  "previous_date": "2026-12-08",
+  "schema": "ho-radar-summary/1"
+}
