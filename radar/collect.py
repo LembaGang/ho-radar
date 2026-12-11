@@ -722,6 +722,23 @@ def run(data_dir, date, now, fetch, sleep, clock=None):
     return summary
 
 
+# The scheduled run is at 09:37Z, after the record of the previous UTC day is
+# generated at about 09:01Z. GitHub often starts it hours late, sometimes after
+# midnight. A run that starts before this hour belongs to the previous day's
+# slot, so its default date is the previous UTC day: otherwise that day gets
+# no summary and the newest record looks two days old.
+SLOT_DAY_STARTS_HOUR = 9
+
+
+def default_date(utc_now):
+    """The date a run is filed under when --date is not given: the UTC day of
+    the 09:37Z slot it belongs to."""
+    day = utc_now.date()
+    if utc_now.hour < SLOT_DAY_STARTS_HOUR:
+        day = day - datetime.timedelta(days=1)
+    return day.isoformat()
+
+
 def main(argv=None, fetch=None, sleep=None, clock=None):
     parser = argparse.ArgumentParser(prog="radar.collect")
     parser.add_argument("--data-dir", required=True)
@@ -730,7 +747,7 @@ def main(argv=None, fetch=None, sleep=None, clock=None):
     args = parser.parse_args(argv)
 
     utc_now = datetime.datetime.now(datetime.timezone.utc)
-    date = args.date or utc_now.strftime("%Y-%m-%d")
+    date = args.date or default_date(utc_now)
     now = args.now or utc_now.strftime("%Y-%m-%dT%H:%M:%SZ")
     if not DATE_RE.match(date):
         parser.error("--date must be YYYY-MM-DD")

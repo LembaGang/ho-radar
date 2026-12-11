@@ -1195,5 +1195,47 @@ class TestB461DegradedSource(RadarCase):
             self.assertEqual(s["monitors"][mon]["degraded"], [], mon)
 
 
+class TestLateStartDate(RadarCase):
+    """GitHub starts the 09:37Z schedule hours late. A run that starts before
+    09:00Z belongs to the previous day's slot and is filed under that day."""
+
+    def at(self, text):
+        return datetime.datetime.strptime(text, "%Y-%m-%dT%H:%M:%S").replace(
+            tzinfo=datetime.timezone.utc)
+
+    def test_late_start_after_midnight_is_filed_under_the_previous_day(self):
+        self.assertEqual(collect.default_date(self.at("2026-12-11T02:50:55")), "2026-12-10")
+        self.assertEqual(collect.default_date(self.at("2026-12-10T00:18:00")), "2026-12-09")
+        self.assertEqual(collect.default_date(self.at("2026-12-11T08:59:59")), "2026-12-10")
+
+    def test_run_from_09_00_utc_is_filed_under_the_same_day(self):
+        self.assertEqual(collect.default_date(self.at("2026-12-11T09:00:00")), "2026-12-11")
+        self.assertEqual(collect.default_date(self.at("2026-12-11T09:37:00")), "2026-12-11")
+        self.assertEqual(collect.default_date(self.at("2026-12-11T23:59:59")), "2026-12-11")
+
+    def test_previous_day_crosses_month_year_and_leap_day(self):
+        self.assertEqual(collect.default_date(self.at("2027-01-01T03:00:00")), "2026-12-31")
+        self.assertEqual(collect.default_date(self.at("2028-03-01T05:00:00")), "2028-02-29")
+
+    def test_main_without_date_files_the_run_under_default_date(self):
+        self.net.follow_date(D2)
+        buf = io.StringIO()
+        with mock.patch.object(collect, "default_date", return_value=D2) as m:
+            with contextlib.redirect_stdout(buf):
+                code = collect.main(["--data-dir", self.data, "--now", D3 + "T02:50:55Z"],
+                                    fetch=self.net.fetch, sleep=self.sleeps.append)
+        self.assertEqual(m.call_count, 1)
+        self.assertEqual(code, 0)
+        s = self.summary(D2)
+        self.assertEqual(s["date"], D2)
+        self.assertEqual(s["monitors"]["record"]["verdict"], "OK")
+        self.assertFalse(os.path.exists(os.path.join(self.data, D3)))
+
+    def test_explicit_date_is_not_changed(self):
+        with mock.patch.object(collect, "default_date") as m:
+            self.run_day(D1)
+        self.assertEqual(m.call_count, 0)
+
+
 if __name__ == "__main__":
     unittest.main()

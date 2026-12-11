@@ -114,8 +114,12 @@ notifies the repository owner.
 ## Schedule
 
 `.github/workflows/radar.yml` runs daily at 09:37 UTC and on manual dispatch.
-A run started before about 09:05 UTC reports the record as INCIDENT by
-design, because the newest record is then two days old.
+GitHub often starts the scheduled run hours late, sometimes after midnight. A
+run that starts before 09:00 UTC therefore belongs to the previous day's slot
+and is filed under the previous UTC day, so every day still gets its summary
+and the record is judged against the right day. A run started between 09:00
+and about 09:05 UTC reports the record as INCIDENT by design, because the
+newest record is then two days old.
 The record of the previous UTC day is generated at about 09:01 UTC, so the run
 is placed after that publication, and off the hour because GitHub delays
 schedules that fire at the top of an hour. It runs the tests first, then the
@@ -126,7 +130,8 @@ collector, then commits `data/`.
     python3 -m unittest discover -s tests -v
     python3 -m radar.collect --data-dir data
 
-Options: `--date YYYY-MM-DD` (default: today, UTC) and `--now
+Options: `--date YYYY-MM-DD` (default: today, UTC, or the previous UTC day
+before 09:00 UTC) and `--now
 YYYY-MM-DDTHH:MM:SSZ` (default: the current UTC time). Re-running for the same
 date overwrites that date's files and still compares with the previous earlier
 date. Python 3.10 to 3.13, standard library only. If the environment variable
