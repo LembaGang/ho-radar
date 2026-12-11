@@ -1,0 +1,185 @@
+{
+  "date": "2026-12-11",
+  "exit_code": 2,
+  "generated_at": "2026-12-11T02:50:49Z",
+  "monitors": {
+    "kill-trigger": {
+      "degraded": [],
+      "sources": [
+        {
+          "hits": [],
+          "id": "agt-commits",
+          "moved": false,
+          "other_new_count": 23,
+          "status": "OK"
+        },
+        {
+          "hits": [],
+          "id": "agt-releases",
+          "moved": false,
+          "other_new_count": 0,
+          "status": "OK"
+        },
+        {
+          "hits": [],
+          "id": "cf-blog",
+          "moved": false,
+          "other_new_count": 3,
+          "status": "OK"
+        },
+        {
+          "hits": [],
+          "id": "cf-changelog",
+          "moved": false,
+          "other_new_count": 7,
+          "status": "OK"
+        }
+      ],
+      "verdict": "QUIET"
+    },
+    "mcp-registry": {
+      "degraded": [],
+      "sources": [
+        {
+          "hits": [
+            {
+              "date": "2026-12-10T17:50:55Z",
+              "hit_terms": [
+                "extension"
+              ],
+              "html_url": "https://github.com/modelcontextprotocol/modelcontextprotocol/commit/f440e1ea5997b8d47a736435652f99ccb7b5eeed",
+              "sha": "f440e1ea5997b8d47a736435652f99ccb7b5eeed"
+            }
+          ],
+          "id": "mcp-commits",
+          "moved": true,
+          "other_new_count": 0,
+          "status": "OK"
+        },
+        {
+          "changes": [],
+          "id": "mcp-pr-2133",
+          "moved": false,
+          "status": "OK"
+        },
+        {
+          "hits": [
+            {
+              "html_url": "https://github.com/modelcontextprotocol/modelcontextprotocol/pull/3371",
+              "merged_at": null,
+              "number": 3371,
+              "state": "open",
+              "title": "sep(SEP-3371): consistent SDK extension points",
+              "updated_at": "2026-12-10T00:35:57Z"
+            },
+            {
+              "html_url": "https://github.com/modelcontextprotocol/modelcontextprotocol/pull/3642",
+              "merged_at": "2026-12-10T17:50:56Z",
+              "number": 3642,
+              "state": "closed",
+              "title": "docs: add Kiro to the extension client matrix",
+              "updated_at": "2026-12-10T17:51:37Z"
+            }
+          ],
+          "id": "mcp-pulls-updated",
+          "moved": true,
+          "other_new_count": 4,
+          "status": "OK"
+        }
+      ],
+      "verdict": "MOVED"
+    },
+    "record": {
+      "checks": {
+        "advanced_since_previous": true,
+        "newest_is_expected": false,
+        "newest_is_yesterday": false,
+        "newest_url_ok": true,
+        "no_failed_steps": false,
+        "no_ots_failed": true,
+        "not_late": true,
+        "sequence_not_regressed": true
+      },
+      "degraded": [],
+      "sources": [
+        {
+          "id": "ho-record",
+          "moved": false,
+          "status": "OK"
+        }
+      ],
+      "verdict": "INCIDENT"
+    },
+    "x402-issues": {
+      "degraded": [],
+      "sources": [
+        {
+          "hits": [
+            {
+              "date": "2026-12-10T21:30:51Z",
+              "hit_terms": [],
+              "html_url": "https://github.com/giskard09/argentum-core/commit/0f34d05594a507389da51687a0817776fc949a0d",
+              "sha": "0f34d05594a507389da51687a0817776fc949a0d"
+            },
+            {
+              "date": "2026-12-10T21:38:26Z",
+              "hit_terms": [],
+              "html_url": "https://github.com/giskard09/argentum-core/commit/532995adf41656689d16590717a0eab2f2f62b94",
+              "sha": "532995adf41656689d16590717a0eab2f2f62b94"
+            },
+            {
+              "date": "2026-12-10T21:52:42Z",
+              "hit_terms": [],
+              "html_url": "https://github.com/giskard09/argentum-core/commit/638b94a2fcec3421a5924bf8281e6009a2f8999e",
+              "sha": "638b94a2fcec3421a5924bf8281e6009a2f8999e"
+            },
+            {
+              "date": "2026-12-10T21:36:58Z",
+              "hit_terms": [],
+              "html_url": "https://github.com/giskard09/argentum-core/commit/f4bc014818dece306937ac44ab9061523ad897fc",
+              "sha": "f4bc014818dece306937ac44ab9061523ad897fc"
+            },
+            {
+              "date": "2026-12-10T21:51:06Z",
+              "hit_terms": [],
+              "html_url": "https://github.com/giskard09/argentum-core/commit/f63b5cd4621023b5a18f8b1422f579412efccfb7",
+              "sha": "f63b5cd4621023b5a18f8b1422f579412efccfb7"
+            }
+          ],
+          "id": "argentum-core-commits",
+          "moved": true,
+          "other_new_count": 0,
+          "status": "OK"
+        },
+        {
+          "hits": [],
+          "id": "argentum-core-releases",
+          "moved": false,
+          "other_new_count": 0,
+          "status": "OK"
+        },
+        {
+          "changes": [],
+          "id": "x402-issue-2291",
+          "moved": false,
+          "status": "OK"
+        },
+        {
+          "changes": [],
+          "id": "x402-issue-2332",
+          "moved": false,
+          "status": "OK"
+        },
+        {
+          "changes": [],
+          "id": "x402-issue-2357",
+          "moved": false,
+          "status": "OK"
+        }
+      ],
+      "verdict": "MOVED"
+    }
+  },
+  "previous_date": "2026-12-10",
+  "schema": "ho-radar-summary/1"
+}
