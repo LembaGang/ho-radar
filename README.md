@@ -116,8 +116,10 @@ notifies the repository owner.
 `.github/workflows/radar.yml` runs daily at 09:37 UTC and on manual dispatch.
 GitHub often starts the scheduled run hours late, sometimes after midnight. A
 run that starts before 09:00 UTC therefore belongs to the previous day's slot
-and is filed under the previous UTC day, so every day still gets its summary
-and the record is judged against the right day. A run started between 09:00
+and is filed under the previous UTC day, so every day still gets its summary.
+Such a run also judges the record as of that day: the record API's
+`expected_newest_date` counts from the current UTC day, so it is moved back by
+the same number of days before it is compared. A run started between 09:00
 and about 09:05 UTC reports the record as INCIDENT by design, because the
 newest record is then two days old.
 The record of the previous UTC day is generated at about 09:01 UTC, so the run

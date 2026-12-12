@@ -462,16 +462,34 @@ def diff_source(entry, prev_obs, regex):
     return res
 
 
-def record_checks(data, date, prev=None, prev_date=None):
+def expected_for_run_date(expected, date, now):
+    """The record API's expected_newest_date is the day before the current UTC
+    day. A run filed under an earlier day (a late start, see default_date)
+    is judged as of that day, so the expectation moves back by the same number
+    of days. Otherwise it is returned unchanged."""
+    if now is None:
+        return expected
+    try:
+        shift = (datetime.date.fromisoformat(now[:10]) - datetime.date.fromisoformat(date)).days
+        if shift <= 0:
+            return expected
+        return (datetime.date.fromisoformat(expected) - datetime.timedelta(days=shift)).isoformat()
+    except (TypeError, ValueError):
+        return expected
+
+
+def record_checks(data, date, prev=None, prev_date=None, now=None):
     """Named boolean checks on the record. prev is the last good record
     observation (a data dict) and prev_date the date it was made; checks that
-    do not apply are left out."""
+    do not apply are left out. now is the run's --now time, used to judge a
+    run filed under an earlier day against that day."""
     try:
         yesterday = (datetime.date.fromisoformat(date) - datetime.timedelta(days=1)).isoformat()
     except ValueError:
         yesterday = None
+    expected = expected_for_run_date(data["expected_newest_date"], date, now)
     checks = {
-        "newest_is_expected": data["newest_date"] == data["expected_newest_date"],
+        "newest_is_expected": data["newest_date"] == expected,
         "not_late": data["late"] is False,
         "no_failed_steps": data["failed_steps_count"] == 0,
         "no_ots_failed": data["ots_failed"] == 0,
@@ -662,7 +680,7 @@ def run(data_dir, date, now, fetch, sleep, clock=None):
                 rec = [e for e in entries if e["monitor"] == "record"][0]
                 before = prev_by_id.get(rec["id"])
                 checks = record_checks(rec["data"], date, prev_observation(before),
-                                       prev_observation_date(before, prev_date))
+                                       prev_observation_date(before, prev_date), now)
                 verdict = "OK" if all(checks.values()) else "INCIDENT"
         elif any_error:
             verdict = "ERROR"

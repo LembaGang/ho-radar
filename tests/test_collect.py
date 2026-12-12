@@ -1218,7 +1218,11 @@ class TestLateStartDate(RadarCase):
         self.assertEqual(collect.default_date(self.at("2028-03-01T05:00:00")), "2028-02-29")
 
     def test_main_without_date_files_the_run_under_default_date(self):
+        # What the record API shows at 02:50Z on D3: newest D1, expected D2.
         self.net.follow_date(D2)
+        rec = self.net.json_of("ho-record")
+        rec["expected_newest_date"] = D2
+        self.net.set_json("ho-record", rec)
         buf = io.StringIO()
         with mock.patch.object(collect, "default_date", return_value=D2) as m:
             with contextlib.redirect_stdout(buf):
@@ -1235,6 +1239,58 @@ class TestLateStartDate(RadarCase):
         with mock.patch.object(collect, "default_date") as m:
             self.run_day(D1)
         self.assertEqual(m.call_count, 0)
+
+
+class TestLateStartRecordJudgement(RadarCase):
+    """A late run filed under the previous day (see default_date) is judged
+    as of that day: the record API's expected_newest_date is one day ahead of
+    the slot then, because the API counts from the current UTC day."""
+
+    def late_record(self, slot_date):
+        """What the record API shows after midnight but before 09:01Z on the
+        day after slot_date: newest is the day before slot_date, and
+        expected_newest_date is slot_date itself."""
+        self.net.follow_date(slot_date)
+        rec = self.net.json_of("ho-record")
+        rec["expected_newest_date"] = slot_date
+        self.net.set_json("ho-record", rec)
+
+    def test_late_start_after_midnight_is_ok(self):
+        self.run_day(D1)
+        self.late_record(D2)
+        code, s = self.run_day(D2, now=D3 + "T02:46:55Z", follow=False)
+        self.assertEqual(s["monitors"]["record"]["verdict"], "OK")
+        self.assertTrue(all(s["monitors"]["record"]["checks"].values()))
+        self.assertEqual(code, 0)
+
+    def test_same_record_on_the_slot_day_is_still_an_incident(self):
+        self.run_day(D1)
+        self.late_record(D2)
+        code, s = self.run_day(D2, now=D2 + "T10:00:00Z", follow=False)
+        checks = s["monitors"]["record"]["checks"]
+        self.assertEqual(s["monitors"]["record"]["verdict"], "INCIDENT")
+        self.assertEqual([k for k, v in checks.items() if not v], ["newest_is_expected"])
+        self.assertEqual(code, 2)
+
+    def test_late_start_with_a_stale_record_is_still_an_incident(self):
+        self.run_day(D1)
+        rec = self.net.json_of("ho-record")
+        rec["expected_newest_date"] = D2
+        self.net.set_json("ho-record", rec)
+        code, s = self.run_day(D2, now=D3 + "T02:46:55Z", follow=False)
+        checks = s["monitors"]["record"]["checks"]
+        self.assertEqual(s["monitors"]["record"]["verdict"], "INCIDENT")
+        self.assertFalse(checks["newest_is_expected"])
+        self.assertFalse(checks["newest_is_yesterday"])
+        self.assertEqual(code, 2)
+
+    def test_expected_for_run_date(self):
+        f = collect.expected_for_run_date
+        self.assertEqual(f("2026-12-11", "2026-12-11", "2026-12-12T02:46:55Z"), "2026-12-10")
+        self.assertEqual(f("2026-12-11", "2026-12-12", "2026-12-12T10:00:00Z"), "2026-12-11")
+        self.assertEqual(f("2026-12-11", "2026-12-12", None), "2026-12-11")
+        self.assertEqual(f("2027-01-01", "2027-01-01", "2027-01-02T03:00:00Z"), "2026-12-31")
+        self.assertEqual(f("2026-12-11", "2026-12-12", "2026-12-11T23:00:00Z"), "2026-12-11")
 
 
 if __name__ == "__main__":
