@@ -1,6 +1,6 @@
 {
   "date": "2026-12-11",
-  "generated_at": "2026-12-11T02:50:49Z",
+  "generated_at": "2026-12-12T02:46:55Z",
   "schema": "ho-radar-snapshot/1",
   "sources": [
     {
@@ -507,6 +507,18 @@
       "data": {
         "items": [
           {
+            "guid": "01M9GSE1413AYYV812NYZTW6EC",
+            "link": "https://blog.cloudflare.com/pq-your-domain/",
+            "pub_date": "Fri, 11 Dec 2026 15:59:41 GMT",
+            "title": "Ahead of the deadline: How Cloudflare is upgrading your domain's cryptography"
+          },
+          {
+            "guid": "01M9EA2X45CQ4D8QQMSFJHDW67",
+            "link": "https://blog.cloudflare.com/open-sourcing-infire/",
+            "pub_date": "Fri, 11 Dec 2026 14:00:00 GMT",
+            "title": "Open-sourcing Infire: Lessons from building an inference engine in Rust"
+          },
+          {
             "guid": "01M9G236PV6Z0GYDH07XCK7K84",
             "link": "https://blog.cloudflare.com/scaling-artifacts-to-40-million-repos/",
             "pub_date": "Thu, 10 Dec 2026 14:02:57 GMT",
@@ -613,18 +625,6 @@
             "link": "https://blog.cloudflare.com/java4shell-waf-protection/",
             "pub_date": "Wed, 18 Nov 2026 14:52:10 GMT",
             "title": "How Cloudflare WAF helps protect against Java4Shell (CVE-2026-114938)"
-          },
-          {
-            "guid": "01M7NJA4ESQ31MDVBT2RBP1ZHX",
-            "link": "https://blog.cloudflare.com/quad9-withdrawal-from-france/",
-            "pub_date": "Tue, 17 Nov 2026 20:24:27 GMT",
-            "title": "Quad9\u2019s withdrawal from France: A canary in the coal mine"
-          },
-          {
-            "guid": "01M7B8MAKWAA44XACM7ZT7P4NN",
-            "link": "https://blog.cloudflare.com/kitesurf-open-source/",
-            "pub_date": "Fri, 13 Nov 2026 20:20:21 GMT",
-            "title": "Kitesurf is now open source"
           }
         ]
       },
@@ -642,6 +642,24 @@
       "data": {
         "items": [
           {
+            "guid": "https://developers.cloudflare.com/changelog/post/2026-12-11-clef-2-workers-ai/",
+            "link": "https://developers.cloudflare.com/changelog/post/2026-12-11-clef-2-workers-ai/",
+            "pub_date": "Fri, 11 Dec 2026 17:00:00 GMT",
+            "title": "Workers AI - Introducing Clef 2: our most accurate decision model, now on Workers AI"
+          },
+          {
+            "guid": "https://developers.cloudflare.com/changelog/post/2026-12-11-search-for-agents-api/",
+            "link": "https://developers.cloudflare.com/changelog/post/2026-12-11-search-for-agents-api/",
+            "pub_date": "Fri, 11 Dec 2026 00:00:00 GMT",
+            "title": "AI Search - Turn on Search for Agents with the API"
+          },
+          {
+            "guid": "https://developers.cloudflare.com/changelog/post/2026-12-11-tls-client-key-exchange-group/",
+            "link": "https://developers.cloudflare.com/changelog/post/2026-12-11-tls-client-key-exchange-group/",
+            "pub_date": "Fri, 11 Dec 2026 00:00:00 GMT",
+            "title": "Rules - Client TLS key exchange group now available in Rulesets"
+          },
+          {
             "guid": "https://developers.cloudflare.com/changelog/post/2026-12-11-fast-preview/",
             "link": "https://developers.cloudflare.com/changelog/post/2026-12-11-fast-preview/",
             "pub_date": "Fri, 11 Dec 2026 00:00:00 GMT",
@@ -652,6 +670,12 @@
             "link": "https://developers.cloudflare.com/changelog/post/2026-12-11-one-generated-caption-per-video/",
             "pub_date": "Fri, 11 Dec 2026 00:00:00 GMT",
             "title": "Stream - One generated caption per Stream video"
+          },
+          {
+            "guid": "https://developers.cloudflare.com/changelog/post/2026-12-11-emergency-waf-release/",
+            "link": "https://developers.cloudflare.com/changelog/post/2026-12-11-emergency-waf-release/",
+            "pub_date": "Fri, 11 Dec 2026 00:00:00 GMT",
+            "title": "WAF - WAF Emergency Release - 2026-12-11"
           },
           {
             "guid": "https://developers.cloudflare.com/changelog/post/2026-12-10-policy-spend-alerts/",
@@ -670,6 +694,12 @@
             "link": "https://developers.cloudflare.com/changelog/post/2026-12-10-cws-proxy-0-3-0/",
             "pub_date": "Thu, 10 Dec 2026 00:00:00 GMT",
             "title": "Cloud Workload Security - CWS proxy 0.3.0"
+          },
+          {
+            "guid": "https://developers.cloudflare.com/changelog/post/2026-12-10-self-serve-recovery-domain-verification/",
+            "link": "https://developers.cloudflare.com/changelog/post/2026-12-10-self-serve-recovery-domain-verification/",
+            "pub_date": "Thu, 10 Dec 2026 00:00:00 GMT",
+            "title": "Cloudflare Fundamentals - Recover access to your User Profile with domain verification"
           },
           {
             "guid": "https://developers.cloudflare.com/changelog/post/2026-12-10-radar-zero-wire-cve-insights/",
@@ -910,36 +940,6 @@
             "link": "https://developers.cloudflare.com/changelog/post/2026-12-01-r2-bandwidth-limit/",
             "pub_date": "Tue, 01 Dec 2026 00:00:00 GMT",
             "title": "R2 - R2 default bandwidth limit"
-          },
-          {
-            "guid": "https://developers.cloudflare.com/changelog/post/2026-12-01-waf-release/",
-            "link": "https://developers.cloudflare.com/changelog/post/2026-12-01-waf-release/",
-            "pub_date": "Tue, 01 Dec 2026 00:00:00 GMT",
-            "title": "WAF - WAF Release - 2026-12-01"
-          },
-          {
-            "guid": "https://developers.cloudflare.com/changelog/post/2026-12-01-temporal-api/",
-            "link": "https://developers.cloudflare.com/changelog/post/2026-12-01-temporal-api/",
-            "pub_date": "Tue, 01 Dec 2026 00:00:00 GMT",
-            "title": "Workers - The Temporal API is now available in Workers"
-          },
-          {
-            "guid": "https://developers.cloudflare.com/changelog/post/2026-11-30-warp-linux-ga/",
-            "link": "https://developers.cloudflare.com/changelog/post/2026-11-30-warp-linux-ga/",
-            "pub_date": "Mon, 30 Nov 2026 15:27:17 GMT",
-            "title": "Cloudflare One Client - Cloudflare One Client for Linux (version 2026.9.3927.0)"
-          },
-          {
-            "guid": "https://developers.cloudflare.com/changelog/post/2026-11-30-warp-windows-ga/",
-            "link": "https://developers.cloudflare.com/changelog/post/2026-11-30-warp-windows-ga/",
-            "pub_date": "Mon, 30 Nov 2026 15:13:29 GMT",
-            "title": "Cloudflare One Client - Cloudflare One Client for Windows (version 2026.9.3927.0)"
-          },
-          {
-            "guid": "https://developers.cloudflare.com/changelog/post/2026-11-30-warp-macos-ga/",
-            "link": "https://developers.cloudflare.com/changelog/post/2026-11-30-warp-macos-ga/",
-            "pub_date": "Mon, 30 Nov 2026 15:12:20 GMT",
-            "title": "Cloudflare One Client - Cloudflare One Client for macOS (version 2026.9.3927.0)"
           }
         ]
       },
@@ -955,18 +955,18 @@
     },
     {
       "data": {
-        "chain_head_sequence": 62,
-        "expected_newest_date": "2026-12-10",
-        "failed_steps_count": 1,
+        "chain_head_sequence": 63,
+        "expected_newest_date": "2026-12-11",
+        "failed_steps_count": 0,
         "late": false,
-        "newest_date": "2026-12-09",
-        "newest_record_sha256": "fa7950670bffe871ee57394e2fcec8bda1e8c6897670d4770a00b523b5c2eb2a",
-        "newest_sequence": 62,
-        "newest_url": "https://headlessoracle.com/record/2026-12-09",
+        "newest_date": "2026-12-10",
+        "newest_record_sha256": "8d4b3e4751d897af62d5d10d9fab3009dc2fbce877e534e1ee90c0014aaa9f03",
+        "newest_sequence": 63,
+        "newest_url": "https://headlessoracle.com/record/2026-12-10",
         "newest_url_status": 200,
         "ots_failed": 0,
         "ots_pending": 1,
-        "records": 62,
+        "records": 63,
         "schema": "ho-record-index/1"
       },
       "error": null,
@@ -1216,6 +1216,54 @@
       "data": {
         "items": [
           {
+            "html_url": "https://github.com/modelcontextprotocol/modelcontextprotocol/pull/3646",
+            "merged_at": null,
+            "number": 3646,
+            "state": "open",
+            "title": "sep(SEP-3646): propose HTTP/2 over STDIO",
+            "updated_at": "2026-12-11T22:49:31Z"
+          },
+          {
+            "html_url": "https://github.com/modelcontextprotocol/modelcontextprotocol/pull/2598",
+            "merged_at": null,
+            "number": 2598,
+            "state": "open",
+            "title": "sep(SEP-2598): Pluggable Transports",
+            "updated_at": "2026-12-11T22:42:09Z"
+          },
+          {
+            "html_url": "https://github.com/modelcontextprotocol/modelcontextprotocol/pull/3639",
+            "merged_at": null,
+            "number": 3639,
+            "state": "open",
+            "title": "docs(community): add Content Provenance and Attribution IG charter",
+            "updated_at": "2026-12-11T20:22:29Z"
+          },
+          {
+            "html_url": "https://github.com/modelcontextprotocol/modelcontextprotocol/pull/3498",
+            "merged_at": null,
+            "number": 3498,
+            "state": "open",
+            "title": "SEP-3498: Separating Data Model from Transport Representation",
+            "updated_at": "2026-12-11T17:40:39Z"
+          },
+          {
+            "html_url": "https://github.com/modelcontextprotocol/modelcontextprotocol/pull/1933",
+            "merged_at": null,
+            "number": 1933,
+            "state": "open",
+            "title": "SEP-1933: Workload Identity Federation",
+            "updated_at": "2026-12-11T07:15:33Z"
+          },
+          {
+            "html_url": "https://github.com/modelcontextprotocol/modelcontextprotocol/pull/3643",
+            "merged_at": null,
+            "number": 3643,
+            "state": "open",
+            "title": "docs: mark Skills support for Postman in the client matrix",
+            "updated_at": "2026-12-11T04:03:41Z"
+          },
+          {
             "html_url": "https://github.com/modelcontextprotocol/modelcontextprotocol/pull/3546",
             "merged_at": null,
             "number": 3546,
@@ -1230,14 +1278,6 @@
             "state": "closed",
             "title": "docs: add Kiro to the extension client matrix",
             "updated_at": "2026-12-10T17:51:37Z"
-          },
-          {
-            "html_url": "https://github.com/modelcontextprotocol/modelcontextprotocol/pull/1933",
-            "merged_at": null,
-            "number": 1933,
-            "state": "open",
-            "title": "SEP-1933: Workload Identity Federation",
-            "updated_at": "2026-12-10T13:39:09Z"
           },
           {
             "html_url": "https://github.com/modelcontextprotocol/modelcontextprotocol/pull/3641",
@@ -1270,22 +1310,6 @@
             "state": "open",
             "title": "SEP-2848: Out-of-Band Approval for Tool Calls",
             "updated_at": "2026-12-09T12:28:05Z"
-          },
-          {
-            "html_url": "https://github.com/modelcontextprotocol/modelcontextprotocol/pull/3639",
-            "merged_at": null,
-            "number": 3639,
-            "state": "open",
-            "title": "docs(community): add Content Provenance and Attribution IG charter",
-            "updated_at": "2026-12-09T00:46:51Z"
-          },
-          {
-            "html_url": "https://github.com/modelcontextprotocol/modelcontextprotocol/pull/3498",
-            "merged_at": null,
-            "number": 3498,
-            "state": "open",
-            "title": "SEP-3498: Separating Data Model from Transport Representation",
-            "updated_at": "2026-12-08T18:27:54Z"
           },
           {
             "html_url": "https://github.com/modelcontextprotocol/modelcontextprotocol/pull/3609",
@@ -1430,30 +1454,6 @@
             "state": "open",
             "title": "build(deps-dev): bump eslint-config-prettier from 10.1.8 to 10.1.9",
             "updated_at": "2026-12-07T08:08:22Z"
-          },
-          {
-            "html_url": "https://github.com/modelcontextprotocol/modelcontextprotocol/pull/3627",
-            "merged_at": "2026-12-06T19:16:28Z",
-            "number": 3627,
-            "state": "closed",
-            "title": "docs: mark Tasks support for fast-agent in the client matrix",
-            "updated_at": "2026-12-06T19:16:30Z"
-          },
-          {
-            "html_url": "https://github.com/modelcontextprotocol/modelcontextprotocol/pull/3626",
-            "merged_at": null,
-            "number": 3626,
-            "state": "open",
-            "title": "build(deps-dev): bump cross-spawn from 7.0.6 to 7.1.2 in the npm_and_yarn group across 1 directory",
-            "updated_at": "2026-12-06T12:22:39Z"
-          },
-          {
-            "html_url": "https://github.com/modelcontextprotocol/modelcontextprotocol/pull/3570",
-            "merged_at": null,
-            "number": 3570,
-            "state": "open",
-            "title": "sep(SEP-3570): promote tasks into the core protocol",
-            "updated_at": "2026-12-04T19:49:38Z"
           }
         ]
       },

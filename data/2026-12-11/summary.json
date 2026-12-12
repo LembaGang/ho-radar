@@ -1,7 +1,7 @@
 {
   "date": "2026-12-11",
   "exit_code": 2,
-  "generated_at": "2026-12-11T02:50:49Z",
+  "generated_at": "2026-12-12T02:46:55Z",
   "monitors": {
     "kill-trigger": {
       "degraded": [],
@@ -24,14 +24,14 @@
           "hits": [],
           "id": "cf-blog",
           "moved": false,
-          "other_new_count": 3,
+          "other_new_count": 5,
           "status": "OK"
         },
         {
           "hits": [],
           "id": "cf-changelog",
           "moved": false,
-          "other_new_count": 7,
+          "other_new_count": 12,
           "status": "OK"
         }
       ],
@@ -83,7 +83,7 @@
           ],
           "id": "mcp-pulls-updated",
           "moved": true,
-          "other_new_count": 4,
+          "other_new_count": 9,
           "status": "OK"
         }
       ],
@@ -93,9 +93,9 @@
       "checks": {
         "advanced_since_previous": true,
         "newest_is_expected": false,
-        "newest_is_yesterday": false,
+        "newest_is_yesterday": true,
         "newest_url_ok": true,
-        "no_failed_steps": false,
+        "no_failed_steps": true,
         "no_ots_failed": true,
         "not_late": true,
         "sequence_not_regressed": true

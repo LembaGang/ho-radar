@@ -1,20 +1,20 @@
 # ho-radar summary 2026-12-11
 
-generated_at: 2026-12-11T02:50:49Z
+generated_at: 2026-12-12T02:46:55Z
 previous snapshot: 2026-12-10
 exit code: 2
 
 ## kill-trigger: QUIET
 - agt-commits: OK, no movement, 23 other new item(s)
 - agt-releases: OK, no movement
-- cf-blog: OK, no movement, 3 other new item(s)
-- cf-changelog: OK, no movement, 7 other new item(s)
+- cf-blog: OK, no movement, 5 other new item(s)
+- cf-changelog: OK, no movement, 12 other new item(s)
 
 ## mcp-registry: MOVED
 - mcp-commits: OK, moved
   - hit: sha f440e1ea5997 terms: extension https://github.com/modelcontextprotocol/modelcontextprotocol/commit/f440e1ea5997b8d47a736435652f99ccb7b5eeed
 - mcp-pr-2133: OK, no movement
-- mcp-pulls-updated: OK, moved, 4 other new item(s)
+- mcp-pulls-updated: OK, moved, 9 other new item(s)
   - hit: sep(SEP-3371): consistent SDK extension points https://github.com/modelcontextprotocol/modelcontextprotocol/pull/3371
   - hit: docs: add Kiro to the extension client matrix https://github.com/modelcontextprotocol/modelcontextprotocol/pull/3642
 
@@ -22,9 +22,9 @@ exit code: 2
 - ho-record: OK, no movement
 - check advanced_since_previous: pass
 - check newest_is_expected: FAIL
-- check newest_is_yesterday: FAIL
+- check newest_is_yesterday: pass
 - check newest_url_ok: pass
-- check no_failed_steps: FAIL
+- check no_failed_steps: pass
 - check no_ots_failed: pass
 - check not_late: pass
 - check sequence_not_regressed: pass
