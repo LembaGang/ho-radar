@@ -1,0 +1,189 @@
+{
+  "date": "2026-12-15",
+  "exit_code": 2,
+  "generated_at": "2026-12-16T04:30:03Z",
+  "monitors": {
+    "kill-trigger": {
+      "degraded": [],
+      "sources": [
+        {
+          "hits": [],
+          "id": "agt-commits",
+          "moved": false,
+          "other_new_count": 4,
+          "status": "OK"
+        },
+        {
+          "hits": [],
+          "id": "agt-releases",
+          "moved": false,
+          "other_new_count": 0,
+          "status": "OK"
+        },
+        {
+          "hits": [],
+          "id": "cf-blog",
+          "moved": false,
+          "other_new_count": 0,
+          "status": "OK"
+        },
+        {
+          "hits": [],
+          "id": "cf-changelog",
+          "moved": false,
+          "other_new_count": 5,
+          "status": "OK"
+        }
+      ],
+      "verdict": "QUIET"
+    },
+    "mcp-registry": {
+      "degraded": [],
+      "sources": [
+        {
+          "hits": [],
+          "id": "mcp-commits",
+          "moved": false,
+          "other_new_count": 0,
+          "status": "OK"
+        },
+        {
+          "changes": [],
+          "id": "mcp-pr-2133",
+          "moved": false,
+          "status": "OK"
+        },
+        {
+          "hits": [],
+          "id": "mcp-pulls-updated",
+          "moved": false,
+          "other_new_count": 1,
+          "status": "OK"
+        }
+      ],
+      "verdict": "QUIET"
+    },
+    "record": {
+      "checks": {
+        "advanced_since_previous": true,
+        "newest_is_expected": true,
+        "newest_is_yesterday": true,
+        "newest_url_ok": true,
+        "no_failed_steps": false,
+        "no_ots_failed": true,
+        "not_late": true,
+        "sequence_not_regressed": true
+      },
+      "degraded": [],
+      "sources": [
+        {
+          "id": "ho-record",
+          "moved": false,
+          "status": "OK"
+        }
+      ],
+      "verdict": "INCIDENT"
+    },
+    "x402-issues": {
+      "degraded": [],
+      "sources": [
+        {
+          "hits": [
+            {
+              "date": "2026-12-16T02:35:41Z",
+              "hit_terms": [],
+              "html_url": "https://github.com/giskard09/argentum-core/commit/10ea3f45be356993c76defdf00851befee8af329",
+              "sha": "10ea3f45be356993c76defdf00851befee8af329"
+            },
+            {
+              "date": "2026-12-16T02:35:41Z",
+              "hit_terms": [],
+              "html_url": "https://github.com/giskard09/argentum-core/commit/263bb8a9564bc583536836f4de93ea3144eb4d6e",
+              "sha": "263bb8a9564bc583536836f4de93ea3144eb4d6e"
+            },
+            {
+              "date": "2026-12-16T02:35:41Z",
+              "hit_terms": [],
+              "html_url": "https://github.com/giskard09/argentum-core/commit/26675ad0db50b453eeb3642938b2809efe17d7bc",
+              "sha": "26675ad0db50b453eeb3642938b2809efe17d7bc"
+            },
+            {
+              "date": "2026-12-16T02:36:10Z",
+              "hit_terms": [],
+              "html_url": "https://github.com/giskard09/argentum-core/commit/29f842ea888490677bfb72d3c59ac97aaf2685e8",
+              "sha": "29f842ea888490677bfb72d3c59ac97aaf2685e8"
+            },
+            {
+              "date": "2026-12-16T02:47:22Z",
+              "hit_terms": [],
+              "html_url": "https://github.com/giskard09/argentum-core/commit/43da99bbdff88ec0c426a5a6c5f83c7f77b73e8c",
+              "sha": "43da99bbdff88ec0c426a5a6c5f83c7f77b73e8c"
+            },
+            {
+              "date": "2026-12-16T02:35:41Z",
+              "hit_terms": [],
+              "html_url": "https://github.com/giskard09/argentum-core/commit/69a607a414a12722f12729188295b8a5260068c1",
+              "sha": "69a607a414a12722f12729188295b8a5260068c1"
+            },
+            {
+              "date": "2026-12-16T02:35:41Z",
+              "hit_terms": [],
+              "html_url": "https://github.com/giskard09/argentum-core/commit/96672334bcefcfcfd219468f1acf7d214623e173",
+              "sha": "96672334bcefcfcfd219468f1acf7d214623e173"
+            },
+            {
+              "date": "2026-12-16T02:35:41Z",
+              "hit_terms": [],
+              "html_url": "https://github.com/giskard09/argentum-core/commit/9ffaf7a7f73db9e6f9796c6a1c5909ae24fd63b6",
+              "sha": "9ffaf7a7f73db9e6f9796c6a1c5909ae24fd63b6"
+            },
+            {
+              "date": "2026-12-16T02:35:41Z",
+              "hit_terms": [],
+              "html_url": "https://github.com/giskard09/argentum-core/commit/adea550bf48fdeac5e9920694ce5fa2d2ddb3d9c",
+              "sha": "adea550bf48fdeac5e9920694ce5fa2d2ddb3d9c"
+            },
+            {
+              "date": "2026-12-16T02:42:02Z",
+              "hit_terms": [],
+              "html_url": "https://github.com/giskard09/argentum-core/commit/ead554fa9ef2176be61c5c13d78127856641de77",
+              "sha": "ead554fa9ef2176be61c5c13d78127856641de77"
+            }
+          ],
+          "id": "argentum-core-commits",
+          "moved": true,
+          "other_new_count": 0,
+          "status": "OK"
+        },
+        {
+          "hits": [],
+          "id": "argentum-core-releases",
+          "moved": false,
+          "other_new_count": 0,
+          "status": "OK"
+        },
+        {
+          "changes": [],
+          "id": "x402-issue-2291",
+          "moved": false,
+          "status": "OK"
+        },
+        {
+          "changes": [],
+          "id": "x402-issue-2332",
+          "moved": false,
+          "status": "OK"
+        },
+        {
+          "changes": [],
+          "id": "x402-issue-2357",
+          "moved": false,
+          "status": "OK"
+        }
+      ],
+      "verdict": "MOVED"
+    }
+  },
+  "previous_date": "2026-12-14",
+  "schema": "ho-radar-summary/1"
+}
