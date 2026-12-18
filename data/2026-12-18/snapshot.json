@@ -1,6 +1,6 @@
 {
   "date": "2026-12-18",
-  "generated_at": "2026-12-18T09:07:06Z",
+  "generated_at": "2026-12-18T15:55:22Z",
   "schema": "ho-radar-snapshot/1",
   "sources": [
     {
@@ -642,6 +642,30 @@
       "data": {
         "items": [
           {
+            "guid": "https://developers.cloudflare.com/changelog/post/2026-12-18-jwt-discovery/",
+            "link": "https://developers.cloudflare.com/changelog/post/2026-12-18-jwt-discovery/",
+            "pub_date": "Fri, 18 Dec 2026 13:39:51 GMT",
+            "title": "SSL/TLS, GraphQL Analytics API, Analytics - JWT discovery analytics for post-quantum readiness"
+          },
+          {
+            "guid": "https://developers.cloudflare.com/changelog/post/2026-12-18-crawl-owned-zones/",
+            "link": "https://developers.cloudflare.com/changelog/post/2026-12-18-crawl-owned-zones/",
+            "pub_date": "Fri, 18 Dec 2026 12:33:51 GMT",
+            "title": "Browser Run - Crawl your own site faster with /crawl"
+          },
+          {
+            "guid": "https://developers.cloudflare.com/changelog/post/2026-12-17-arr-wan-to-wan/",
+            "link": "https://developers.cloudflare.com/changelog/post/2026-12-17-arr-wan-to-wan/",
+            "pub_date": "Fri, 18 Dec 2026 12:30:34 GMT",
+            "title": "Cloudflare WAN, Cloudflare One - Automatic Return Routing for traffic between WAN sites"
+          },
+          {
+            "guid": "https://developers.cloudflare.com/changelog/post/2026-12-17-import-a-deployed-worker/",
+            "link": "https://developers.cloudflare.com/changelog/post/2026-12-17-import-a-deployed-worker/",
+            "pub_date": "Fri, 18 Dec 2026 12:09:36 GMT",
+            "title": "Workers, Cloudflare CLI - Import a deployed Worker with the Cloudflare CLI"
+          },
+          {
             "guid": "https://developers.cloudflare.com/changelog/post/2026-12-17-emergency-waf-release/#update-2026-12-17T23-59",
             "link": "https://developers.cloudflare.com/changelog/post/2026-12-17-emergency-waf-release/#update-2026-12-17T23-59",
             "pub_date": "Fri, 18 Dec 2026 07:25:26 GMT",
@@ -916,30 +940,6 @@
             "link": "https://developers.cloudflare.com/changelog/post/2026-12-09-real-user-monitoring-in-zaraz/",
             "pub_date": "Wed, 09 Dec 2026 00:00:00 GMT",
             "title": "Zaraz, Cloudflare Web Analytics - Cloudflare RUM is now available in Zaraz"
-          },
-          {
-            "guid": "https://developers.cloudflare.com/changelog/post/2026-12-08-pi-harness-pi-1-8/",
-            "link": "https://developers.cloudflare.com/changelog/post/2026-12-08-pi-harness-pi-1-8/",
-            "pub_date": "Tue, 08 Dec 2026 00:00:00 GMT",
-            "title": "Agents - Agents SDK now supports Pi 1.8 and OpenCode 2.4"
-          },
-          {
-            "guid": "https://developers.cloudflare.com/changelog/post/2026-12-08-new-api-docs/",
-            "link": "https://developers.cloudflare.com/changelog/post/2026-12-08-new-api-docs/",
-            "pub_date": "Tue, 08 Dec 2026 00:00:00 GMT",
-            "title": "Cloudflare CLI, API documentation - New Cloudflare API documentation with Cloudflare CLI (cf) commands first"
-          },
-          {
-            "guid": "https://developers.cloudflare.com/changelog/post/2026-12-08-shallow-fork/",
-            "link": "https://developers.cloudflare.com/changelog/post/2026-12-08-shallow-fork/",
-            "pub_date": "Tue, 08 Dec 2026 00:00:00 GMT",
-            "title": "Artifacts - Fork a repo at one commit with shallow fork"
-          },
-          {
-            "guid": "https://developers.cloudflare.com/changelog/post/2026-12-08-general-availability/",
-            "link": "https://developers.cloudflare.com/changelog/post/2026-12-08-general-availability/",
-            "pub_date": "Tue, 08 Dec 2026 00:00:00 GMT",
-            "title": "Workers, Cloudflare CLI - Cloudflare CLI (cf) 1.0 is now generally available"
           }
         ]
       },
@@ -957,7 +957,7 @@
       "data": {
         "chain_head_sequence": 70,
         "expected_newest_date": "2026-12-17",
-        "failed_steps_count": 2,
+        "failed_steps_count": 0,
         "late": false,
         "newest_date": "2026-12-17",
         "newest_record_sha256": "b7141afbad0249a7baa2c9acd6bc7b5f540f26f8cddedf97df2f0d1ba54b13f3",
@@ -1214,6 +1214,14 @@
       "data": {
         "items": [
           {
+            "html_url": "https://github.com/modelcontextprotocol/modelcontextprotocol/pull/3543",
+            "merged_at": null,
+            "number": 3543,
+            "state": "open",
+            "title": "sep(SEP-3543): make the MCP project a CVE Numbering Authority",
+            "updated_at": "2026-12-18T09:28:17Z"
+          },
+          {
             "html_url": "https://github.com/modelcontextprotocol/modelcontextprotocol/pull/3602",
             "merged_at": null,
             "number": 3602,
@@ -1388,14 +1396,6 @@
             "state": "closed",
             "title": "docs: move Mattt Zmuda to Swift SDK emeritus",
             "updated_at": "2026-12-14T12:13:31Z"
-          },
-          {
-            "html_url": "https://github.com/modelcontextprotocol/modelcontextprotocol/pull/3543",
-            "merged_at": null,
-            "number": 3543,
-            "state": "open",
-            "title": "sep(SEP-3543): make the MCP project a CVE Numbering Authority",
-            "updated_at": "2026-12-14T09:10:34Z"
           },
           {
             "html_url": "https://github.com/modelcontextprotocol/modelcontextprotocol/pull/2624",

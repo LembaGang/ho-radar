@@ -1,7 +1,7 @@
 {
   "date": "2026-12-18",
-  "exit_code": 2,
-  "generated_at": "2026-12-18T09:07:06Z",
+  "exit_code": 0,
+  "generated_at": "2026-12-18T15:55:22Z",
   "monitors": {
     "kill-trigger": {
       "degraded": [],
@@ -31,7 +31,7 @@
           "hits": [],
           "id": "cf-changelog",
           "moved": false,
-          "other_new_count": 0,
+          "other_new_count": 4,
           "status": "OK"
         }
       ],
@@ -57,7 +57,7 @@
           "hits": [],
           "id": "mcp-pulls-updated",
           "moved": false,
-          "other_new_count": 0,
+          "other_new_count": 1,
           "status": "OK"
         }
       ],
@@ -69,7 +69,7 @@
         "newest_is_expected": true,
         "newest_is_yesterday": true,
         "newest_url_ok": true,
-        "no_failed_steps": false,
+        "no_failed_steps": true,
         "no_ots_failed": true,
         "not_late": true,
         "sequence_not_regressed": true
@@ -82,7 +82,7 @@
           "status": "OK"
         }
       ],
-      "verdict": "INCIDENT"
+      "verdict": "OK"
     },
     "x402-issues": {
       "degraded": [],
