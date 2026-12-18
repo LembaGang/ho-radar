@@ -1,6 +1,6 @@
 {
   "date": "2026-12-17",
-  "generated_at": "2026-12-17T15:59:47Z",
+  "generated_at": "2026-12-18T08:49:40Z",
   "schema": "ho-radar-snapshot/1",
   "sources": [
     {
@@ -257,6 +257,24 @@
       "data": {
         "items": [
           {
+            "date": "2026-12-17T23:51:30Z",
+            "hit_terms": [],
+            "html_url": "https://github.com/giskard09/argentum-core/commit/def887f50ee7b5b7655010535118428670f7b3a9",
+            "sha": "def887f50ee7b5b7655010535118428670f7b3a9"
+          },
+          {
+            "date": "2026-12-17T23:42:40Z",
+            "hit_terms": [],
+            "html_url": "https://github.com/giskard09/argentum-core/commit/d9bff2d8a4fdfaf5e23f46d3535903c0bf338aba",
+            "sha": "d9bff2d8a4fdfaf5e23f46d3535903c0bf338aba"
+          },
+          {
+            "date": "2026-12-17T23:17:17Z",
+            "hit_terms": [],
+            "html_url": "https://github.com/giskard09/argentum-core/commit/ee5a47d0558eaf9bd44a4cabc0b5405b272e4368",
+            "sha": "ee5a47d0558eaf9bd44a4cabc0b5405b272e4368"
+          },
+          {
             "date": "2026-12-17T15:26:24Z",
             "hit_terms": [],
             "html_url": "https://github.com/giskard09/argentum-core/commit/b6a93e2fec397484477d7f63c4babb83ea095d15",
@@ -417,24 +435,6 @@
             "hit_terms": [],
             "html_url": "https://github.com/giskard09/argentum-core/commit/c168b49d596b2f8d702cc2b8db4d25cf0a6f984d",
             "sha": "c168b49d596b2f8d702cc2b8db4d25cf0a6f984d"
-          },
-          {
-            "date": "2026-12-09T11:07:53Z",
-            "hit_terms": [],
-            "html_url": "https://github.com/giskard09/argentum-core/commit/b4a768eb084dcde7c6a1eb2c63693afdbf47e0a4",
-            "sha": "b4a768eb084dcde7c6a1eb2c63693afdbf47e0a4"
-          },
-          {
-            "date": "2026-12-09T11:06:22Z",
-            "hit_terms": [],
-            "html_url": "https://github.com/giskard09/argentum-core/commit/51c73db2447e2f369c5a43063de657dcfc2304cd",
-            "sha": "51c73db2447e2f369c5a43063de657dcfc2304cd"
-          },
-          {
-            "date": "2026-12-09T11:04:14Z",
-            "hit_terms": [],
-            "html_url": "https://github.com/giskard09/argentum-core/commit/6018fa69b3e90b4b2c9a9dc16c12554e4e999b9a",
-            "sha": "6018fa69b3e90b4b2c9a9dc16c12554e4e999b9a"
           }
         ]
       },
@@ -641,6 +641,36 @@
     {
       "data": {
         "items": [
+          {
+            "guid": "https://developers.cloudflare.com/changelog/post/2026-12-17-emergency-waf-release/#update-2026-12-17T23-59",
+            "link": "https://developers.cloudflare.com/changelog/post/2026-12-17-emergency-waf-release/#update-2026-12-17T23-59",
+            "pub_date": "Fri, 18 Dec 2026 07:25:26 GMT",
+            "title": "WAF - Update: WAF Emergency Release - 2026-12-17"
+          },
+          {
+            "guid": "https://developers.cloudflare.com/changelog/post/2026-12-18-anomaly-detection-retired/",
+            "link": "https://developers.cloudflare.com/changelog/post/2026-12-18-anomaly-detection-retired/",
+            "pub_date": "Fri, 18 Dec 2026 04:54:45 GMT",
+            "title": "Bots - Legacy Anomaly Detection engine retired for Bot Management"
+          },
+          {
+            "guid": "https://developers.cloudflare.com/changelog/post/2026-12-17-pq-mldsa-certificates/",
+            "link": "https://developers.cloudflare.com/changelog/post/2026-12-17-pq-mldsa-certificates/",
+            "pub_date": "Thu, 17 Dec 2026 18:34:56 GMT",
+            "title": "Cloudflare Tunnel, Cloudflare Tunnel for SASE - Post-quantum ML-DSA-44 certificates available in Cloudflare Tunnel beta"
+          },
+          {
+            "guid": "https://developers.cloudflare.com/changelog/post/2026-12-17-agent-tracing/",
+            "link": "https://developers.cloudflare.com/changelog/post/2026-12-17-agent-tracing/",
+            "pub_date": "Thu, 17 Dec 2026 17:40:59 GMT",
+            "title": "Agents, Workers - Agent tracing: inspect every session, model call, and tool run"
+          },
+          {
+            "guid": "https://developers.cloudflare.com/changelog/post/2026-12-16-sip-dial-in/",
+            "link": "https://developers.cloudflare.com/changelog/post/2026-12-16-sip-dial-in/",
+            "pub_date": "Thu, 17 Dec 2026 17:35:40 GMT",
+            "title": "Realtime - You can now call into Cloudflare's network with native SIP support"
+          },
           {
             "guid": "https://developers.cloudflare.com/changelog/post/2026-12-17-edge-log-delivery-more-datasets/",
             "link": "https://developers.cloudflare.com/changelog/post/2026-12-17-edge-log-delivery-more-datasets/",
@@ -910,36 +940,6 @@
             "link": "https://developers.cloudflare.com/changelog/post/2026-12-08-general-availability/",
             "pub_date": "Tue, 08 Dec 2026 00:00:00 GMT",
             "title": "Workers, Cloudflare CLI - Cloudflare CLI (cf) 1.0 is now generally available"
-          },
-          {
-            "guid": "https://developers.cloudflare.com/changelog/post/2026-12-08-manage-snapshots/",
-            "link": "https://developers.cloudflare.com/changelog/post/2026-12-08-manage-snapshots/",
-            "pub_date": "Tue, 08 Dec 2026 00:00:00 GMT",
-            "title": "Containers - List, get, and delete Container snapshots"
-          },
-          {
-            "guid": "https://developers.cloudflare.com/changelog/post/2026-12-08-shell-without-ssh-keys/",
-            "link": "https://developers.cloudflare.com/changelog/post/2026-12-08-shell-without-ssh-keys/",
-            "pub_date": "Tue, 08 Dec 2026 00:00:00 GMT",
-            "title": "Containers - Open a shell in a container from the Cloudflare CLI or Wrangler without SSH keys"
-          },
-          {
-            "guid": "https://developers.cloudflare.com/changelog/post/2026-12-08-device-attribute-selectors/",
-            "link": "https://developers.cloudflare.com/changelog/post/2026-12-08-device-attribute-selectors/",
-            "pub_date": "Tue, 08 Dec 2026 00:00:00 GMT",
-            "title": "Gateway, Cloudflare One - Target devices directly in Gateway policies"
-          },
-          {
-            "guid": "https://developers.cloudflare.com/changelog/post/2026-12-08-r2-pricing-update/",
-            "link": "https://developers.cloudflare.com/changelog/post/2026-12-08-r2-pricing-update/",
-            "pub_date": "Tue, 08 Dec 2026 00:00:00 GMT",
-            "title": "R2 - Updates to R2 pricing in 2027"
-          },
-          {
-            "guid": "https://developers.cloudflare.com/changelog/post/2026-12-08-ai-security-for-apps-prompt-injection-detection/",
-            "link": "https://developers.cloudflare.com/changelog/post/2026-12-08-ai-security-for-apps-prompt-injection-detection/",
-            "pub_date": "Tue, 08 Dec 2026 00:00:00 GMT",
-            "title": "WAF - Updated prompt injection detection for AI Security for Apps"
           }
         ]
       },
@@ -956,7 +956,7 @@
     {
       "data": {
         "chain_head_sequence": 69,
-        "expected_newest_date": "2026-12-16",
+        "expected_newest_date": "2026-12-17",
         "failed_steps_count": 2,
         "late": false,
         "newest_date": "2026-12-16",
@@ -982,6 +982,12 @@
     {
       "data": {
         "items": [
+          {
+            "date": "2026-12-17T21:03:12Z",
+            "hit_terms": [],
+            "html_url": "https://github.com/modelcontextprotocol/modelcontextprotocol/commit/22b2c1a040990fbc07743a758002a72a278d3c33",
+            "sha": "22b2c1a040990fbc07743a758002a72a278d3c33"
+          },
           {
             "date": "2026-12-17T05:32:31Z",
             "hit_terms": [],
@@ -1169,12 +1175,6 @@
             "hit_terms": [],
             "html_url": "https://github.com/modelcontextprotocol/modelcontextprotocol/commit/024d5255eb4466ba4fab21e044b5ba84d6a79327",
             "sha": "024d5255eb4466ba4fab21e044b5ba84d6a79327"
-          },
-          {
-            "date": "2026-11-26T19:13:40Z",
-            "hit_terms": [],
-            "html_url": "https://github.com/modelcontextprotocol/modelcontextprotocol/commit/bdfe59b8cb25b2182d7617b9426455feb406bc1b",
-            "sha": "bdfe59b8cb25b2182d7617b9426455feb406bc1b"
           }
         ]
       },
@@ -1214,20 +1214,60 @@
       "data": {
         "items": [
           {
+            "html_url": "https://github.com/modelcontextprotocol/modelcontextprotocol/pull/3602",
+            "merged_at": null,
+            "number": 3602,
+            "state": "open",
+            "title": "sep(SEP-3602): require HTTPS for protected MCP server endpoints",
+            "updated_at": "2026-12-18T05:22:51Z"
+          },
+          {
+            "html_url": "https://github.com/modelcontextprotocol/modelcontextprotocol/pull/3665",
+            "merged_at": null,
+            "number": 3665,
+            "state": "open",
+            "title": "docs(auth): clarify HTTPS requirement for MCP servers in 2026-07-28",
+            "updated_at": "2026-12-18T05:20:47Z"
+          },
+          {
+            "html_url": "https://github.com/modelcontextprotocol/modelcontextprotocol/pull/3664",
+            "merged_at": null,
+            "number": 3664,
+            "state": "open",
+            "title": "docs: add Strands Agents, mcp-use Events and fast-agent Skills to the client matrix",
+            "updated_at": "2026-12-18T03:49:51Z"
+          },
+          {
+            "html_url": "https://github.com/modelcontextprotocol/modelcontextprotocol/pull/3663",
+            "merged_at": "2026-12-17T21:03:12Z",
+            "number": 3663,
+            "state": "closed",
+            "title": "docs(blog): The Official Swift SDK for MCP Reaches Tier 1",
+            "updated_at": "2026-12-17T21:03:24Z"
+          },
+          {
+            "html_url": "https://github.com/modelcontextprotocol/modelcontextprotocol/pull/3660",
+            "merged_at": "2026-12-17T17:20:34Z",
+            "number": 3660,
+            "state": "closed",
+            "title": "docs(blog): The Official Swift SDK for MCP Reaches Tier 1",
+            "updated_at": "2026-12-17T17:20:34Z"
+          },
+          {
+            "html_url": "https://github.com/modelcontextprotocol/modelcontextprotocol/pull/3662",
+            "merged_at": null,
+            "number": 3662,
+            "state": "open",
+            "title": "docs(community): match the Governance WG charter to current change routes",
+            "updated_at": "2026-12-17T16:15:18Z"
+          },
+          {
             "html_url": "https://github.com/modelcontextprotocol/modelcontextprotocol/pull/3661",
             "merged_at": null,
             "number": 3661,
             "state": "open",
             "title": "docs: reconcile CONTRIBUTING.md and README.md with current project policy",
             "updated_at": "2026-12-17T15:57:56Z"
-          },
-          {
-            "html_url": "https://github.com/modelcontextprotocol/modelcontextprotocol/pull/3660",
-            "merged_at": null,
-            "number": 3660,
-            "state": "open",
-            "title": "docs(blog): The Official Swift SDK for MCP Reaches Tier 1",
-            "updated_at": "2026-12-17T05:33:07Z"
           },
           {
             "html_url": "https://github.com/modelcontextprotocol/modelcontextprotocol/pull/3640",
@@ -1300,14 +1340,6 @@
             "state": "closed",
             "title": "sep(SEP-3602): add TLS version floor and Standards Compliance link",
             "updated_at": "2026-12-16T05:19:04Z"
-          },
-          {
-            "html_url": "https://github.com/modelcontextprotocol/modelcontextprotocol/pull/3602",
-            "merged_at": null,
-            "number": 3602,
-            "state": "open",
-            "title": "sep(SEP-3602): require HTTPS for protected MCP server endpoints",
-            "updated_at": "2026-12-16T05:15:57Z"
           },
           {
             "html_url": "https://github.com/modelcontextprotocol/modelcontextprotocol/pull/2577",
@@ -1420,38 +1452,6 @@
             "state": "open",
             "title": "sep(SEP-2598): Pluggable Transports",
             "updated_at": "2026-12-11T22:42:09Z"
-          },
-          {
-            "html_url": "https://github.com/modelcontextprotocol/modelcontextprotocol/pull/3639",
-            "merged_at": null,
-            "number": 3639,
-            "state": "open",
-            "title": "docs(community): add Content Provenance and Attribution IG charter",
-            "updated_at": "2026-12-11T20:22:29Z"
-          },
-          {
-            "html_url": "https://github.com/modelcontextprotocol/modelcontextprotocol/pull/3498",
-            "merged_at": null,
-            "number": 3498,
-            "state": "open",
-            "title": "SEP-3498: Separating Data Model from Transport Representation",
-            "updated_at": "2026-12-11T17:40:39Z"
-          },
-          {
-            "html_url": "https://github.com/modelcontextprotocol/modelcontextprotocol/pull/3546",
-            "merged_at": null,
-            "number": 3546,
-            "state": "open",
-            "title": "sep(SEP-3546): remove the dormant status",
-            "updated_at": "2026-12-11T00:18:01Z"
-          },
-          {
-            "html_url": "https://github.com/modelcontextprotocol/modelcontextprotocol/pull/3642",
-            "merged_at": "2026-12-10T17:50:56Z",
-            "number": 3642,
-            "state": "closed",
-            "title": "docs: add Kiro to the extension client matrix",
-            "updated_at": "2026-12-10T17:51:37Z"
           }
         ]
       },
