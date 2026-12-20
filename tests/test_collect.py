@@ -21,7 +21,7 @@ from unittest import mock
 ROOT = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(ROOT))
 
-from radar import collect, sources  # noqa: E402
+from radar import collect, dryrun, sources  # noqa: E402
 
 FIX = ROOT / "tests" / "fixtures"
 
@@ -53,6 +53,20 @@ FILES = {
     "ho-record": "ho_record.json",
 }
 NEWEST_URL = "https://headlessoracle.com/record/2026-10-21"
+PAGE_URL = dict((s["id"], s["url"]) for s in sources.SOURCES if s["kind"] == "page")
+
+
+def page_fixture(url):
+    """The hand-written fixture a page source is served from, by what the
+    real page is: a PDF, a JSON API, plain text (markdown, a draft, a CSV) or
+    HTML."""
+    if url.endswith(".pdf"):
+        return "page_doc.pdf"
+    if "holiday-master" in url or "monthList" in url:
+        return "page_data.json"
+    if url.endswith((".md", ".txt")) or url.endswith("/csv/"):
+        return "page_spec.md"
+    return "page_notice.html"
 
 
 def read_fixture(name):
@@ -82,6 +96,8 @@ class FakeNet(object):
             issue = json.loads(read_fixture(FILES[sid]).decode("ascii"))
             self.set_json(comments_url(sid, page), comment_payload(111, issue["html_url"]))
         self.routes[NEWEST_URL] = (200, b"{}")
+        for url in PAGE_URL.values():
+            self.routes[url] = (200, read_fixture(page_fixture(url)))
 
     def fetch(self, url):
         self.calls.append(url)
@@ -91,6 +107,12 @@ class FakeNet(object):
         if isinstance(route, Exception):
             raise route
         return route
+
+    def page_of(self, sid):
+        return self.routes[PAGE_URL[sid]][1]
+
+    def set_page(self, sid, body, status=200):
+        self.routes[PAGE_URL[sid]] = (status, body)
 
     def json_of(self, sid_or_url):
         url = URL.get(sid_or_url, sid_or_url)
@@ -186,6 +208,13 @@ class RadarCase(unittest.TestCase):
     def verdicts(self, summary):
         return dict((k, v["verdict"]) for k, v in summary["monitors"].items())
 
+    def page_source(self, summary, sid):
+        for mon in summary["monitors"].values():
+            for src in mon["sources"]:
+                if src["id"] == sid and src["id"] in PAGE_URL:
+                    return src
+        self.fail("page source %s not in any monitor" % sid)
+
     def source(self, summary, monitor, sid):
         for s in summary["monitors"][monitor]["sources"]:
             if s["id"] == sid:
@@ -198,7 +227,8 @@ class TestVerdicts(RadarCase):
         code, s = self.run_day(D1)
         self.assertEqual(self.verdicts(s), {
             "kill-trigger": "BASELINE", "x402-issues": "BASELINE",
-            "mcp-registry": "BASELINE", "record": "OK"})
+            "mcp-registry": "BASELINE", "record": "OK",
+            "exchange-notices": "BASELINE"})
         self.assertEqual(code, 0)
         self.assertEqual(s["exit_code"], 0)
         self.assertIsNone(s["previous_date"])
@@ -215,7 +245,8 @@ class TestVerdicts(RadarCase):
         code, s = self.run_day(D2)
         self.assertEqual(self.verdicts(s), {
             "kill-trigger": "QUIET", "x402-issues": "QUIET",
-            "mcp-registry": "QUIET", "record": "OK"})
+            "mcp-registry": "QUIET", "record": "OK",
+            "exchange-notices": "QUIET"})
         self.assertEqual(code, 0)
         self.assertEqual(s["previous_date"], D1)
         for mon in ("kill-trigger", "x402-issues", "mcp-registry"):
@@ -233,7 +264,8 @@ class TestVerdicts(RadarCase):
         code, s = self.run_day(D2)
         self.assertEqual(self.verdicts(s), {
             "kill-trigger": "QUIET", "x402-issues": "MOVED",
-            "mcp-registry": "QUIET", "record": "OK"})
+            "mcp-registry": "QUIET", "record": "OK",
+            "exchange-notices": "QUIET"})
         self.assertEqual(code, 0)
         moved = self.source(s, "x402-issues", "x402-issue-2332")
         self.assertTrue(moved["moved"])
@@ -335,7 +367,8 @@ class TestVerdicts(RadarCase):
         self.assertEqual(s2["monitors"]["x402-issues"]["degraded"], ["argentum-core-commits"])
         self.assertEqual(self.verdicts(s2), {
             "kill-trigger": "QUIET", "x402-issues": "ERROR",
-            "mcp-registry": "QUIET", "record": "OK"})
+            "mcp-registry": "QUIET", "record": "OK",
+            "exchange-notices": "QUIET"})
         self.assertEqual(self.net.count(url), 3)
         self.assertEqual(self.sleeps, [2, 5])
         res = self.source(s2, "x402-issues", "argentum-core-commits")
@@ -840,9 +873,16 @@ class TestRepository(unittest.TestCase):
 
     def test_sources_match_the_spec_table(self):
         ids = [s["id"] for s in sources.SOURCES]
-        self.assertEqual(len(ids), 13)
-        self.assertEqual(len(set(ids)), 13)
-        self.assertEqual(sources.MONITORS, ("kill-trigger", "x402-issues", "mcp-registry", "record"))
+        self.assertEqual(len(ids), 57)
+        self.assertEqual(len(set(ids)), 57)
+        self.assertEqual(len(set(s["url"] for s in sources.SOURCES)), 57)
+        self.assertEqual(sources.MONITORS, ("kill-trigger", "x402-issues", "mcp-registry", "record",
+                                            "exchange-notices"))
+        per = {}
+        for s in sources.SOURCES:
+            per[s["monitor"]] = per.get(s["monitor"], 0) + 1
+        self.assertEqual(per, {"kill-trigger": 4, "x402-issues": 5, "mcp-registry": 3, "record": 1,
+                               "exchange-notices": 44})
         by = dict((s["id"], s) for s in sources.SOURCES)
         self.assertEqual(by["ho-record"]["url"], "https://api.headlessoracle.com/record")
         self.assertEqual(by["cf-changelog"]["url"],
@@ -904,7 +944,8 @@ class TestR1Fixes(RadarCase):
         self.assertEqual(code, 0)
         self.assertEqual(self.verdicts(s2), {
             "kill-trigger": "BASELINE", "x402-issues": "QUIET",
-            "mcp-registry": "QUIET", "record": "OK"})
+            "mcp-registry": "QUIET", "record": "OK",
+            "exchange-notices": "QUIET"})
         self.assertTrue(self.source(s2, "kill-trigger", "agt-commits")["baseline"])
         code, s3 = self.run_day(D3)
         self.assertEqual(s3["monitors"]["kill-trigger"]["verdict"], "QUIET")
@@ -1295,3 +1336,262 @@ class TestLateStartRecordJudgement(RadarCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+class TestPageMonitors(RadarCase):
+    """L-01 (exchange-notices): pages watched whole.
+    A page moves when the hash of its normalised text changes, and the new
+    lines are stored so the reviewer sees the new notice."""
+
+    NOTICE = "notice-nyse-hours-calendars"
+    LIST = "notice-dfm-circulars-list"
+
+    def summary_md(self, date):
+        return Path(self.data, date, "SUMMARY.md").read_text(encoding="ascii")
+
+    def test_exchange_notice_quiet_then_moved_with_the_changed_line(self):
+        code, s1 = self.run_day(D1)
+        self.assertEqual(s1["monitors"]["exchange-notices"]["verdict"], "BASELINE")
+        code, s2 = self.run_day(D2)
+        self.assertEqual(s2["monitors"]["exchange-notices"]["verdict"], "QUIET")
+        self.assertFalse(self.page_source(s2, self.NOTICE)["moved"])
+        body = self.net.page_of(self.NOTICE).replace(
+            b"<td>Friday, April 3</td>", b"<td>Thursday, April 2</td>")
+        self.net.set_page(self.NOTICE, body)
+        code, s3 = self.run_day(D3)
+        self.assertEqual(code, 0)
+        self.assertEqual(s3["monitors"]["exchange-notices"]["verdict"], "MOVED")
+        src = self.page_source(s3, self.NOTICE)
+        self.assertTrue(src["moved"])
+        self.assertEqual(src["changes"], ["sha256"])
+        self.assertEqual(src["new_lines"], ["Good Friday | Thursday, April 2 | Friday, March 26"])
+        self.assertEqual(src["new_line_count"], 1)
+        self.assertEqual(src["gone_line_count"], 1)
+        self.assertNotEqual(src["previous_sha256"], src["sha256"])
+        moved = [x["id"] for x in s3["monitors"]["exchange-notices"]["sources"] if x["moved"]]
+        self.assertEqual(moved, [self.NOTICE])
+        md = self.summary_md(D3)
+        self.assertIn("## exchange-notices: MOVED\n", md)
+        self.assertIn("- %s: OK, moved [sha256]\n" % self.NOTICE, md)
+        self.assertIn("  - new: Good Friday | Thursday, April 2 | Friday, March 26\n", md)
+        self.assertIn("  - 1 new line(s), 1 line(s) gone; sha256 ", md)
+
+    def test_volatile_markup_and_whitespace_do_not_move_a_page(self):
+        self.run_day(D1)
+        body = self.net.page_of(self.NOTICE)
+        for old, new in ((b"r4nd0m1", b"zz99yy8"), (b"a1b2c3d4e5f6", b"ffffeeee0000"),
+                         (b"build-20261220-0912", b"build-20261221-0410"),
+                         (b"1766221920", b"1766300000"), (b"c7f00e1a", b"0badc0de"),
+                         (b"edge node 17 at 2026-12-20T09:12:00Z", b"edge node 3 at 2026-12-21T04:10:00Z"),
+                         (b"icon 2026-12-20T09:12:00Z", b"icon 2026-12-21T04:10:00Z"),
+                         (b'class="holiday"', b'class="holiday v2" data-x="9"'),
+                         (b"<p>Core trading", b"<p>\n\n   Core   trading")):
+            self.assertIn(old, body)
+            body = body.replace(old, new)
+        self.net.set_page(self.NOTICE, body)
+        code, s2 = self.run_day(D2)
+        self.assertEqual(s2["monitors"]["exchange-notices"]["verdict"], "QUIET")
+
+    def test_reordered_lines_move_on_the_hash_alone(self):
+        # The same set of lines in another order: only the text hash sees it.
+        self.run_day(D1)
+        body = self.net.page_of(self.NOTICE)
+        a = b"<tr><td>Good Friday</td><td>Friday, April 3</td><td>Friday, March 26</td></tr>\n"
+        b = b"<tr><td>Christmas Day</td><td>Friday, December 25</td><td>Friday, December 24 (observed)</td></tr>\n"
+        self.assertIn(a, body)
+        self.assertIn(b, body)
+        body = body.replace(a, b"@@A@@").replace(b, a).replace(b"@@A@@", b)
+        self.net.set_page(self.NOTICE, body)
+        code, s2 = self.run_day(D2)
+        src = self.page_source(s2, self.NOTICE)
+        self.assertTrue(src["moved"])
+        self.assertEqual(src["new_lines"], [])
+        self.assertEqual(src["gone_line_count"], 0)
+        self.assertEqual(s2["monitors"]["exchange-notices"]["verdict"], "MOVED")
+
+    def test_pdf_notice_moves_on_its_bytes(self):
+        sid = "notice-dfm-circular-12-2025"
+        code, s1 = self.run_day(D1)
+        snap = self.snapshot(D1)
+        data = [e for e in snap["sources"] if e["id"] == sid][0]["data"]
+        self.assertEqual(data["format"], "pdf")
+        self.assertEqual(data["line_count"], 0)
+        self.run_day(D2)
+        self.net.set_page(sid, self.net.page_of(sid) + b"% revised\n")
+        code, s3 = self.run_day(D3)
+        src = self.page_source(s3, sid)
+        self.assertTrue(src["moved"])
+        self.assertEqual(src["new_lines"], [])
+        self.assertEqual(s3["monitors"]["exchange-notices"]["verdict"], "MOVED")
+
+    def test_json_page_change_names_the_member_that_changed(self):
+        sid = "notice-nse-holiday-master"
+        self.run_day(D1)
+        self.net.set_page(sid, self.net.page_of(sid).replace(b'"22-Mar-2027"', b'"23-Mar-2027"'))
+        code, s2 = self.run_day(D2)
+        src = self.page_source(s2, sid)
+        self.assertEqual(src["new_lines"], ['"tradingDate": "23-Mar-2027",'])
+
+    def test_page_errors_are_errors_and_a_first_day_error_is_degraded(self):
+        self.run_day(D1)
+        self.net.set_page(self.NOTICE, b"Forbidden", status=403)
+        self.net.set_page(self.LIST, b"<html><body><script>x()</script></body></html>")
+        code, s2 = self.run_day(D2)
+        self.assertEqual(code, 0)
+        self.assertEqual(s2["monitors"]["exchange-notices"]["verdict"], "ERROR")
+        self.assertEqual(s2["monitors"]["exchange-notices"]["degraded"], [self.LIST, self.NOTICE])
+        self.assertEqual(self.page_source(s2, self.NOTICE)["error"], "HTTP 403")
+        self.assertIn("page has no text", self.page_source(s2, self.LIST)["error"])
+        self.assertEqual(s2["monitors"]["record"]["verdict"], "OK")
+        # the next good fetch compares with the last good observation
+        self.net.set_page(self.NOTICE, read_fixture("page_notice.html"))
+        self.net.set_page(self.LIST, read_fixture("page_notice.html"))
+        code, s3 = self.run_day(D3)
+        self.assertEqual(s3["monitors"]["exchange-notices"]["verdict"], "QUIET")
+
+    def test_stored_page_lines_carry_no_email_or_handle(self):
+        self.run_day(D1)
+        body = self.net.page_of(self.NOTICE).replace(
+            b"<p>Questions: contact the market operations desk.</p>",
+            b"<p>Write to ops" + b"@" + b"example.com or " + b"@" + b"opsdesk; x" + b"@" + b"</p>")
+        self.net.set_page(self.NOTICE, body)
+        code, s2 = self.run_day(D2)
+        src = self.page_source(s2, self.NOTICE)
+        self.assertEqual(src["new_lines"], ["Write to [email] or @[handle]; x(at)"])
+        for path in Path(self.data).rglob("*"):
+            if path.is_file():
+                text = path.read_text(encoding="ascii")
+                self.assertIsNone(EMAIL_LIKE.search(text.replace("@[handle]", "")), str(path))
+
+    def test_snapshot_stores_hashes_never_page_text(self):
+        self.run_day(D1)
+        raw = Path(self.data, D1, "snapshot.json").read_text(encoding="ascii")
+        self.assertNotIn("Good Friday", raw)
+        self.assertNotIn("_lines", raw)
+        data = [e for e in self.snapshot(D1)["sources"] if e["id"] == self.NOTICE][0]["data"]
+        self.assertEqual(sorted(data), ["format", "line_count", "line_hashes", "sha256", "size"])
+        self.assertEqual(data["format"], "html")
+        self.assertEqual(data["line_count"], 11)
+        self.assertEqual(len(data["line_hashes"].split()), 11)
+
+    def test_only_new_lines_up_to_the_cap_are_shown_and_the_count_is_whole(self):
+        self.run_day(D1)
+        rows = b"".join(b"<p>Notice line %d</p>" % i for i in range(collect.MAX_PAGE_LINES_SHOWN + 5))
+        self.net.set_page(self.NOTICE, self.net.page_of(self.NOTICE).replace(b"</main>", rows + b"</main>"))
+        code, s2 = self.run_day(D2)
+        src = self.page_source(s2, self.NOTICE)
+        self.assertEqual(src["new_line_count"], collect.MAX_PAGE_LINES_SHOWN + 5)
+        self.assertEqual(len(src["new_lines"]), collect.MAX_PAGE_LINES_SHOWN)
+        self.assertIn("  - (5 more new line(s) not shown)\n", self.summary_md(D2))
+
+    def test_pages_are_fetched_last_so_they_cannot_starve_the_record(self):
+        class Clock(object):
+            t = 0.0
+
+            def __call__(self):
+                return self.t
+
+        clock = Clock()
+        net = self.net
+        page_urls = set(PAGE_URL.values())
+
+        class SlowPages(object):
+            def fetch(inner, url):
+                if url in page_urls:
+                    clock.t += 100.0
+                return net.fetch(url)
+
+        code, s = self.run_day(D1, net=SlowPages(), follow=False, clock=clock)
+        first_page = min(i for i, u in enumerate(net.calls) if u in page_urls)
+        self.assertLess(net.calls.index(URL["ho-record"]), first_page)
+        self.assertEqual(s["monitors"]["record"]["verdict"], "OK")
+        for mon in ("kill-trigger", "x402-issues", "mcp-registry"):
+            self.assertEqual(s["monitors"][mon]["verdict"], "BASELINE", mon)
+        notices = s["monitors"]["exchange-notices"]["sources"]
+        self.assertEqual(len([x for x in notices if x["status"] == "OK"]), 6)
+        self.assertTrue(all(x["error"] == "deadline" for x in notices if x["status"] == "ERROR"))
+        # the summary the v5 watchdog fetches is written whatever the pages did
+        self.assertEqual(s["exit_code"], code)
+        self.assertTrue(os.path.isfile(os.path.join(self.data, D1, "summary.json")))
+        # output stays in id order whatever the fetch order
+        ids = [e["id"] for e in self.snapshot(D1)["sources"]]
+        self.assertEqual(ids, sorted(ids))
+
+
+class TestPageText(unittest.TestCase):
+    def test_formats(self):
+        self.assertEqual(collect.page_text(b"%PDF-1.7 ...")[0], "pdf")
+        self.assertEqual(collect.page_text(b' {"b": 1, "a": [2]}'),
+                         ("json", '{\n "a": [\n  2\n ],\n "b": 1\n}'))
+        self.assertEqual(collect.page_text(b"{not json")[0], "text")
+        self.assertEqual(collect.page_text(b"<!DOCTYPE html><p>x</p>")[0], "html")
+        self.assertEqual(collect.page_text(b"# Title\n")[0], "text")
+        self.assertEqual(collect.page_text(b"\xef\xbb\xbfplain")[1], "plain")
+
+    def test_html_keeps_title_and_visible_text_only(self):
+        text = collect.html_text(
+            "<html><head><title>T</title><meta name=x content=y>"
+            "<script>var a = '<p>no</p>';</script><body><p>A &amp; B</p>"
+            "<template><p>hidden</p></template><table><tr><th>H</th><th>I</th></tr>"
+            "<tr><td>1</td><td>2</td></tr></table>")
+        self.assertEqual(collect.page_lines(text), ["T", "A & B", "H | I", "1 | 2"])
+
+    def test_unclosed_head_does_not_hide_the_body(self):
+        self.assertEqual(collect.page_lines(collect.html_text(
+            "<html><head><title>T</title><body><p>Body</p>")), ["T", "Body"])
+
+    def test_non_ascii_lines_are_stored_escaped(self):
+        cur = collect.norm_page({}, "<p>\u6625\u8282 2027</p>".encode("utf-8"), None, None)
+        prev = collect.norm_page({}, b"<p>old</p>", None, None)
+        lines = cur.pop("_lines")
+        prev.pop("_lines")
+        res = collect.page_moves(cur, prev, lines)
+        self.assertEqual(res["new_lines"], ["\u6625\u8282 2027"])
+        self.assertIn("\\u6625", collect.dumps(res))
+
+
+class TestDryRun(RadarCase):
+    def run_dry(self, argv, net):
+        buf = io.StringIO()
+        with contextlib.redirect_stdout(buf):
+            code = dryrun.main(argv, fetch=net.fetch, sleep=self.sleeps.append)
+        return code, buf.getvalue()
+
+    def test_two_rounds_baseline_then_quiet_and_nothing_written(self):
+        before = set(os.listdir(self.tmp))
+        code, out = self.run_dry(["--monitor", "exchange-notices", "--pause", "0"], self.net)
+        self.assertEqual(code, 0)
+        self.assertEqual(set(os.listdir(self.tmp)), before)
+        lines = out.splitlines()
+        self.assertIn("round 1 %s: BASELINE (html, 11 lines)" % TestPageMonitors.NOTICE, lines)
+        self.assertIn("round 2 %s: QUIET" % TestPageMonitors.NOTICE, lines)
+        self.assertEqual(len([x for x in lines if x.startswith("round 2 ")]), 44)
+        self.assertIn("dry run: 44 source(s); round 1: 44 BASELINE, 0 ERROR; "
+                      "round 2: 44 QUIET, 0 MOVED, 0 ERROR", lines)
+        self.assertFalse(any(u == URL["ho-record"] for u in self.net.calls))
+
+    def test_an_error_or_a_flap_fails_the_dry_run(self):
+        net = self.net
+
+        class Flappy(object):
+            n = 0
+
+            def fetch(inner, url):
+                if url == PAGE_URL[TestPageMonitors.LIST]:
+                    inner.n += 1
+                    return 200, b"<p>visit %d</p>" % inner.n
+                if url == PAGE_URL[TestPageMonitors.NOTICE]:
+                    return 403, b"no"
+                return net.fetch(url)
+
+        code, out = self.run_dry(["--monitor", "exchange-notices", "--pause", "0"], Flappy())
+        self.assertEqual(code, 1)
+        self.assertIn("round 1 %s: ERROR (HTTP 403)" % TestPageMonitors.NOTICE, out)
+        self.assertIn("round 2 %s: MOVED (1 new line(s), 1 gone): visit 2"
+                      % TestPageMonitors.LIST, out)
+
+    def test_unknown_monitor_is_refused(self):
+        with contextlib.redirect_stderr(io.StringIO()):
+            with self.assertRaises(SystemExit):
+                dryrun.main(["--monitor", "nope"], fetch=self.net.fetch, sleep=self.sleeps.append)
+

@@ -2,7 +2,8 @@
 
 GH = "https://api.github.com/repos/"
 
-MONITORS = ("kill-trigger", "x402-issues", "mcp-registry", "record")
+MONITORS = ("kill-trigger", "x402-issues", "mcp-registry", "record",
+            "exchange-notices")
 
 # Keyword regexes (matched case-insensitively with re.search). None means that
 # any change in the monitor's sources counts.
@@ -14,7 +15,133 @@ KEYWORDS = {
     "mcp-registry": "extension|registry|SEP-?2133",
     "x402-issues": None,
     "record": None,
+    "exchange-notices": None,
 }
+
+# Pages watched whole (kind "page"): the normalised text of each is hashed,
+# and a changed hash is MOVED with the new lines shown. See radar/collect.py.
+#
+# exchange-notices (L-01, rule R417): every distinct official page that
+# headless-oracle-v5 data/calendar-sources.json (B-498 (1), 21 Nov 2026, and
+# B-499) cites for an exchange calendar date, weekend or session value, plus
+# the DFM pages its open items name. "mics" lists the venues whose dates cite
+# the page. Left out, because they are secondary sources and not the
+# exchange's or a government's own: syfe.com (XSES), english.mubasher.info
+# (XSAU), the rhnvrm.github.io mirror of the BSE circular (XBOM), and the
+# Shanghai English schedule page, whose address the checks did not record.
+NOTICE_PAGES = [
+    ("notice-nyse-hours-calendars", ["XNYS", "XNAS"],
+     "https://www.nyse.com/markets/hours-calendars"),
+    ("notice-nasdaq-holiday-schedule", ["XNAS"],
+     "https://www.nasdaq.com/market-activity/stock-market-holiday-schedule"),
+    ("notice-lse-business-days", ["XLON"],
+     "https://www.londonstockexchange.com/equities-trading/business-days"),
+    ("notice-jpx-calendar", ["XJPX"],
+     "https://www.jpx.co.jp/english/corporate/about-jpx/calendar/index.html"),
+    ("notice-jpx-trading-hours", ["XJPX"],
+     "https://www.jpx.co.jp/english/equities/trading/domestic/01.html"),
+    ("notice-euronext-hours-holidays", ["XPAR", "XMIL"],
+     "https://www.euronext.com/en/trading/trading-hours-holidays"),
+    ("notice-govhk-holidays-2026", ["XHKG"],
+     "https://www.gov.hk/en/about/abouthk/holiday/2026.htm"),
+    ("notice-govhk-holidays-2027", ["XHKG"],
+     "https://www.gov.hk/en/about/abouthk/holiday/2027.htm"),
+    ("notice-hkex-trading-hours", ["XHKG"],
+     "https://www.hkex.com.hk/Services/Trading-hours-and-Severe-Weather-Arrangements/"
+     "Trading-Hours/Securities-Market?sc_lang=en"),
+    ("notice-sgx-rulebook-pn-8-2-1", ["XSES"],
+     "https://rulebook.sgx.com/rulebook/practice-note-821-application-market-phases-and-algorithm"),
+    ("notice-mom-sg-public-holidays", ["XSES"],
+     "https://www.mom.gov.sg/employment-practices/public-holidays"),
+    ("notice-asx-trading-calendar", ["XASX"],
+     "https://www.asx.com.au/markets/market-resources/trading-hours-calendar/"
+     "cash-market-trading-hours/trading-calendar"),
+    ("notice-nse-circular-394-2025", ["XBOM", "XNSE"],
+     "https://nsearchives.nseindia.com/content/circulars/CMPT71904.pdf"),
+    ("notice-nse-holiday-master", ["XNSE"],
+     "https://www.nseindia.com/api/holiday-master?type=trading"),
+    ("notice-xinhua-state-council-2027", ["XSHG", "XSHE"],
+     "https://www.news.cn/politics/20261105/f90cd6ad4df94ab4833b141e52ccfc13/c.html"),
+    ("notice-sse-closed", ["XSHG"],
+     "https://www.sse.com.cn/disclosure/dealinstruc/closed/"),
+    ("notice-szse-month-list", ["XSHE"],
+     "http://www.szse.cn/api/report/exchange/onepersistenthour/monthList"),
+    ("notice-kasi-2026", ["XKRX"],
+     "https://astro.kasi.re.kr/kor/life/post/calendarData?search_year=2026"),
+    ("notice-kasi-2027", ["XKRX"],
+     "https://astro.kasi.re.kr/kor/life/post/calendarData?search_year=2027"),
+    ("notice-govza-public-holidays", ["XJSE"],
+     "https://www.gov.za/about-sa/public-holidays"),
+    ("notice-b3-holidays", ["XBSP"],
+     "https://www.b3.com.br/en_us/solutions/platforms/puma-trading-system/"
+     "for-members-and-traders/trading-calendar/holidays/"),
+    ("notice-six-calendar-2026", ["XSWX"],
+     "https://www.six-group.com/dam/download/the-swiss-stock-exchange/trading/"
+     "trading-provisions/regulation/trading-guides/trading-calendar-2026.pdf"),
+    ("notice-six-calendar-2027", ["XSWX"],
+     "https://www.six-group.com/dam/download/the-swiss-stock-exchange/trading/"
+     "trading-provisions/regulation/trading-guides/trading-calendar-2027.pdf"),
+    ("notice-borsaitaliana-calendar", ["XMIL"],
+     "https://www.borsaitaliana.it/borsaitaliana/calendario-e-orari-di-negoziazione/"
+     "calendario-borsa-orari-di-negoziazione.en.htm"),
+    ("notice-borsaistanbul-holidays", ["XIST"],
+     "https://www.borsaistanbul.com/en/official-holidays"),
+    ("notice-tadawul-20260902annh", ["XSAU"],
+     "https://www.saudiexchange.sa/wps/wcm/connect/tadawul_en/sa-tadawul/"
+     "sa-pricesandindeces/sa-news/sa-marketnews/ct-marketnews-20260902annh"),
+    ("notice-tadawul-2026feb09ramadan", ["XSAU"],
+     "https://www.saudiexchange.sa/wps/wcm/connect/tadawul_en/sa-tadawul/"
+     "sa-pricesandindeces/sa-news/sa-marketnews/ct-marketnews-2026feb09ramadan"),
+    ("notice-dfm-circulars-list", ["XDFM"],
+     "https://www.dfm.ae/the-exchange/regulation/circulars"),
+    ("notice-dfm-how-to-trade", ["XDFM"],
+     "https://www.dfm.ae/en/investing/services/how-to-trade"),
+    ("notice-dfm-circular-12-2025", ["XDFM"],
+     "https://assets.dfm.ae/docs/default-source/circulars/circular-12-2025-trading-and-"
+     "settlementholidays-for-the-calendar-year-2026-for-securities-market-excluding-"
+     "derivatives-contracts-english.pdf"),
+    ("notice-dfm-circular-03-2026", ["XDFM"],
+     "https://assets.dfm.ae/docs/default-source/circulars/dfm/03-2026-market-closure-final-e.pdf"),
+    ("notice-dfm-circular-05-2026", ["XDFM"],
+     "https://assets.dfm.ae/docs/default-source/circulars/05-2026-resumption-of-trading-english.pdf"),
+    ("notice-dfm-circular-06-2026", ["XDFM"],
+     "https://assets.dfm.ae/docs/default-source/circulars/"
+     "06-2026-trading-holiday-due-to-eid-al-fitr-2026-english.pdf"),
+    ("notice-dfm-circular-08-2026", ["XDFM"],
+     "https://assets.dfm.ae/docs/default-source/circulars/"
+     "08-2026-trading-holiday-due-to-eid-al-adha-2026-english.pdf"),
+    ("notice-dfm-circular-09-2026", ["XDFM"],
+     "https://assets.dfm.ae/docs/default-source/circulars/"
+     "09_2026_trading-holiday-due-to-to-new-hijri-year-1448_final_e.pdf"),
+    # the apostrophe of "prophet's" is sent percent-encoded, as %27
+    ("notice-dfm-circular-11-2026", ["XDFM"],
+     "https://assets.dfm.ae/docs/default-source/dubai-clear/circulars/"
+     "11_08-2026_trading-holiday-due-to-prophet%27s-birthday_final_e.pdf"),
+    ("notice-nzx-holidays-2025-2027", ["XNZE"],
+     "https://api.nzx.com/public/announcement/463713/attachment/458063/463713-458063.pdf"),
+    ("notice-employment-nz-holidays", ["XNZE"],
+     "https://www.employment.govt.nz/leave-and-holidays/public-holidays/"
+     "public-holidays-and-anniversary-dates"),
+    ("notice-nasdaq-nordic-hours", ["XHEL", "XSTO"],
+     "https://www.nasdaq.com/european-market-activity/trading-hours"),
+    ("notice-cboe-options-hours", ["XCBO"],
+     "https://www.cboe.com/about/hours/us-options/"),
+    ("notice-cboe-holidays-csv", ["XCBO"],
+     "https://www.cboe.com/us/options/holidays/csv/"),
+    ("notice-cme-trading-hours", ["XCBT", "XNYM"],
+     "https://www.cmegroup.com/trading-hours.html"),
+    ("notice-cme-thanksgiving-2026", ["XCBT", "XNYM"],
+     "https://www.cmegroup.com/tools-information/holiday-calendar/files/2026/"
+     "thanksgiving-holiday-settlement-times-2026.pdf"),
+    ("notice-cme-christmas-2026", ["XCBT", "XNYM"],
+     "https://www.cmegroup.com/tools-information/holiday-calendar/files/2026/"
+     "christmas-holiday-settlement-times-2026.pdf"),
+]
+
+PAGE_SOURCES = (
+    [{"id": i, "kind": "page", "monitor": "exchange-notices", "mics": m, "url": u}
+     for i, m, u in NOTICE_PAGES]
+)
 
 SOURCES = [
     {
@@ -98,4 +225,4 @@ SOURCES = [
         "monitor": "record",
         "url": "https://api.headlessoracle.com/record",
     },
-]
+] + PAGE_SOURCES

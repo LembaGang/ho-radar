@@ -25,6 +25,65 @@ of the verdict file; this tool only observes and compares.
 | cf-changelog | RSS | kill-trigger | https://developers.cloudflare.com/changelog/rss/index.xml |
 | ho-record | JSON | record | https://api.headlessoracle.com/record |
 
+Pages watched whole (kind `page`), for the monitor `exchange-notices`
+(L-01, rule R417):
+
+| id | venues (MIC) | URL |
+|---|---|---|
+| notice-nyse-hours-calendars | XNYS, XNAS | https://www.nyse.com/markets/hours-calendars |
+| notice-nasdaq-holiday-schedule | XNAS | https://www.nasdaq.com/market-activity/stock-market-holiday-schedule |
+| notice-lse-business-days | XLON | https://www.londonstockexchange.com/equities-trading/business-days |
+| notice-jpx-calendar | XJPX | https://www.jpx.co.jp/english/corporate/about-jpx/calendar/index.html |
+| notice-jpx-trading-hours | XJPX | https://www.jpx.co.jp/english/equities/trading/domestic/01.html |
+| notice-euronext-hours-holidays | XPAR, XMIL | https://www.euronext.com/en/trading/trading-hours-holidays |
+| notice-govhk-holidays-2026 | XHKG | https://www.gov.hk/en/about/abouthk/holiday/2026.htm |
+| notice-govhk-holidays-2027 | XHKG | https://www.gov.hk/en/about/abouthk/holiday/2027.htm |
+| notice-hkex-trading-hours | XHKG | https://www.hkex.com.hk/Services/Trading-hours-and-Severe-Weather-Arrangements/Trading-Hours/Securities-Market?sc_lang=en |
+| notice-sgx-rulebook-pn-8-2-1 | XSES | https://rulebook.sgx.com/rulebook/practice-note-821-application-market-phases-and-algorithm |
+| notice-mom-sg-public-holidays | XSES | https://www.mom.gov.sg/employment-practices/public-holidays |
+| notice-asx-trading-calendar | XASX | https://www.asx.com.au/markets/market-resources/trading-hours-calendar/cash-market-trading-hours/trading-calendar |
+| notice-nse-circular-394-2025 | XBOM, XNSE | https://nsearchives.nseindia.com/content/circulars/CMPT71904.pdf |
+| notice-nse-holiday-master | XNSE | https://www.nseindia.com/api/holiday-master?type=trading |
+| notice-xinhua-state-council-2027 | XSHG, XSHE | https://www.news.cn/politics/20261105/f90cd6ad4df94ab4833b141e52ccfc13/c.html |
+| notice-sse-closed | XSHG | https://www.sse.com.cn/disclosure/dealinstruc/closed/ |
+| notice-szse-month-list | XSHE | http://www.szse.cn/api/report/exchange/onepersistenthour/monthList |
+| notice-kasi-2026 | XKRX | https://astro.kasi.re.kr/kor/life/post/calendarData?search_year=2026 |
+| notice-kasi-2027 | XKRX | https://astro.kasi.re.kr/kor/life/post/calendarData?search_year=2027 |
+| notice-govza-public-holidays | XJSE | https://www.gov.za/about-sa/public-holidays |
+| notice-b3-holidays | XBSP | https://www.b3.com.br/en_us/solutions/platforms/puma-trading-system/for-members-and-traders/trading-calendar/holidays/ |
+| notice-six-calendar-2026 | XSWX | https://www.six-group.com/dam/download/the-swiss-stock-exchange/trading/trading-provisions/regulation/trading-guides/trading-calendar-2026.pdf |
+| notice-six-calendar-2027 | XSWX | https://www.six-group.com/dam/download/the-swiss-stock-exchange/trading/trading-provisions/regulation/trading-guides/trading-calendar-2027.pdf |
+| notice-borsaitaliana-calendar | XMIL | https://www.borsaitaliana.it/borsaitaliana/calendario-e-orari-di-negoziazione/calendario-borsa-orari-di-negoziazione.en.htm |
+| notice-borsaistanbul-holidays | XIST | https://www.borsaistanbul.com/en/official-holidays |
+| notice-tadawul-20260902annh | XSAU | https://www.saudiexchange.sa/wps/wcm/connect/tadawul_en/sa-tadawul/sa-pricesandindeces/sa-news/sa-marketnews/ct-marketnews-20260902annh |
+| notice-tadawul-2026feb09ramadan | XSAU | https://www.saudiexchange.sa/wps/wcm/connect/tadawul_en/sa-tadawul/sa-pricesandindeces/sa-news/sa-marketnews/ct-marketnews-2026feb09ramadan |
+| notice-dfm-circulars-list | XDFM | https://www.dfm.ae/the-exchange/regulation/circulars |
+| notice-dfm-how-to-trade | XDFM | https://www.dfm.ae/en/investing/services/how-to-trade |
+| notice-dfm-circular-12-2025 | XDFM | https://assets.dfm.ae/docs/default-source/circulars/circular-12-2025-trading-and-settlementholidays-for-the-calendar-year-2026-for-securities-market-excluding-derivatives-contracts-english.pdf |
+| notice-dfm-circular-03-2026 | XDFM | https://assets.dfm.ae/docs/default-source/circulars/dfm/03-2026-market-closure-final-e.pdf |
+| notice-dfm-circular-05-2026 | XDFM | https://assets.dfm.ae/docs/default-source/circulars/05-2026-resumption-of-trading-english.pdf |
+| notice-dfm-circular-06-2026 | XDFM | https://assets.dfm.ae/docs/default-source/circulars/06-2026-trading-holiday-due-to-eid-al-fitr-2026-english.pdf |
+| notice-dfm-circular-08-2026 | XDFM | https://assets.dfm.ae/docs/default-source/circulars/08-2026-trading-holiday-due-to-eid-al-adha-2026-english.pdf |
+| notice-dfm-circular-09-2026 | XDFM | https://assets.dfm.ae/docs/default-source/circulars/09_2026_trading-holiday-due-to-to-new-hijri-year-1448_final_e.pdf |
+| notice-dfm-circular-11-2026 | XDFM | https://assets.dfm.ae/docs/default-source/dubai-clear/circulars/11_08-2026_trading-holiday-due-to-prophet%27s-birthday_final_e.pdf |
+| notice-nzx-holidays-2025-2027 | XNZE | https://api.nzx.com/public/announcement/463713/attachment/458063/463713-458063.pdf |
+| notice-employment-nz-holidays | XNZE | https://www.employment.govt.nz/leave-and-holidays/public-holidays/public-holidays-and-anniversary-dates |
+| notice-nasdaq-nordic-hours | XHEL, XSTO | https://www.nasdaq.com/european-market-activity/trading-hours |
+| notice-cboe-options-hours | XCBO | https://www.cboe.com/about/hours/us-options/ |
+| notice-cboe-holidays-csv | XCBO | https://www.cboe.com/us/options/holidays/csv/ |
+| notice-cme-trading-hours | XCBT, XNYM | https://www.cmegroup.com/trading-hours.html |
+| notice-cme-thanksgiving-2026 | XCBT, XNYM | https://www.cmegroup.com/tools-information/holiday-calendar/files/2026/thanksgiving-holiday-settlement-times-2026.pdf |
+| notice-cme-christmas-2026 | XCBT, XNYM | https://www.cmegroup.com/tools-information/holiday-calendar/files/2026/christmas-holiday-settlement-times-2026.pdf |
+
+exchange-notices holds every distinct official page that
+headless-oracle-v5 `data/calendar-sources.json` cites for a calendar date,
+weekend or session value (B-498 (1) and B-499), plus the DFM pages its open
+items name, so a changed holiday notice is seen before Headless Oracle signs a
+wrong market state. Its secondary sources (syfe.com, english.mubasher.info,
+the rhnvrm.github.io mirror of the BSE circular) and the Shanghai English page
+whose address was not recorded are left out. The list is taken from that
+file by hand: a new citation there needs a new row here.
+
 The list lives in `radar/sources.py`. For issues with comments, a second
 request fetches the newest comment's id and timestamp. For `ho-record`, a
 second request fetches the newest record URL and keeps only its HTTP status.
@@ -35,6 +94,8 @@ line of the message), releases, pull requests and feed items count:
 - kill-trigger: `receipt|attest|recomput|signed|signature|verifiab|provenance|tamper|audit log|transparency log`
 - mcp-registry: `extension|registry|SEP-?2133`
 - x402-issues: no filter, any change counts
+- exchange-notices: no filter, a page counts when its normalised text
+  changes
 
 ## What it stores, and what it never stores
 
@@ -57,6 +118,14 @@ comment body, issue body, pull request body, commit author or committer block,
 commit message text, or RSS author or creator element. The tests walk every
 output file and every fixture and fail on those keys, on email-like strings,
 on `from <owner>/` or `into <owner>/` text and on any unreplaced at-sign handle.
+
+- Pages: the format (html, json, text or pdf), the byte size, the SHA-256
+  of the normalised text (of the bytes, for a PDF), the line count and a
+  12-hex-digit hash of each distinct line, in the snapshot. The page text is
+  never stored in the snapshot. When a page moves, the summary stores its new
+  lines (at most 40, each clipped to 300 characters), with every email
+  address replaced by `[email]`, every at-sign handle by `@[handle]` and any
+  other at-sign after a word character by `(at)`.
 
 Limit: a title is written by a third party. The tool replaces at-sign handles
 but cannot guarantee that a title written by someone else names no person.
@@ -88,6 +157,23 @@ For kill-trigger, x402-issues and mcp-registry:
   the list or its state or merge time changed; a bare update time change is
   counted in `other_new_count`.
 - `QUIET`: nothing changed against the last good observation.
+
+For exchange-notices, as above, where a page has moved when
+the SHA-256 of its normalised text differs from the last good observation;
+the hash alone decides. Normalised means: a PDF is compared by its bytes
+(the standard library cannot read its text); JSON is re-serialised with
+sorted keys, one member per line; HTML is reduced to its visible text, with
+script, style, noscript, template, svg, iframe, object and canvas content,
+comments, tags and every attribute dropped (that is where nonces, CSRF tokens,
+build ids and analytics live), and one block element or one table row
+(cells joined by ` | `) per line; then, for every format with text, the
+whitespace of each line is collapsed and empty lines are dropped. A page that
+answers but has no text left after that is `ERROR`. A moved page lists, in
+`summary.json` and SUMMARY.md, the lines it did not have before
+(`new_lines`, `new_line_count`) and how many distinct lines are gone
+(`gone_line_count`; their text was never stored). Pages are fetched after
+every other source, so a slow exchange or docs site cannot use up the 600
+second deadline before the record is read; the output stays in id order.
 
 For record (Headless Oracle's own daily record):
 
@@ -131,6 +217,15 @@ collector, then commits `data/`.
 
     python3 -m unittest discover -s tests -v
     python3 -m radar.collect --data-dir data
+
+To try the page monitor against the live pages without writing anything:
+
+    python3 -m radar.dryrun --monitor exchange-notices
+
+It fetches and normalises each source twice, five seconds apart, with the
+collector's own code, and prints one line per source and round. Exit 0 means
+every source was BASELINE and then QUIET; an ERROR or a MOVED (a page that
+changes between two fetches seconds apart flaps) exits 1.
 
 Options: `--date YYYY-MM-DD` (default: today, UTC, or the previous UTC day
 before 09:00 UTC) and `--now
