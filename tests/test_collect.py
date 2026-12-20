@@ -873,16 +873,16 @@ class TestRepository(unittest.TestCase):
 
     def test_sources_match_the_spec_table(self):
         ids = [s["id"] for s in sources.SOURCES]
-        self.assertEqual(len(ids), 68)
-        self.assertEqual(len(set(ids)), 68)
-        self.assertEqual(len(set(s["url"] for s in sources.SOURCES)), 68)
+        self.assertEqual(len(ids), 57)
+        self.assertEqual(len(set(ids)), 57)
+        self.assertEqual(len(set(s["url"] for s in sources.SOURCES)), 57)
         self.assertEqual(sources.MONITORS, ("kill-trigger", "x402-issues", "mcp-registry", "record",
                                             "exchange-notices", "issuer-specs"))
         per = {}
         for s in sources.SOURCES:
             per[s["monitor"]] = per.get(s["monitor"], 0) + 1
         self.assertEqual(per, {"kill-trigger": 4, "x402-issues": 5, "mcp-registry": 3, "record": 1,
-                               "exchange-notices": 44, "issuer-specs": 11})
+                               "exchange-notices": 33, "issuer-specs": 11})
         by = dict((s["id"], s) for s in sources.SOURCES)
         self.assertEqual(by["ho-record"]["url"], "https://api.headlessoracle.com/record")
         self.assertEqual(by["cf-changelog"]["url"],
@@ -1344,7 +1344,7 @@ class TestPageMonitors(RadarCase):
     lines are stored so the reviewer sees the new notice."""
 
     NOTICE = "notice-nyse-hours-calendars"
-    LIST = "notice-dfm-circulars-list"
+    LIST = "notice-lse-business-days"
 
     def summary_md(self, date):
         return Path(self.data, date, "SUMMARY.md").read_text(encoding="ascii")
@@ -1425,7 +1425,7 @@ class TestPageMonitors(RadarCase):
         self.assertEqual(s3["monitors"]["exchange-notices"]["verdict"], "MOVED")
 
     def test_json_page_change_names_the_member_that_changed(self):
-        sid = "notice-nse-holiday-master"
+        sid = "notice-szse-month-list"
         self.run_day(D1)
         self.net.set_page(sid, self.net.page_of(sid).replace(b'"22-Mar-2027"', b'"23-Mar-2027"'))
         code, s2 = self.run_day(D2)
@@ -1565,9 +1565,9 @@ class TestDryRun(RadarCase):
         lines = out.splitlines()
         self.assertIn("round 1 %s: BASELINE (html, 11 lines)" % TestPageMonitors.NOTICE, lines)
         self.assertIn("round 2 %s: QUIET" % TestPageMonitors.NOTICE, lines)
-        self.assertEqual(len([x for x in lines if x.startswith("round 2 ")]), 44)
-        self.assertIn("dry run: 44 source(s); round 1: 44 BASELINE, 0 ERROR; "
-                      "round 2: 44 QUIET, 0 MOVED, 0 ERROR", lines)
+        self.assertEqual(len([x for x in lines if x.startswith("round 2 ")]), 33)
+        self.assertIn("dry run: 33 source(s); round 1: 33 BASELINE, 0 ERROR; "
+                      "round 2: 33 QUIET, 0 MOVED, 0 ERROR", lines)
         self.assertFalse(any(u == URL["ho-record"] for u in self.net.calls))
 
     def test_an_error_or_a_flap_fails_the_dry_run(self):

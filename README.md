@@ -31,7 +31,6 @@ Pages watched whole (kind `page`), for the monitors `exchange-notices`
 | id | venues (MIC) or issuer | URL |
 |---|---|---|
 | notice-nyse-hours-calendars | XNYS, XNAS | https://www.nyse.com/markets/hours-calendars |
-| notice-nasdaq-holiday-schedule | XNAS | https://www.nasdaq.com/market-activity/stock-market-holiday-schedule |
 | notice-lse-business-days | XLON | https://www.londonstockexchange.com/equities-trading/business-days |
 | notice-jpx-calendar | XJPX | https://www.jpx.co.jp/english/corporate/about-jpx/calendar/index.html |
 | notice-jpx-trading-hours | XJPX | https://www.jpx.co.jp/english/equities/trading/domestic/01.html |
@@ -42,8 +41,6 @@ Pages watched whole (kind `page`), for the monitors `exchange-notices`
 | notice-sgx-rulebook-pn-8-2-1 | XSES | https://rulebook.sgx.com/rulebook/practice-note-821-application-market-phases-and-algorithm |
 | notice-mom-sg-public-holidays | XSES | https://www.mom.gov.sg/employment-practices/public-holidays |
 | notice-asx-trading-calendar | XASX | https://www.asx.com.au/markets/market-resources/trading-hours-calendar/cash-market-trading-hours/trading-calendar |
-| notice-nse-circular-394-2025 | XBOM, XNSE | https://nsearchives.nseindia.com/content/circulars/CMPT71904.pdf |
-| notice-nse-holiday-master | XNSE | https://www.nseindia.com/api/holiday-master?type=trading |
 | notice-xinhua-state-council-2027 | XSHG, XSHE | https://www.news.cn/politics/20261105/f90cd6ad4df94ab4833b141e52ccfc13/c.html |
 | notice-sse-closed | XSHG | https://www.sse.com.cn/disclosure/dealinstruc/closed/ |
 | notice-szse-month-list | XSHE | http://www.szse.cn/api/report/exchange/onepersistenthour/monthList |
@@ -55,10 +52,6 @@ Pages watched whole (kind `page`), for the monitors `exchange-notices`
 | notice-six-calendar-2027 | XSWX | https://www.six-group.com/dam/download/the-swiss-stock-exchange/trading/trading-provisions/regulation/trading-guides/trading-calendar-2027.pdf |
 | notice-borsaitaliana-calendar | XMIL | https://www.borsaitaliana.it/borsaitaliana/calendario-e-orari-di-negoziazione/calendario-borsa-orari-di-negoziazione.en.htm |
 | notice-borsaistanbul-holidays | XIST | https://www.borsaistanbul.com/en/official-holidays |
-| notice-tadawul-20260902annh | XSAU | https://www.saudiexchange.sa/wps/wcm/connect/tadawul_en/sa-tadawul/sa-pricesandindeces/sa-news/sa-marketnews/ct-marketnews-20260902annh |
-| notice-tadawul-2026feb09ramadan | XSAU | https://www.saudiexchange.sa/wps/wcm/connect/tadawul_en/sa-tadawul/sa-pricesandindeces/sa-news/sa-marketnews/ct-marketnews-2026feb09ramadan |
-| notice-dfm-circulars-list | XDFM | https://www.dfm.ae/the-exchange/regulation/circulars |
-| notice-dfm-how-to-trade | XDFM | https://www.dfm.ae/en/investing/services/how-to-trade |
 | notice-dfm-circular-12-2025 | XDFM | https://assets.dfm.ae/docs/default-source/circulars/circular-12-2025-trading-and-settlementholidays-for-the-calendar-year-2026-for-securities-market-excluding-derivatives-contracts-english.pdf |
 | notice-dfm-circular-03-2026 | XDFM | https://assets.dfm.ae/docs/default-source/circulars/dfm/03-2026-market-closure-final-e.pdf |
 | notice-dfm-circular-05-2026 | XDFM | https://assets.dfm.ae/docs/default-source/circulars/05-2026-resumption-of-trading-english.pdf |
@@ -68,9 +61,21 @@ Pages watched whole (kind `page`), for the monitors `exchange-notices`
 | notice-dfm-circular-11-2026 | XDFM | https://assets.dfm.ae/docs/default-source/dubai-clear/circulars/11_08-2026_trading-holiday-due-to-prophet%27s-birthday_final_e.pdf |
 | notice-nzx-holidays-2025-2027 | XNZE | https://api.nzx.com/public/announcement/463713/attachment/458063/463713-458063.pdf |
 | notice-employment-nz-holidays | XNZE | https://www.employment.govt.nz/leave-and-holidays/public-holidays/public-holidays-and-anniversary-dates |
-| notice-nasdaq-nordic-hours | XHEL, XSTO | https://www.nasdaq.com/european-market-activity/trading-hours |
 | notice-cboe-options-hours | XCBO | https://www.cboe.com/about/hours/us-options/ |
 | notice-cboe-holidays-csv | XCBO | https://www.cboe.com/us/options/holidays/csv/ |
+
+Official notice pages not watched daily (they time out, answer 429 or 403 to GitHub's runner in the dry run of 20 Dec 2026, run 50601902390; check these by hand or with a browser session; listed in `UNWATCHABLE_NOTICE_PAGES` in radar/sources.py):
+
+| id | markets | page |
+|---|---|---|
+| notice-nasdaq-holiday-schedule | XNAS | https://www.nasdaq.com/market-activity/stock-market-holiday-schedule |
+| notice-nse-circular-394-2025 | XBOM, XNSE | https://nsearchives.nseindia.com/content/circulars/CMPT71904.pdf |
+| notice-nse-holiday-master | XNSE | https://www.nseindia.com/api/holiday-master?type=trading |
+| notice-tadawul-20260902annh | XSAU | https://www.saudiexchange.sa/wps/wcm/connect/tadawul_en/sa-tadawul/sa-pricesandindeces/sa-news/sa-marketnews/ct-marketnews-20260902annh |
+| notice-tadawul-2026feb09ramadan | XSAU | https://www.saudiexchange.sa/wps/wcm/connect/tadawul_en/sa-tadawul/sa-pricesandindeces/sa-news/sa-marketnews/ct-marketnews-2026feb09ramadan |
+| notice-dfm-circulars-list | XDFM | https://www.dfm.ae/the-exchange/regulation/circulars |
+| notice-dfm-how-to-trade | XDFM | https://www.dfm.ae/en/investing/services/how-to-trade |
+| notice-nasdaq-nordic-hours | XHEL, XSTO | https://www.nasdaq.com/european-market-activity/trading-hours |
 | notice-cme-trading-hours | XCBT, XNYM | https://www.cmegroup.com/trading-hours.html |
 | notice-cme-thanksgiving-2026 | XCBT, XNYM | https://www.cmegroup.com/tools-information/holiday-calendar/files/2026/thanksgiving-holiday-settlement-times-2026.pdf |
 | notice-cme-christmas-2026 | XCBT, XNYM | https://www.cmegroup.com/tools-information/holiday-calendar/files/2026/christmas-holiday-settlement-times-2026.pdf |

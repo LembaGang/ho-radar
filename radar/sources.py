@@ -39,8 +39,6 @@ KEYWORDS = {
 NOTICE_PAGES = [
     ("notice-nyse-hours-calendars", ["XNYS", "XNAS"],
      "https://www.nyse.com/markets/hours-calendars"),
-    ("notice-nasdaq-holiday-schedule", ["XNAS"],
-     "https://www.nasdaq.com/market-activity/stock-market-holiday-schedule"),
     ("notice-lse-business-days", ["XLON"],
      "https://www.londonstockexchange.com/equities-trading/business-days"),
     ("notice-jpx-calendar", ["XJPX"],
@@ -63,10 +61,6 @@ NOTICE_PAGES = [
     ("notice-asx-trading-calendar", ["XASX"],
      "https://www.asx.com.au/markets/market-resources/trading-hours-calendar/"
      "cash-market-trading-hours/trading-calendar"),
-    ("notice-nse-circular-394-2025", ["XBOM", "XNSE"],
-     "https://nsearchives.nseindia.com/content/circulars/CMPT71904.pdf"),
-    ("notice-nse-holiday-master", ["XNSE"],
-     "https://www.nseindia.com/api/holiday-master?type=trading"),
     ("notice-xinhua-state-council-2027", ["XSHG", "XSHE"],
      "https://www.news.cn/politics/20261105/f90cd6ad4df94ab4833b141e52ccfc13/c.html"),
     ("notice-sse-closed", ["XSHG"],
@@ -93,16 +87,6 @@ NOTICE_PAGES = [
      "calendario-borsa-orari-di-negoziazione.en.htm"),
     ("notice-borsaistanbul-holidays", ["XIST"],
      "https://www.borsaistanbul.com/en/official-holidays"),
-    ("notice-tadawul-20260902annh", ["XSAU"],
-     "https://www.saudiexchange.sa/wps/wcm/connect/tadawul_en/sa-tadawul/"
-     "sa-pricesandindeces/sa-news/sa-marketnews/ct-marketnews-20260902annh"),
-    ("notice-tadawul-2026feb09ramadan", ["XSAU"],
-     "https://www.saudiexchange.sa/wps/wcm/connect/tadawul_en/sa-tadawul/"
-     "sa-pricesandindeces/sa-news/sa-marketnews/ct-marketnews-2026feb09ramadan"),
-    ("notice-dfm-circulars-list", ["XDFM"],
-     "https://www.dfm.ae/the-exchange/regulation/circulars"),
-    ("notice-dfm-how-to-trade", ["XDFM"],
-     "https://www.dfm.ae/en/investing/services/how-to-trade"),
     ("notice-dfm-circular-12-2025", ["XDFM"],
      "https://assets.dfm.ae/docs/default-source/circulars/circular-12-2025-trading-and-"
      "settlementholidays-for-the-calendar-year-2026-for-securities-market-excluding-"
@@ -129,12 +113,36 @@ NOTICE_PAGES = [
     ("notice-employment-nz-holidays", ["XNZE"],
      "https://www.employment.govt.nz/leave-and-holidays/public-holidays/"
      "public-holidays-and-anniversary-dates"),
-    ("notice-nasdaq-nordic-hours", ["XHEL", "XSTO"],
-     "https://www.nasdaq.com/european-market-activity/trading-hours"),
     ("notice-cboe-options-hours", ["XCBO"],
      "https://www.cboe.com/about/hours/us-options/"),
     ("notice-cboe-holidays-csv", ["XCBO"],
      "https://www.cboe.com/us/options/holidays/csv/"),
+]
+
+# Official notice pages that refuse or time out for GitHub's runner (dry run of
+# 20 Dec 2026, run 50601902390: CME, Nasdaq and NSE time out; DFM answers 429;
+# Tadawul answers 403). They are not watched daily, because a source that always
+# ERRORs would fail every radar run. They stay listed so a person or a session with
+# a browser can check them by hand; the bot checks are the sites' choice, not a fault.
+UNWATCHABLE_NOTICE_PAGES = [
+    ("notice-nasdaq-holiday-schedule", ["XNAS"],
+     "https://www.nasdaq.com/market-activity/stock-market-holiday-schedule"),
+    ("notice-nse-circular-394-2025", ["XBOM", "XNSE"],
+     "https://nsearchives.nseindia.com/content/circulars/CMPT71904.pdf"),
+    ("notice-nse-holiday-master", ["XNSE"],
+     "https://www.nseindia.com/api/holiday-master?type=trading"),
+    ("notice-tadawul-20260902annh", ["XSAU"],
+     "https://www.saudiexchange.sa/wps/wcm/connect/tadawul_en/sa-tadawul/"
+     "sa-pricesandindeces/sa-news/sa-marketnews/ct-marketnews-20260902annh"),
+    ("notice-tadawul-2026feb09ramadan", ["XSAU"],
+     "https://www.saudiexchange.sa/wps/wcm/connect/tadawul_en/sa-tadawul/"
+     "sa-pricesandindeces/sa-news/sa-marketnews/ct-marketnews-2026feb09ramadan"),
+    ("notice-dfm-circulars-list", ["XDFM"],
+     "https://www.dfm.ae/the-exchange/regulation/circulars"),
+    ("notice-dfm-how-to-trade", ["XDFM"],
+     "https://www.dfm.ae/en/investing/services/how-to-trade"),
+    ("notice-nasdaq-nordic-hours", ["XHEL", "XSTO"],
+     "https://www.nasdaq.com/european-market-activity/trading-hours"),
     ("notice-cme-trading-hours", ["XCBT", "XNYM"],
      "https://www.cmegroup.com/trading-hours.html"),
     ("notice-cme-thanksgiving-2026", ["XCBT", "XNYM"],
