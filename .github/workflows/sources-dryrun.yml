@@ -1,0 +1,29 @@
+name: sources dry run
+
+# Before a change to the watched sources merges, fetch every source of every
+# monitor twice from GitHub's own runner (python3 -m radar.dryrun). A source
+# that ERRORs or flaps here would fail the daily radar run, so the pull
+# request shows it first. Public repository: no billed minutes.
+on:
+  pull_request:
+    paths:
+      - 'radar/**'
+      - '.github/workflows/sources-dryrun.yml'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  dryrun:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    steps:
+      - name: Checkout
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1, same pin as radar.yml
+        with:
+          fetch-depth: 1
+      - name: Tests
+        run: python3 -m unittest discover -s tests
+      - name: Dry run of the exchange-notices and issuer-specs sources
+        run: python3 -m radar.dryrun --monitor exchange-notices --monitor issuer-specs
