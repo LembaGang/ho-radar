@@ -205,6 +205,15 @@ For record (Headless Oracle's own daily record):
   newest date is unchanged) and `advanced_since_previous` (only when the run
   date is later than the earlier observation's date).
 - `ERROR`: the record could not be fetched or parsed.
+- `BLOCKED_ON_BILLING` (L-04, rule R455): every check passed and the record
+  lists, under `blocked_steps` with state `blocked_on_billing`, a producer
+  whose newest GitHub Actions run carries GitHub's billing annotation ("The job
+  was not started because recent account payments have failed or your
+  spending limit needs to be increased. ..."). Headless Oracle's watchdog reads
+  that annotation and moves the step out of `failed_steps`; this tool only reads
+  the state. `summary.json` names the steps under `blocked_on_billing` and
+  SUMMARY.md prints one line for them. Any failed check still makes the verdict
+  `INCIDENT`. The watchdog mails the founder; the radar exits 0.
 
 A monitor's verdict is `ERROR` whenever any of its sources errors, but one
 source's first day in `ERROR` does not fail the run: each monitor in
@@ -212,7 +221,8 @@ source's first day in `ERROR` does not fail the run: each monitor in
 
 `radar.collect` exits 1 when a source is `ERROR` today and was `ERROR` in the
 previous snapshot, when every source of one monitor is `ERROR`, or when record
-is `ERROR`; otherwise 2 when record is `INCIDENT`; otherwise 0. The workflow
+is `ERROR`; otherwise 2 when record is `INCIDENT`; otherwise 0 (record `BLOCKED_ON_BILLING`
+included). The workflow
 commits the data first and then fails the job on a non-zero code, so GitHub
 notifies the repository owner.
 

@@ -55,3 +55,13 @@ and issuer specs), chosen by what the real page is (see `page_fixture` in
 - `page_data.json`: a holiday API answer (NSE, SZSE).
 - `page_doc.pdf`: the PDF magic number and a few ASCII lines, not a real
   document; PDFs are compared by their bytes.
+
+## Record fixture with a billing hold (L-04)
+
+`ho_record_blocked_on_billing.json` is `ho_record.json` with one entry added
+under `blocked_steps`, in the shape headless-oracle-v5's watchdog writes when
+the mail poller's newest GitHub Actions run carries GitHub's billing
+annotation (L-04, rule R455). It was built from `ho_record.json`, not captured:
+the live record had no such entry when it was written. The annotation text
+itself is recorded in headless-oracle-v5's watchdog tests, quoted from the
+check-run annotations API output in CC_REPORT_2026-12-16_actions-failures.md.
