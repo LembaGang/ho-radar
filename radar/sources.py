@@ -65,8 +65,6 @@ NOTICE_PAGES = [
      "https://www.news.cn/politics/20261105/f90cd6ad4df94ab4833b141e52ccfc13/c.html"),
     ("notice-sse-closed", ["XSHG"],
      "https://www.sse.com.cn/disclosure/dealinstruc/closed/"),
-    ("notice-szse-month-list", ["XSHE"],
-     "http://www.szse.cn/api/report/exchange/onepersistenthour/monthList"),
     ("notice-kasi-2026", ["XKRX"],
      "https://astro.kasi.re.kr/kor/life/post/calendarData?search_year=2026"),
     ("notice-kasi-2027", ["XKRX"],
@@ -124,7 +122,11 @@ NOTICE_PAGES = [
 # Tadawul answers 403). They are not watched daily, because a source that always
 # ERRORs would fail every radar run. They stay listed so a person or a session with
 # a browser can check them by hand; the bot checks are the sites' choice, not a fault.
+# The SZSE month list fetched in that run but was "Network is unreachable" on all six
+# tries in the next one (run 50605181608), so it is checked by hand too.
 UNWATCHABLE_NOTICE_PAGES = [
+    ("notice-szse-month-list", ["XSHE"],
+     "http://www.szse.cn/api/report/exchange/onepersistenthour/monthList"),
     ("notice-nasdaq-holiday-schedule", ["XNAS"],
      "https://www.nasdaq.com/market-activity/stock-market-holiday-schedule"),
     ("notice-nse-circular-394-2025", ["XBOM", "XNSE"],

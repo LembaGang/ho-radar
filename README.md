@@ -43,7 +43,6 @@ Pages watched whole (kind `page`), for the monitors `exchange-notices`
 | notice-asx-trading-calendar | XASX | https://www.asx.com.au/markets/market-resources/trading-hours-calendar/cash-market-trading-hours/trading-calendar |
 | notice-xinhua-state-council-2027 | XSHG, XSHE | https://www.news.cn/politics/20261105/f90cd6ad4df94ab4833b141e52ccfc13/c.html |
 | notice-sse-closed | XSHG | https://www.sse.com.cn/disclosure/dealinstruc/closed/ |
-| notice-szse-month-list | XSHE | http://www.szse.cn/api/report/exchange/onepersistenthour/monthList |
 | notice-kasi-2026 | XKRX | https://astro.kasi.re.kr/kor/life/post/calendarData?search_year=2026 |
 | notice-kasi-2027 | XKRX | https://astro.kasi.re.kr/kor/life/post/calendarData?search_year=2027 |
 | notice-govza-public-holidays | XJSE | https://www.gov.za/about-sa/public-holidays |
@@ -64,10 +63,11 @@ Pages watched whole (kind `page`), for the monitors `exchange-notices`
 | notice-cboe-options-hours | XCBO | https://www.cboe.com/about/hours/us-options/ |
 | notice-cboe-holidays-csv | XCBO | https://www.cboe.com/us/options/holidays/csv/ |
 
-Official notice pages not watched daily (they time out, answer 429 or 403 to GitHub's runner in the dry run of 20 Dec 2026, run 50601902390; check these by hand or with a browser session; listed in `UNWATCHABLE_NOTICE_PAGES` in radar/sources.py):
+Official notice pages not watched daily (they time out, answer 429 or 403 to GitHub's runner in the dry run of 20 Dec 2026, run 50601902390; the SZSE list was unreachable in run 50605181608; check these by hand or with a browser session; listed in `UNWATCHABLE_NOTICE_PAGES` in radar/sources.py):
 
 | id | markets | page |
 |---|---|---|
+| notice-szse-month-list | XSHE | http://www.szse.cn/api/report/exchange/onepersistenthour/monthList |
 | notice-nasdaq-holiday-schedule | XNAS | https://www.nasdaq.com/market-activity/stock-market-holiday-schedule |
 | notice-nse-circular-394-2025 | XBOM, XNSE | https://nsearchives.nseindia.com/content/circulars/CMPT71904.pdf |
 | notice-nse-holiday-master | XNSE | https://www.nseindia.com/api/holiday-master?type=trading |
