@@ -8,6 +8,7 @@ function, fetch(url) -> (status, body), so tests never touch the network.
 import argparse
 import datetime
 import hashlib
+import html.parser
 import json
 import os
 import re
@@ -31,6 +32,14 @@ MAX_ERROR = 300
 DEADLINE_SECONDS = 600
 LAST_COMMENT_STEP_BACK = 3
 HANDLE_RE = re.compile(r"@[A-Za-z0-9][A-Za-z0-9-]*")
+EMAIL_RE = re.compile(r"[\w.+-]+@[A-Za-z0-9-]+(?:\.[A-Za-z0-9-]+)*")
+LEFT_AT_RE = re.compile(r"(?<=[\w.+-])@")
+# Pages watched whole (L-01, L-02). A changed page shows at most this many of
+# its new lines, each clipped; the counts are always complete.
+PAGE_KINDS = ("page",)
+MAX_PAGE_LINE = 300
+MAX_PAGE_LINES_SHOWN = 40
+LINE_HASH_HEX = 12
 
 DATE_RE = re.compile(r"^\d{4}-\d{2}-\d{2}$")
 NOW_RE = re.compile(r"^\d{4}-\d{2}-\d{2}T\d{2}:\d{2}:\d{2}Z$")
@@ -333,6 +342,150 @@ def norm_ho_record(src, body, fetch, sleep):
     }
 
 
+# ---------------------------------------------------------------------------
+# pages (kind "page"): an exchange notice or an issuer's spec, watched whole
+# ---------------------------------------------------------------------------
+
+# Elements whose content is never visible text. Everything a page varies per
+# request (script nonces, CSRF tokens, build ids, analytics) lives in these or
+# in attributes, and tags are dropped with their attributes, so neither can
+# make a page flap.
+#
+# The head is not skipped as a whole (its end tag is optional in HTML, and an
+# unclosed one would hide the body): what it holds is void, skipped or title.
+_SKIP_TAGS = frozenset(("script", "style", "noscript", "template", "svg", "iframe",
+                        "object", "canvas"))
+_BLOCK_TAGS = frozenset((
+    "address", "article", "aside", "blockquote", "br", "caption", "dd", "details",
+    "div", "dl", "dt", "fieldset", "figcaption", "figure", "footer", "form", "h1",
+    "h2", "h3", "h4", "h5", "h6", "header", "hr", "li", "main", "nav", "ol", "p",
+    "pre", "section", "summary", "table", "tbody", "tfoot", "thead", "title", "tr",
+    "ul"))
+# A table row is one line, its cells joined by " | ", so a changed date shows
+# with the row that names the holiday.
+_CELL_TAGS = frozenset(("td", "th"))
+_VOID_TAGS = frozenset(("area", "base", "br", "col", "embed", "hr", "img", "input",
+                        "link", "meta", "param", "source", "track", "wbr"))
+
+
+class _TextOf(html.parser.HTMLParser):
+    """The visible text of an HTML document, one block element (and one table
+    row) per line. The title is kept although it sits in the head."""
+
+    def __init__(self):
+        html.parser.HTMLParser.__init__(self, convert_charrefs=True)
+        self.parts = []
+        self.skip = 0
+        self.in_title = False
+        self.cells = 0
+
+    def handle_starttag(self, tag, attrs):
+        if tag == "tr":
+            self.cells = 0
+        elif tag in _CELL_TAGS and not self.skip:
+            if self.cells:
+                self.parts.append(" | ")
+            self.cells += 1
+        if tag == "title":
+            self.in_title = True
+        elif tag in _SKIP_TAGS and tag not in _VOID_TAGS:
+            self.skip += 1
+        if tag in _BLOCK_TAGS:
+            self.parts.append("\n")
+
+    def handle_startendtag(self, tag, attrs):
+        if tag in _BLOCK_TAGS:
+            self.parts.append("\n")
+
+    def handle_endtag(self, tag):
+        if tag == "title":
+            self.in_title = False
+        elif tag in _SKIP_TAGS and tag not in _VOID_TAGS and self.skip:
+            self.skip -= 1
+        if tag in _BLOCK_TAGS:
+            self.parts.append("\n")
+
+    def handle_data(self, data):
+        if self.in_title or not self.skip:
+            self.parts.append(data)
+
+
+def html_text(text):
+    parser = _TextOf()
+    parser.feed(text)
+    parser.close()
+    return "".join(parser.parts)
+
+
+def page_text(body):
+    """(format, text) of a fetched page. A PDF has no text here (None): the
+    standard library cannot read one, so its bytes are compared instead. JSON
+    is re-serialised with sorted keys, one member per line, so that a change
+    shows as the member that changed. HTML becomes its visible text."""
+    if body[:5] == b"%PDF-":
+        return "pdf", None
+    text = body.decode("utf-8", "replace")
+    if text[:1] == "\ufeff":
+        text = text[1:]
+    lead = text.lstrip()
+    if lead[:1] in ("{", "["):
+        try:
+            obj = json.loads(text)
+        except ValueError:
+            obj = None
+        if obj is not None:
+            return "json", json.dumps(obj, sort_keys=True, indent=1, ensure_ascii=False)
+    head = lead[:4096].lower()
+    if ((lead[:1] == "<" and not head.startswith("<?xml"))
+            or "<!doctype html" in head or "<html" in head or "<body" in head):
+        return "html", html_text(text)
+    return "text", text
+
+
+def page_lines(text):
+    """Every line with its whitespace collapsed to single spaces; empty lines
+    dropped."""
+    out = []
+    for line in text.splitlines():
+        line = " ".join(line.split())
+        if line:
+            out.append(line)
+    return out
+
+
+def line_hash(line):
+    return hashlib.sha256(line.encode("utf-8")).hexdigest()[:LINE_HASH_HEX]
+
+
+def scrub_line(line):
+    """A page line as it may be stored: an email address becomes [email], an
+    at-sign handle @[handle], and any other at-sign after a word character
+    (at); then clipped."""
+    line = EMAIL_RE.sub("[email]", line)
+    line = HANDLE_RE.sub("@[handle]", line)
+    line = LEFT_AT_RE.sub("(at)", line)
+    return line[:MAX_PAGE_LINE]
+
+
+def norm_page(src, body, fetch, sleep):
+    """A page is stored as the SHA-256 of its normalised text (of its bytes for
+    a PDF), its line count and the short hashes of its distinct lines, never
+    its text: the lines of today's fetch are kept in memory to name what is
+    new, under the key _lines, which observe() removes before anything is
+    written."""
+    fmt, text = page_text(body)
+    if text is None:
+        return {"format": fmt, "sha256": hashlib.sha256(body).hexdigest(),
+                "size": len(body), "line_count": 0, "line_hashes": "", "_lines": []}
+    lines = page_lines(text)
+    if not lines:
+        raise ValueError("page has no text")
+    digest = hashlib.sha256("\n".join(lines).encode("utf-8")).hexdigest()
+    hashes = " ".join(sorted(set(line_hash(x) for x in lines)))
+    return {"format": fmt, "sha256": digest, "size": len(body),
+            "line_count": len(lines), "line_hashes": hashes, "_lines": lines}
+
+
 NORMALISERS = {
     "gh_issue": norm_gh_issue,
     "gh_pull": norm_gh_pull,
@@ -341,6 +494,7 @@ NORMALISERS = {
     "gh_pulls_list": norm_gh_pulls_list,
     "rss": norm_rss,
     "ho_record": norm_ho_record,
+    "page": norm_page,
 }
 
 
@@ -357,7 +511,9 @@ def observe(src, fetch, sleep):
         return {"status": "ERROR", "http_status": status,
                 "error": clip("parse failure: %s: %s" % (type(exc).__name__, exc)),
                 "data": None}
-    return {"status": "OK", "http_status": status, "error": None, "data": data}
+    lines = data.pop("_lines", None)
+    return {"status": "OK", "http_status": status, "error": None, "data": data,
+            "lines": lines}
 
 
 # ---------------------------------------------------------------------------
@@ -420,8 +576,38 @@ def _pull_is_significant(item, prev_by_number):
             or before.get("merged_at") != item["merged_at"])
 
 
-def diff_source(entry, prev_obs, regex):
-    """Compare one OK entry with the previous observation (a data dict)."""
+def page_moves(cur, prev_obs, lines):
+    """A page has moved when the hash of its normalised text (or of its bytes,
+    for a PDF) differs from the previous one; the hash alone decides. The
+    line hashes only name what changed: lines of today's text that the
+    previous text did not have (shown, in page order, at most
+    MAX_PAGE_LINES_SHOWN), and how many distinct lines are gone (their text
+    was never stored, so only the count is known)."""
+    if cur["sha256"] == prev_obs.get("sha256"):
+        return {"moved": False}
+    before = set((prev_obs.get("line_hashes") or "").split())
+    now = set((cur.get("line_hashes") or "").split())
+    new_lines = []
+    seen = set()
+    for line in lines or []:
+        h = line_hash(line)
+        if h not in before and h not in seen:
+            seen.add(h)
+            new_lines.append(line)
+    return {
+        "moved": True,
+        "changes": ["sha256"],
+        "previous_sha256": prev_obs.get("sha256"),
+        "sha256": cur["sha256"],
+        "new_line_count": len(new_lines),
+        "gone_line_count": len(before - now),
+        "new_lines": [scrub_line(x) for x in new_lines[:MAX_PAGE_LINES_SHOWN]],
+    }
+
+
+def diff_source(entry, prev_obs, regex, lines=None):
+    """Compare one OK entry with the previous observation (a data dict).
+    lines: today's normalised lines of a page source, which are not stored."""
     kind = entry["kind"]
     cur = entry["data"]
     res = {"id": entry["id"], "status": "OK", "moved": False}
@@ -436,6 +622,8 @@ def diff_source(entry, prev_obs, regex):
         changes = _changed(cur, prev_obs, PULL_FIELDS, lambda d, f: d.get(f))
         res["changes"] = changes
         res["moved"] = bool(changes)
+    elif kind in PAGE_KINDS:
+        res.update(page_moves(cur, prev_obs, lines))
     elif kind in LIST_KINDS:
         key, text = LIST_KINDS[kind]
         prev_items = prev_obs.get("items", [])
@@ -587,6 +775,15 @@ def render_markdown(summary):
             if src.get("possibly_truncated"):
                 line += ", possibly truncated"
             lines.append(line)
+            if src.get("new_lines") is not None:
+                lines.append("  - %d new line(s), %d line(s) gone; sha256 %s -> %s" % (
+                    src["new_line_count"], src["gone_line_count"],
+                    (src["previous_sha256"] or "none")[:12], src["sha256"][:12]))
+                for text in src["new_lines"]:
+                    lines.append("  - new: " + text)
+                if src["new_line_count"] > len(src["new_lines"]):
+                    lines.append("  - (%d more new line(s) not shown)" % (
+                        src["new_line_count"] - len(src["new_lines"])))
             for hit in src.get("hits", []):
                 if "hit_terms" in hit:
                     label = "sha %s terms: %s" % (hit["sha"][:12], ", ".join(hit["hit_terms"]) or "none")
@@ -620,8 +817,13 @@ def run(data_dir, date, now, fetch, sleep, clock=None):
         prev_by_id = dict((e["id"], e) for e in prev["sources"])
 
     entries = []
-    for src in sorted(S.SOURCES, key=lambda s: s["id"]):
+    lines_by_id = {}
+    # Pages are fetched after every other source, so that slow or hanging
+    # exchange and docs sites cannot use up the total deadline before the
+    # record and the existing monitors are read. Output stays in id order.
+    for src in sorted(S.SOURCES, key=lambda s: (s["kind"] in PAGE_KINDS, s["id"])):
         obs = observe(src, fetch, sleep)
+        lines_by_id[src["id"]] = obs.get("lines")
         if obs["status"] == "OK" and src["kind"] in LIST_KINDS and not obs["data"]["items"]:
             before = prev_observation(prev_by_id.get(src["id"]))
             if before and before.get("items"):
@@ -652,6 +854,7 @@ def run(data_dir, date, now, fetch, sleep, clock=None):
                     entry["last_ok_date"] = p.get("last_ok_date")
                     entry["last_ok_data"] = p.get("last_ok_data")
         entries.append(entry)
+    entries.sort(key=lambda e: e["id"])
 
     monitors = {}
     red_monitors = []
@@ -670,7 +873,7 @@ def run(data_dir, date, now, fetch, sleep, clock=None):
                 results.append({"id": entry["id"], "status": "OK", "moved": False})
                 continue
             prev_obs = prev_observation(prev_by_id.get(entry["id"]))
-            results.append(diff_source(entry, prev_obs, regex))
+            results.append(diff_source(entry, prev_obs, regex, lines_by_id.get(entry["id"])))
         results.sort(key=lambda r: r["id"])
         any_error = any(r["status"] == "ERROR" for r in results)
         if mname == "record":

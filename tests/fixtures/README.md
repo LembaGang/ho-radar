@@ -39,3 +39,19 @@ stored as escapes. Departures from a plain copy:
 | x402_issue_2332.json | https://api.github.com/repos/x402-foundation/x402/issues/2332 | 2026-10-22T13:01:17Z | fb5ff9dcb68a79ef03af8d536d0b3d0ea792c4e9770603d54332729cd0483eab |
 | x402_issue_2332_lastcomment.json | https://api.github.com/repos/x402-foundation/x402/issues/2332/comments?per_page=1&page=236 | 2026-10-22T13:01:19Z | bd1d6a60a22c544664f472b9d86def3f0fc790f7e381170ba41788d630c84279 |
 | x402_issue_2357.json | https://api.github.com/repos/x402-foundation/x402/issues/2357 | 2026-10-22T13:01:18Z | 89fa3642e522e12f88c1ab549297503f224022dc115ccfdd3b2402fa2da0bcbb |
+
+## Page fixtures (L-01, L-02)
+
+The four `page_*` files are written by hand, not captured, so they trace to
+no original: they stand in for every source of kind `page` (exchange notices
+and issuer specs), chosen by what the real page is (see `page_fixture` in
+`tests/test_collect.py`).
+
+- `page_notice.html`: an exchange holiday page with the parts that vary per
+  request on real pages (a CSRF meta tag, script nonces, a build id, a served-at
+  comment, an analytics call, an svg) around a holiday table.
+- `page_spec.md`: an issuer's markdown docs page naming token claims; it also
+  stands in for the plain-text draft and the Cboe CSV.
+- `page_data.json`: a holiday API answer (NSE, SZSE).
+- `page_doc.pdf`: the PDF magic number and a few ASCII lines, not a real
+  document; PDFs are compared by their bytes.
