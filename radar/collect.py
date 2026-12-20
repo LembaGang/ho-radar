@@ -34,7 +34,7 @@ LAST_COMMENT_STEP_BACK = 3
 HANDLE_RE = re.compile(r"@[A-Za-z0-9][A-Za-z0-9-]*")
 EMAIL_RE = re.compile(r"[\w.+-]+@[A-Za-z0-9-]+(?:\.[A-Za-z0-9-]+)*")
 LEFT_AT_RE = re.compile(r"(?<=[\w.+-])@")
-# Pages watched whole (L-01). A changed page shows at most this many of
+# Pages watched whole (L-01, L-02). A changed page shows at most this many of
 # its new lines, each clipped; the counts are always complete.
 PAGE_KINDS = ("page",)
 MAX_PAGE_LINE = 300
@@ -343,7 +343,7 @@ def norm_ho_record(src, body, fetch, sleep):
 
 
 # ---------------------------------------------------------------------------
-# pages (kind "page"): an exchange notice, watched whole
+# pages (kind "page"): an exchange notice or an issuer's spec, watched whole
 # ---------------------------------------------------------------------------
 
 # Elements whose content is never visible text. Everything a page varies per

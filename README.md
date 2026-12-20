@@ -25,10 +25,10 @@ of the verdict file; this tool only observes and compares.
 | cf-changelog | RSS | kill-trigger | https://developers.cloudflare.com/changelog/rss/index.xml |
 | ho-record | JSON | record | https://api.headlessoracle.com/record |
 
-Pages watched whole (kind `page`), for the monitor `exchange-notices`
-(L-01, rule R417):
+Pages watched whole (kind `page`), for the monitors `exchange-notices`
+(L-01, rule R417) and `issuer-specs` (L-02, rule R435):
 
-| id | venues (MIC) | URL |
+| id | venues (MIC) or issuer | URL |
 |---|---|---|
 | notice-nyse-hours-calendars | XNYS, XNAS | https://www.nyse.com/markets/hours-calendars |
 | notice-nasdaq-holiday-schedule | XNAS | https://www.nasdaq.com/market-activity/stock-market-holiday-schedule |
@@ -74,6 +74,17 @@ Pages watched whole (kind `page`), for the monitor `exchange-notices`
 | notice-cme-trading-hours | XCBT, XNYM | https://www.cmegroup.com/trading-hours.html |
 | notice-cme-thanksgiving-2026 | XCBT, XNYM | https://www.cmegroup.com/tools-information/holiday-calendar/files/2026/thanksgiving-holiday-settlement-times-2026.pdf |
 | notice-cme-christmas-2026 | XCBT, XNYM | https://www.cmegroup.com/tools-information/holiday-calendar/files/2026/christmas-holiday-settlement-times-2026.pdf |
+| spec-crossmint-card-permissions | Crossmint | https://docs.crossmint.com/agents/payment-methods/cards/create-card-permissions |
+| spec-basistheory-allowances | Basis Theory | https://developers.basistheory.com/docs/api/agentic-commerce/allowances |
+| spec-prava-mandate-get | Prava | https://docs.prava.space/api-reference/mandate-get.md |
+| spec-prava-create-session | Prava | https://docs.prava.space/api-reference/create-session.md |
+| spec-reap-recurring-purchases | Reap | https://docs.reap.global/agentic-payments/recurring-purchases.md |
+| spec-skyfire-example-pay-token | Skyfire | https://docs.skyfire.xyz/docs/example-pay-token.md |
+| spec-skyfire-kyapay-draft-04 | Skyfire | https://www.ietf.org/archive/id/draft-skyfire-oauth-kyapay-token-04.txt |
+| spec-skyfire-kyapay-datatracker | Skyfire | https://datatracker.ietf.org/doc/draft-skyfire-oauth-kyapay-token/ |
+| spec-stripe-issued-token-object | Stripe | https://docs.stripe.com/api/shared-payment/issued-token/object.md |
+| spec-stripe-currencies | Stripe | https://docs.stripe.com/currencies.md |
+| spec-nevermined-mandates | Nevermined | https://nevermined.ai/docs/products/payments/mandates.md |
 
 exchange-notices holds every distinct official page that
 headless-oracle-v5 `data/calendar-sources.json` cites for a calendar date,
@@ -81,8 +92,11 @@ weekend or session value (B-498 (1) and B-499), plus the DFM pages its open
 items name, so a changed holiday notice is seen before Headless Oracle signs a
 wrong market state. Its secondary sources (syfe.com, english.mubasher.info,
 the rhnvrm.github.io mirror of the BSE circular) and the Shanghai English page
-whose address was not recorded are left out. The list is taken from that
-file by hand: a new citation there needs a new row here.
+whose address was not recorded are left out. issuer-specs holds every spec or
+docs page the chirindo purchase mappers cite, plus the IETF datatracker page of
+the Skyfire KYAPAY draft, where a new revision shows as a change. Both lists
+are taken from those repositories by hand: a new citation there needs a new
+row here.
 
 The list lives in `radar/sources.py`. For issues with comments, a second
 request fetches the newest comment's id and timestamp. For `ho-record`, a
@@ -94,8 +108,8 @@ line of the message), releases, pull requests and feed items count:
 - kill-trigger: `receipt|attest|recomput|signed|signature|verifiab|provenance|tamper|audit log|transparency log`
 - mcp-registry: `extension|registry|SEP-?2133`
 - x402-issues: no filter, any change counts
-- exchange-notices: no filter, a page counts when its normalised text
-  changes
+- exchange-notices and issuer-specs: no filter, a page counts when its
+  normalised text changes
 
 ## What it stores, and what it never stores
 
@@ -158,7 +172,7 @@ For kill-trigger, x402-issues and mcp-registry:
   counted in `other_new_count`.
 - `QUIET`: nothing changed against the last good observation.
 
-For exchange-notices, as above, where a page has moved when
+For exchange-notices and issuer-specs, as above, where a page has moved when
 the SHA-256 of its normalised text differs from the last good observation;
 the hash alone decides. Normalised means: a PDF is compared by its bytes
 (the standard library cannot read its text); JSON is re-serialised with
@@ -218,9 +232,9 @@ collector, then commits `data/`.
     python3 -m unittest discover -s tests -v
     python3 -m radar.collect --data-dir data
 
-To try the page monitor against the live pages without writing anything:
+To try the page monitors against the live pages without writing anything:
 
-    python3 -m radar.dryrun --monitor exchange-notices
+    python3 -m radar.dryrun --monitor exchange-notices --monitor issuer-specs
 
 It fetches and normalises each source twice, five seconds apart, with the
 collector's own code, and prints one line per source and round. Exit 0 means

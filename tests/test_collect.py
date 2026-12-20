@@ -228,7 +228,7 @@ class TestVerdicts(RadarCase):
         self.assertEqual(self.verdicts(s), {
             "kill-trigger": "BASELINE", "x402-issues": "BASELINE",
             "mcp-registry": "BASELINE", "record": "OK",
-            "exchange-notices": "BASELINE"})
+            "exchange-notices": "BASELINE", "issuer-specs": "BASELINE"})
         self.assertEqual(code, 0)
         self.assertEqual(s["exit_code"], 0)
         self.assertIsNone(s["previous_date"])
@@ -246,7 +246,7 @@ class TestVerdicts(RadarCase):
         self.assertEqual(self.verdicts(s), {
             "kill-trigger": "QUIET", "x402-issues": "QUIET",
             "mcp-registry": "QUIET", "record": "OK",
-            "exchange-notices": "QUIET"})
+            "exchange-notices": "QUIET", "issuer-specs": "QUIET"})
         self.assertEqual(code, 0)
         self.assertEqual(s["previous_date"], D1)
         for mon in ("kill-trigger", "x402-issues", "mcp-registry"):
@@ -265,7 +265,7 @@ class TestVerdicts(RadarCase):
         self.assertEqual(self.verdicts(s), {
             "kill-trigger": "QUIET", "x402-issues": "MOVED",
             "mcp-registry": "QUIET", "record": "OK",
-            "exchange-notices": "QUIET"})
+            "exchange-notices": "QUIET", "issuer-specs": "QUIET"})
         self.assertEqual(code, 0)
         moved = self.source(s, "x402-issues", "x402-issue-2332")
         self.assertTrue(moved["moved"])
@@ -368,7 +368,7 @@ class TestVerdicts(RadarCase):
         self.assertEqual(self.verdicts(s2), {
             "kill-trigger": "QUIET", "x402-issues": "ERROR",
             "mcp-registry": "QUIET", "record": "OK",
-            "exchange-notices": "QUIET"})
+            "exchange-notices": "QUIET", "issuer-specs": "QUIET"})
         self.assertEqual(self.net.count(url), 3)
         self.assertEqual(self.sleeps, [2, 5])
         res = self.source(s2, "x402-issues", "argentum-core-commits")
@@ -873,16 +873,16 @@ class TestRepository(unittest.TestCase):
 
     def test_sources_match_the_spec_table(self):
         ids = [s["id"] for s in sources.SOURCES]
-        self.assertEqual(len(ids), 57)
-        self.assertEqual(len(set(ids)), 57)
-        self.assertEqual(len(set(s["url"] for s in sources.SOURCES)), 57)
+        self.assertEqual(len(ids), 68)
+        self.assertEqual(len(set(ids)), 68)
+        self.assertEqual(len(set(s["url"] for s in sources.SOURCES)), 68)
         self.assertEqual(sources.MONITORS, ("kill-trigger", "x402-issues", "mcp-registry", "record",
-                                            "exchange-notices"))
+                                            "exchange-notices", "issuer-specs"))
         per = {}
         for s in sources.SOURCES:
             per[s["monitor"]] = per.get(s["monitor"], 0) + 1
         self.assertEqual(per, {"kill-trigger": 4, "x402-issues": 5, "mcp-registry": 3, "record": 1,
-                               "exchange-notices": 44})
+                               "exchange-notices": 44, "issuer-specs": 11})
         by = dict((s["id"], s) for s in sources.SOURCES)
         self.assertEqual(by["ho-record"]["url"], "https://api.headlessoracle.com/record")
         self.assertEqual(by["cf-changelog"]["url"],
@@ -945,7 +945,7 @@ class TestR1Fixes(RadarCase):
         self.assertEqual(self.verdicts(s2), {
             "kill-trigger": "BASELINE", "x402-issues": "QUIET",
             "mcp-registry": "QUIET", "record": "OK",
-            "exchange-notices": "QUIET"})
+            "exchange-notices": "QUIET", "issuer-specs": "QUIET"})
         self.assertTrue(self.source(s2, "kill-trigger", "agt-commits")["baseline"])
         code, s3 = self.run_day(D3)
         self.assertEqual(s3["monitors"]["kill-trigger"]["verdict"], "QUIET")
@@ -1339,7 +1339,7 @@ if __name__ == "__main__":
 
 
 class TestPageMonitors(RadarCase):
-    """L-01 (exchange-notices): pages watched whole.
+    """L-01 (exchange-notices) and L-02 (issuer-specs): pages watched whole.
     A page moves when the hash of its normalised text changes, and the new
     lines are stored so the reviewer sees the new notice."""
 
@@ -1595,3 +1595,64 @@ class TestDryRun(RadarCase):
             with self.assertRaises(SystemExit):
                 dryrun.main(["--monitor", "nope"], fetch=self.net.fetch, sleep=self.sleeps.append)
 
+
+class TestIssuerSpecs(RadarCase):
+    """L-02: the issuer spec pages the chirindo purchase mappers cite, and the
+    datatracker page of the Skyfire draft."""
+
+    SPEC = "spec-skyfire-kyapay-datatracker"
+    NOTICE = TestPageMonitors.NOTICE
+
+    def test_issuer_spec_quiet_then_moved_when_a_new_draft_revision_appears(self):
+        self.run_day(D1)
+        code, s2 = self.run_day(D2)
+        self.assertEqual(s2["monitors"]["issuer-specs"]["verdict"], "QUIET")
+        body = self.net.page_of(self.SPEC).replace(
+            b"<h1>Holidays and Trading Hours</h1>",
+            b"<h1>draft-skyfire-oauth-kyapay-token-05</h1>")
+        self.net.set_page(self.SPEC, body)
+        code, s3 = self.run_day(D3)
+        self.assertEqual(code, 0)
+        self.assertEqual(s3["monitors"]["issuer-specs"]["verdict"], "MOVED")
+        self.assertEqual(s3["monitors"]["exchange-notices"]["verdict"], "QUIET")
+        src = self.page_source(s3, self.SPEC)
+        self.assertEqual(src["new_lines"], ["draft-skyfire-oauth-kyapay-token-05"])
+
+    def test_issuer_spec_markdown_claim_rename_moves(self):
+        sid = "spec-skyfire-example-pay-token"
+        self.run_day(D1)
+        self.net.set_page(sid, self.net.page_of(sid).replace(
+            b"| tps | the pricing scheme", b"| sps | the pricing scheme"))
+        code, s2 = self.run_day(D2)
+        src = self.page_source(s2, sid)
+        self.assertTrue(src["moved"])
+        self.assertEqual(src["new_lines"], ["| sps | the pricing scheme (Section 3.5) |"])
+
+    def test_a_moved_exchange_notice_leaves_issuer_specs_quiet(self):
+        self.run_day(D1)
+        self.net.set_page(self.NOTICE, self.net.page_of(self.NOTICE).replace(
+            b"<td>Friday, April 3</td>", b"<td>Thursday, April 2</td>"))
+        code, s2 = self.run_day(D2)
+        self.assertEqual(s2["monitors"]["exchange-notices"]["verdict"], "MOVED")
+        self.assertEqual(s2["monitors"]["issuer-specs"]["verdict"], "QUIET")
+
+    def test_every_spec_page_failing_is_red_but_the_summary_is_written(self):
+        self.run_day(D1)
+        for sid, url in PAGE_URL.items():
+            if sid.startswith("spec-"):
+                self.net.set_page(sid, b"", status=503)
+        code, s2 = self.run_day(D2)
+        self.assertEqual(code, 1)
+        self.assertEqual(s2["monitors"]["issuer-specs"]["verdict"], "ERROR")
+        self.assertEqual(len(s2["monitors"]["issuer-specs"]["degraded"]), 11)
+        self.assertEqual(s2["monitors"]["record"]["verdict"], "OK")
+        self.assertTrue(os.path.isfile(os.path.join(self.data, D2, "summary.json")))
+
+    def test_dry_run_of_issuer_specs(self):
+        buf = io.StringIO()
+        with contextlib.redirect_stdout(buf):
+            code = dryrun.main(["--monitor", "issuer-specs", "--pause", "0"],
+                               fetch=self.net.fetch, sleep=self.sleeps.append)
+        self.assertEqual(code, 0)
+        self.assertIn("dry run: 11 source(s); round 1: 11 BASELINE, 0 ERROR; "
+                      "round 2: 11 QUIET, 0 MOVED, 0 ERROR", buf.getvalue().splitlines())

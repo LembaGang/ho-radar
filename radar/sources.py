@@ -3,7 +3,7 @@
 GH = "https://api.github.com/repos/"
 
 MONITORS = ("kill-trigger", "x402-issues", "mcp-registry", "record",
-            "exchange-notices")
+            "exchange-notices", "issuer-specs")
 
 # Keyword regexes (matched case-insensitively with re.search). None means that
 # any change in the monitor's sources counts.
@@ -16,6 +16,7 @@ KEYWORDS = {
     "x402-issues": None,
     "record": None,
     "exchange-notices": None,
+    "issuer-specs": None,
 }
 
 # Pages watched whole (kind "page"): the normalised text of each is hashed,
@@ -29,6 +30,12 @@ KEYWORDS = {
 # exchange's or a government's own: syfe.com (XSES), english.mubasher.info
 # (XSAU), the rhnvrm.github.io mirror of the BSE circular (XBOM), and the
 # Shanghai English schedule page, whose address the checks did not record.
+#
+# issuer-specs (L-02, rule R435): every spec or docs page that the chirindo
+# purchase mappers cite (src/purchase/mappers.ts and the citations it points
+# to in test/purchase-mappers.test.ts, at chirindo main 00d3052), plus the
+# IETF datatracker page of draft-skyfire-oauth-kyapay-token, where a new
+# revision (-05) shows as a change.
 NOTICE_PAGES = [
     ("notice-nyse-hours-calendars", ["XNYS", "XNAS"],
      "https://www.nyse.com/markets/hours-calendars"),
@@ -138,9 +145,36 @@ NOTICE_PAGES = [
      "christmas-holiday-settlement-times-2026.pdf"),
 ]
 
+SPEC_PAGES = [
+    ("spec-crossmint-card-permissions", "Crossmint",
+     "https://docs.crossmint.com/agents/payment-methods/cards/create-card-permissions"),
+    ("spec-basistheory-allowances", "Basis Theory",
+     "https://developers.basistheory.com/docs/api/agentic-commerce/allowances"),
+    ("spec-prava-mandate-get", "Prava",
+     "https://docs.prava.space/api-reference/mandate-get.md"),
+    ("spec-prava-create-session", "Prava",
+     "https://docs.prava.space/api-reference/create-session.md"),
+    ("spec-reap-recurring-purchases", "Reap",
+     "https://docs.reap.global/agentic-payments/recurring-purchases.md"),
+    ("spec-skyfire-example-pay-token", "Skyfire",
+     "https://docs.skyfire.xyz/docs/example-pay-token.md"),
+    ("spec-skyfire-kyapay-draft-04", "Skyfire",
+     "https://www.ietf.org/archive/id/draft-skyfire-oauth-kyapay-token-04.txt"),
+    ("spec-skyfire-kyapay-datatracker", "Skyfire",
+     "https://datatracker.ietf.org/doc/draft-skyfire-oauth-kyapay-token/"),
+    ("spec-stripe-issued-token-object", "Stripe",
+     "https://docs.stripe.com/api/shared-payment/issued-token/object.md"),
+    ("spec-stripe-currencies", "Stripe",
+     "https://docs.stripe.com/currencies.md"),
+    ("spec-nevermined-mandates", "Nevermined",
+     "https://nevermined.ai/docs/products/payments/mandates.md"),
+]
+
 PAGE_SOURCES = (
     [{"id": i, "kind": "page", "monitor": "exchange-notices", "mics": m, "url": u}
      for i, m, u in NOTICE_PAGES]
+    + [{"id": i, "kind": "page", "monitor": "issuer-specs", "issuer": n, "url": u}
+       for i, n, u in SPEC_PAGES]
 )
 
 SOURCES = [

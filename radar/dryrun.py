@@ -6,7 +6,7 @@ pause apart. A source that cannot be fetched is ERROR; one whose second fetch
 differs from its first is MOVED, which for a page that nobody changed in the
 meantime means it flaps and its normalisation needs work.
 
-    python3 -m radar.dryrun --monitor exchange-notices
+    python3 -m radar.dryrun --monitor exchange-notices --monitor issuer-specs
 
 Exit 0 only when every source is BASELINE in round 1 and QUIET in round 2.
 """
