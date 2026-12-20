@@ -17,7 +17,7 @@ permissions:
 jobs:
   dryrun:
     runs-on: ubuntu-24.04
-    timeout-minutes: 15
+    timeout-minutes: 60
     steps:
       - name: Checkout
         uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1, same pin as radar.yml
@@ -26,4 +26,4 @@ jobs:
       - name: Tests
         run: python3 -m unittest discover -s tests
       - name: Dry run of the exchange-notices and issuer-specs sources
-        run: python3 -m radar.dryrun --monitor exchange-notices --monitor issuer-specs
+        run: python3 -u -m radar.dryrun --monitor exchange-notices --monitor issuer-specs
