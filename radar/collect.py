@@ -319,13 +319,22 @@ def norm_rss(src, body, fetch, sleep):
     return {"items": items}
 
 
+# L-04 (R455): the state /record gives a watched producer whose newest GitHub
+# Actions run carries GitHub's billing annotation ("The job was not started
+# because recent account payments have failed or your spending limit needs to
+# be increased. ..."). The record monitor reads it as its own verdict, so a
+# vendor billing hold is named as one and not reported as an incident.
+BLOCKED_ON_BILLING_STATE = "blocked_on_billing"
+BLOCKED_ON_BILLING_VERDICT = "BLOCKED_ON_BILLING"
+
+
 def norm_ho_record(src, body, fetch, sleep):
     d = _json(body)
     newest = d["newest"]
     status, _, uerr = get_with_retry(fetch, newest["url"], sleep)
     if uerr == "deadline":
         raise FetchProblem(None, "deadline")
-    return {
+    out = {
         "schema": d["schema"],
         "expected_newest_date": d["expected_newest_date"],
         "newest_date": newest["date"],
@@ -340,6 +349,16 @@ def norm_ho_record(src, body, fetch, sleep):
         "chain_head_sequence": d["chain_head"]["sequence"],
         "newest_url_status": status,
     }
+    # L-04 (R455): producers the record names as stopped by a GitHub billing
+    # hold, not as failed. Kept only when there are any, so a record without
+    # them normalises to the same bytes as before.
+    blocked = sorted(set(
+        b["step"] for b in d.get("blocked_steps") or []
+        if isinstance(b, dict) and b.get("state") == BLOCKED_ON_BILLING_STATE
+        and isinstance(b.get("step"), str)))
+    if blocked:
+        out["blocked_on_billing_steps"] = blocked
+    return out
 
 
 # ---------------------------------------------------------------------------
@@ -756,6 +775,10 @@ def render_markdown(summary):
         lines.append("## %s: %s" % (name, mon["verdict"]))
         if mon["degraded"]:
             lines.append("- degraded (first day in ERROR): %s" % ", ".join(mon["degraded"]))
+        if mon.get("blocked_on_billing"):
+            lines.append("- blocked on billing: GitHub did not start the newest run of "
+                         "the producer behind %s because of a billing hold on the "
+                         "account" % ", ".join(mon["blocked_on_billing"]))
         for src in mon["sources"]:
             line = "- %s: %s" % (src["id"], src["status"])
             if src["status"] == "ERROR":
@@ -885,6 +908,12 @@ def run(data_dir, date, now, fetch, sleep, clock=None):
                 checks = record_checks(rec["data"], date, prev_observation(before),
                                        prev_observation_date(before, prev_date), now)
                 verdict = "OK" if all(checks.values()) else "INCIDENT"
+                blocked = rec["data"].get("blocked_on_billing_steps") or []
+                # Every check passed and the record names producers held by
+                # GitHub billing: that is the whole story, so say it. Any
+                # failed check still makes it an INCIDENT.
+                if verdict == "OK" and blocked:
+                    verdict = BLOCKED_ON_BILLING_VERDICT
         elif any_error:
             verdict = "ERROR"
         elif prev is not None and any(r["moved"] for r in results):
@@ -901,6 +930,8 @@ def run(data_dir, date, now, fetch, sleep, clock=None):
         mon = {"verdict": verdict, "sources": results, "degraded": degraded}
         if checks is not None:
             mon["checks"] = checks
+        if verdict == BLOCKED_ON_BILLING_VERDICT:
+            mon["blocked_on_billing"] = list(blocked)
         monitors[mname] = mon
         # red: an error two snapshots running, or every source of the monitor
         if len(degraded) < len(errored) or (results and len(errored) == len(results)):
