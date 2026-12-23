@@ -1,0 +1,428 @@
+{
+  "date": "2026-12-23",
+  "exit_code": 0,
+  "generated_at": "2026-12-23T16:49:44Z",
+  "monitors": {
+    "exchange-notices": {
+      "degraded": [],
+      "sources": [
+        {
+          "id": "notice-asx-trading-calendar",
+          "moved": false,
+          "status": "OK"
+        },
+        {
+          "changes": [
+            "sha256"
+          ],
+          "gone_line_count": 0,
+          "id": "notice-b3-holidays",
+          "moved": true,
+          "new_line_count": 5,
+          "new_lines": [
+            "Market Calendar 2027",
+            "Holiday calendar for 2027 and information on trading, registration, clearing, settlement and central depository activities in all segments of B3 in that year.",
+            "To avoid impacting the settlement of spot dollar transactions for T+2, trading of structured dollar spread operations (CSD2) will be suspended two business days before holidays in New York. Therefore, for the Birthday of Martin Luther King, Jr. holiday on January 18, 2027, CSD2 trading will be suspe",
+            "Confirmation of investments included on 02/05/2027 must be completed as usual by 11:00 a.m. on 02/10/2027.",
+            "To avoid impacting the settlement of spot dollar transactions for T+2, trading of structured dollar spread operations (CSD2) will be suspended two business days before holidays in New York. Therefore, for the Birthday (President's Day) holiday on February 15, 2027, CSD2 trading will be suspended on "
+          ],
+          "previous_sha256": "f79e4c98496592dc6207129d6d7181ff11a24cac05ed6a0c7cb84eefb99f2708",
+          "sha256": "357fb7f862bbcfe6976167b2c494af3fb638a6751a8c3a847d2ce2ac3c199b06",
+          "status": "OK"
+        },
+        {
+          "id": "notice-borsaistanbul-holidays",
+          "moved": false,
+          "status": "OK"
+        },
+        {
+          "id": "notice-borsaitaliana-calendar",
+          "moved": false,
+          "status": "OK"
+        },
+        {
+          "changes": [
+            "sha256"
+          ],
+          "gone_line_count": 1,
+          "id": "notice-cboe-holidays-csv",
+          "moved": true,
+          "new_line_count": 1,
+          "new_lines": [
+            "# Generated: 2026:12:23 00:00:22"
+          ],
+          "previous_sha256": "45f828531c2d3831eb8e7db0e496705da63cbbc6dd51026dc8b817d22996ae24",
+          "sha256": "23f59a41ffa3b06164defe56ef59e42bd2e671943421479d16436ab9eb2bd33e",
+          "status": "OK"
+        },
+        {
+          "id": "notice-cboe-options-hours",
+          "moved": false,
+          "status": "OK"
+        },
+        {
+          "id": "notice-dfm-circular-03-2026",
+          "moved": false,
+          "status": "OK"
+        },
+        {
+          "id": "notice-dfm-circular-05-2026",
+          "moved": false,
+          "status": "OK"
+        },
+        {
+          "id": "notice-dfm-circular-06-2026",
+          "moved": false,
+          "status": "OK"
+        },
+        {
+          "id": "notice-dfm-circular-08-2026",
+          "moved": false,
+          "status": "OK"
+        },
+        {
+          "id": "notice-dfm-circular-09-2026",
+          "moved": false,
+          "status": "OK"
+        },
+        {
+          "id": "notice-dfm-circular-11-2026",
+          "moved": false,
+          "status": "OK"
+        },
+        {
+          "id": "notice-dfm-circular-12-2025",
+          "moved": false,
+          "status": "OK"
+        },
+        {
+          "id": "notice-employment-nz-holidays",
+          "moved": false,
+          "status": "OK"
+        },
+        {
+          "id": "notice-euronext-hours-holidays",
+          "moved": false,
+          "status": "OK"
+        },
+        {
+          "id": "notice-govhk-holidays-2026",
+          "moved": false,
+          "status": "OK"
+        },
+        {
+          "id": "notice-govhk-holidays-2027",
+          "moved": false,
+          "status": "OK"
+        },
+        {
+          "id": "notice-govza-public-holidays",
+          "moved": false,
+          "status": "OK"
+        },
+        {
+          "id": "notice-hkex-trading-hours",
+          "moved": false,
+          "status": "OK"
+        },
+        {
+          "id": "notice-jpx-calendar",
+          "moved": false,
+          "status": "OK"
+        },
+        {
+          "id": "notice-jpx-trading-hours",
+          "moved": false,
+          "status": "OK"
+        },
+        {
+          "id": "notice-kasi-2026",
+          "moved": false,
+          "status": "OK"
+        },
+        {
+          "id": "notice-kasi-2027",
+          "moved": false,
+          "status": "OK"
+        },
+        {
+          "id": "notice-lse-business-days",
+          "moved": false,
+          "status": "OK"
+        },
+        {
+          "id": "notice-mom-sg-public-holidays",
+          "moved": false,
+          "status": "OK"
+        },
+        {
+          "id": "notice-nyse-hours-calendars",
+          "moved": false,
+          "status": "OK"
+        },
+        {
+          "id": "notice-nzx-holidays-2025-2027",
+          "moved": false,
+          "status": "OK"
+        },
+        {
+          "id": "notice-sgx-rulebook-pn-8-2-1",
+          "moved": false,
+          "status": "OK"
+        },
+        {
+          "id": "notice-six-calendar-2026",
+          "moved": false,
+          "status": "OK"
+        },
+        {
+          "id": "notice-six-calendar-2027",
+          "moved": false,
+          "status": "OK"
+        },
+        {
+          "id": "notice-sse-closed",
+          "moved": false,
+          "status": "OK"
+        },
+        {
+          "id": "notice-xinhua-state-council-2027",
+          "moved": false,
+          "status": "OK"
+        }
+      ],
+      "verdict": "MOVED"
+    },
+    "issuer-specs": {
+      "degraded": [],
+      "sources": [
+        {
+          "changes": [
+            "sha256"
+          ],
+          "gone_line_count": 1,
+          "id": "spec-basistheory-allowances",
+          "moved": true,
+          "new_line_count": 1,
+          "new_lines": [
+            "Last updated on Dec 22, 2026"
+          ],
+          "previous_sha256": "e8c8c5136d9bffad1cd6aa3ce95fb06bbfefeb7ad0f9cabbdf8fa2f5ced1b14f",
+          "sha256": "8f62b46ce357abef06f1a6fa7dd5a3f8ea35f0b85119409365733811400db3cb",
+          "status": "OK"
+        },
+        {
+          "id": "spec-crossmint-card-permissions",
+          "moved": false,
+          "status": "OK"
+        },
+        {
+          "id": "spec-nevermined-mandates",
+          "moved": false,
+          "status": "OK"
+        },
+        {
+          "changes": [
+            "sha256"
+          ],
+          "gone_line_count": 5,
+          "id": "spec-prava-create-session",
+          "moved": true,
+          "new_line_count": 11,
+          "new_lines": [
+            "* **From a quote**: send `quote: true` and the opaque `quote_id` (`qte_\u2026`) from",
+            "[Create a Quote](https://docs.prava.space/api-reference/shop/quote.md). Merchant and product details come from that quote, so nothing else is needed.",
+            "* **Custom**: omit `quote` (or send `false`) and describe the merchant and products yourself in `custom`.",
+            "Create the session before the quote expires. The shopper must also approve before then, even",
+            "if the session is still open. `total_amount` and `currency` must match the quote's final total.",
+            "| 404 | `QUOTE_NOT_FOUND` | The `quote_id` doesn't exist or came from another application |",
+            "| 409 | `QUOTE_CHECKOUT_UNAVAILABLE` | The quote already has a payment outcome. Check the existing result before starting again |",
+            "'404':",
+            "'409':",
+            "'410':",
+            "'503':"
+          ],
+          "previous_sha256": "dc0f2adbe35d978e7352c4f9b4f789e6d7786373cc91da662b11c4e8cef0ee4f",
+          "sha256": "1195269a792e3b5cdbc99624d67d2629fda5dfe7deff48908dd95cb1ef8961a6",
+          "status": "OK"
+        },
+        {
+          "id": "spec-prava-mandate-get",
+          "moved": false,
+          "status": "OK"
+        },
+        {
+          "id": "spec-reap-recurring-purchases",
+          "moved": false,
+          "status": "OK"
+        },
+        {
+          "id": "spec-skyfire-example-pay-token",
+          "moved": false,
+          "status": "OK"
+        },
+        {
+          "id": "spec-skyfire-kyapay-datatracker",
+          "moved": false,
+          "status": "OK"
+        },
+        {
+          "id": "spec-skyfire-kyapay-draft-04",
+          "moved": false,
+          "status": "OK"
+        },
+        {
+          "id": "spec-stripe-currencies",
+          "moved": false,
+          "status": "OK"
+        },
+        {
+          "id": "spec-stripe-issued-token-object",
+          "moved": false,
+          "status": "OK"
+        }
+      ],
+      "verdict": "MOVED"
+    },
+    "kill-trigger": {
+      "degraded": [],
+      "sources": [
+        {
+          "hits": [],
+          "id": "agt-commits",
+          "moved": false,
+          "other_new_count": 3,
+          "status": "OK"
+        },
+        {
+          "hits": [],
+          "id": "agt-releases",
+          "moved": false,
+          "other_new_count": 0,
+          "status": "OK"
+        },
+        {
+          "hits": [],
+          "id": "cf-blog",
+          "moved": false,
+          "other_new_count": 3,
+          "status": "OK"
+        },
+        {
+          "hits": [],
+          "id": "cf-changelog",
+          "moved": false,
+          "other_new_count": 3,
+          "status": "OK"
+        }
+      ],
+      "verdict": "QUIET"
+    },
+    "mcp-registry": {
+      "degraded": [],
+      "sources": [
+        {
+          "hits": [],
+          "id": "mcp-commits",
+          "moved": false,
+          "other_new_count": 0,
+          "status": "OK"
+        },
+        {
+          "changes": [],
+          "id": "mcp-pr-2133",
+          "moved": false,
+          "status": "OK"
+        },
+        {
+          "hits": [],
+          "id": "mcp-pulls-updated",
+          "moved": false,
+          "other_new_count": 3,
+          "status": "OK"
+        }
+      ],
+      "verdict": "QUIET"
+    },
+    "record": {
+      "checks": {
+        "advanced_since_previous": true,
+        "newest_is_expected": true,
+        "newest_is_yesterday": true,
+        "newest_url_ok": true,
+        "no_failed_steps": true,
+        "no_ots_failed": true,
+        "not_late": true,
+        "sequence_not_regressed": true
+      },
+      "degraded": [],
+      "sources": [
+        {
+          "id": "ho-record",
+          "moved": false,
+          "status": "OK"
+        }
+      ],
+      "verdict": "OK"
+    },
+    "x402-issues": {
+      "degraded": [],
+      "sources": [
+        {
+          "hits": [
+            {
+              "date": "2026-12-23T11:55:21Z",
+              "hit_terms": [],
+              "html_url": "https://github.com/giskard09/argentum-core/commit/041245ecf523ccefad5efbe25bbb4288fdbfdd15",
+              "sha": "041245ecf523ccefad5efbe25bbb4288fdbfdd15"
+            },
+            {
+              "date": "2026-12-23T01:33:52Z",
+              "hit_terms": [],
+              "html_url": "https://github.com/giskard09/argentum-core/commit/1b622ef5a3b05913dde4a0c8d3af5f791b6fd29e",
+              "sha": "1b622ef5a3b05913dde4a0c8d3af5f791b6fd29e"
+            },
+            {
+              "date": "2026-12-23T00:33:52Z",
+              "hit_terms": [],
+              "html_url": "https://github.com/giskard09/argentum-core/commit/ba759db2d551d2c3cd3cece2ce87194cb54b3eea",
+              "sha": "ba759db2d551d2c3cd3cece2ce87194cb54b3eea"
+            }
+          ],
+          "id": "argentum-core-commits",
+          "moved": true,
+          "other_new_count": 0,
+          "status": "OK"
+        },
+        {
+          "hits": [],
+          "id": "argentum-core-releases",
+          "moved": false,
+          "other_new_count": 0,
+          "status": "OK"
+        },
+        {
+          "changes": [],
+          "id": "x402-issue-2291",
+          "moved": false,
+          "status": "OK"
+        },
+        {
+          "changes": [],
+          "id": "x402-issue-2332",
+          "moved": false,
+          "status": "OK"
+        },
+        {
+          "changes": [],
+          "id": "x402-issue-2357",
+          "moved": false,
+          "status": "OK"
+        }
+      ],
+      "verdict": "MOVED"
+    }
+  },
+  "previous_date": "2026-12-22",
+  "schema": "ho-radar-summary/1"
+}
