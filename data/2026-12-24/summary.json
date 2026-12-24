@@ -1,0 +1,470 @@
+{
+  "date": "2026-12-24",
+  "exit_code": 0,
+  "generated_at": "2026-12-24T16:47:16Z",
+  "monitors": {
+    "exchange-notices": {
+      "degraded": [],
+      "sources": [
+        {
+          "id": "notice-asx-trading-calendar",
+          "moved": false,
+          "status": "OK"
+        },
+        {
+          "id": "notice-b3-holidays",
+          "moved": false,
+          "status": "OK"
+        },
+        {
+          "id": "notice-borsaistanbul-holidays",
+          "moved": false,
+          "status": "OK"
+        },
+        {
+          "id": "notice-borsaitaliana-calendar",
+          "moved": false,
+          "status": "OK"
+        },
+        {
+          "changes": [
+            "sha256"
+          ],
+          "gone_line_count": 1,
+          "id": "notice-cboe-holidays-csv",
+          "moved": true,
+          "new_line_count": 1,
+          "new_lines": [
+            "# Generated: 2026:12:24 00:12:12"
+          ],
+          "previous_sha256": "23f59a41ffa3b06164defe56ef59e42bd2e671943421479d16436ab9eb2bd33e",
+          "sha256": "ff5bf476d89df298746b954429df54131882281ef9b59394665e279bc5dd160c",
+          "status": "OK"
+        },
+        {
+          "id": "notice-cboe-options-hours",
+          "moved": false,
+          "status": "OK"
+        },
+        {
+          "id": "notice-dfm-circular-03-2026",
+          "moved": false,
+          "status": "OK"
+        },
+        {
+          "id": "notice-dfm-circular-05-2026",
+          "moved": false,
+          "status": "OK"
+        },
+        {
+          "id": "notice-dfm-circular-06-2026",
+          "moved": false,
+          "status": "OK"
+        },
+        {
+          "id": "notice-dfm-circular-08-2026",
+          "moved": false,
+          "status": "OK"
+        },
+        {
+          "id": "notice-dfm-circular-09-2026",
+          "moved": false,
+          "status": "OK"
+        },
+        {
+          "id": "notice-dfm-circular-11-2026",
+          "moved": false,
+          "status": "OK"
+        },
+        {
+          "id": "notice-dfm-circular-12-2025",
+          "moved": false,
+          "status": "OK"
+        },
+        {
+          "id": "notice-employment-nz-holidays",
+          "moved": false,
+          "status": "OK"
+        },
+        {
+          "changes": [
+            "sha256"
+          ],
+          "gone_line_count": 0,
+          "id": "notice-euronext-hours-holidays",
+          "moved": true,
+          "new_line_count": 6,
+          "new_lines": [
+            "Alpha Bank",
+            "CrediaBank",
+            "Cr\u00e9dito Agricola",
+            "Eurobank",
+            "PLMJ",
+            "Santander"
+          ],
+          "previous_sha256": "13e4d91c74d57c4b5baf6ccaec229b71e84ffe6796cefddbe1fc18c4d0e6e54f",
+          "sha256": "c0944874bea758d54a0fdf8c620ef6299037755606f5a99eb5a059eeeea2dd69",
+          "status": "OK"
+        },
+        {
+          "changes": [
+            "sha256"
+          ],
+          "gone_line_count": 1,
+          "id": "notice-govhk-holidays-2026",
+          "moved": true,
+          "new_line_count": 1,
+          "new_lines": [
+            "Budget Consultation2027 Public HolidaysMPF Full Portability"
+          ],
+          "previous_sha256": "e86ea9bcde217a38900a666a437cddd4ce3c06f216aa094718885cdb73339608",
+          "sha256": "b23629c063888f374decaf09a5b4388dc876838c94a63d25b1ca2b9bc3b2734f",
+          "status": "OK"
+        },
+        {
+          "changes": [
+            "sha256"
+          ],
+          "gone_line_count": 1,
+          "id": "notice-govhk-holidays-2027",
+          "moved": true,
+          "new_line_count": 1,
+          "new_lines": [
+            "Budget Consultation2027 Public HolidaysMPF Full Portability"
+          ],
+          "previous_sha256": "bd9354b24875e2813aa65f2c0c9c5762a32dd4a7b9eb91ad939a3babc882411e",
+          "sha256": "0fac9397ce4de34019393de4b1f35d687cc321ee993df0b440e9d7b4de9cc51b",
+          "status": "OK"
+        },
+        {
+          "id": "notice-govza-public-holidays",
+          "moved": false,
+          "status": "OK"
+        },
+        {
+          "changes": [
+            "sha256"
+          ],
+          "gone_line_count": 0,
+          "id": "notice-hkex-trading-hours",
+          "moved": true,
+          "new_line_count": 2,
+          "new_lines": [
+            "Latest update",
+            "While HKEX\u2019s Hong Kong markets will be closed on 25 December, all MSCI, currency and interest rate products in the derivatives market will be available for trading. The Hong Kong markets will re-open as usual on 28 December. Please visit the HKEX Calendar for detailed trading arrangements and visit "
+          ],
+          "previous_sha256": "96b73818523a35679bfcf6a3ef777ae85f85005ad2b1feef734a88cfc11bed3d",
+          "sha256": "2e06762e4d200ced027350f327464232f81760c14ef0f1439e0769e6a8ed3775",
+          "status": "OK"
+        },
+        {
+          "id": "notice-jpx-calendar",
+          "moved": false,
+          "status": "OK"
+        },
+        {
+          "id": "notice-jpx-trading-hours",
+          "moved": false,
+          "status": "OK"
+        },
+        {
+          "id": "notice-kasi-2026",
+          "moved": false,
+          "status": "OK"
+        },
+        {
+          "id": "notice-kasi-2027",
+          "moved": false,
+          "status": "OK"
+        },
+        {
+          "id": "notice-lse-business-days",
+          "moved": false,
+          "status": "OK"
+        },
+        {
+          "changes": [
+            "sha256"
+          ],
+          "gone_line_count": 2,
+          "id": "notice-mom-sg-public-holidays",
+          "moved": true,
+          "new_line_count": 2,
+          "new_lines": [
+            "1 January, Friday",
+            "New Year's Day"
+          ],
+          "previous_sha256": "4a4f63e084a823b42ed5a955e0817ad58c5c0e3af30652f71cc61f23cf4e7286",
+          "sha256": "1008250f2efa0635180d5c2ccfc1bfaafcc8452f6f234a0cf469f33f9fc753d1",
+          "status": "OK"
+        },
+        {
+          "id": "notice-nyse-hours-calendars",
+          "moved": false,
+          "status": "OK"
+        },
+        {
+          "id": "notice-nzx-holidays-2025-2027",
+          "moved": false,
+          "status": "OK"
+        },
+        {
+          "id": "notice-sgx-rulebook-pn-8-2-1",
+          "moved": false,
+          "status": "OK"
+        },
+        {
+          "id": "notice-six-calendar-2026",
+          "moved": false,
+          "status": "OK"
+        },
+        {
+          "id": "notice-six-calendar-2027",
+          "moved": false,
+          "status": "OK"
+        },
+        {
+          "changes": [
+            "sha256"
+          ],
+          "gone_line_count": 10,
+          "id": "notice-sse-closed",
+          "moved": true,
+          "new_line_count": 10,
+          "new_lines": [
+            "2027\u5e74\u4f11\u5e02\u5b89\u6392",
+            "| 1\u67081\u65e5\uff08\u661f\u671f\u4e94\uff09\u81f31\u67083\u65e5\uff08\u661f\u671f\u65e5\uff09\u4f11\u5e02\uff0c1\u67084\u65e5\uff08\u661f\u671f\u4e00\uff09\u8d77\u7167\u5e38\u5f00\u5e02\u3002",
+            "| 2\u67085\u65e5\uff08\u661f\u671f\u4e94\uff09\u81f32\u670813\u65e5\uff08\u661f\u671f\u516d\uff09\u4f11\u5e02\uff0c2\u670815\u65e5\uff08\u661f\u671f\u4e00\uff09\u8d77\u7167\u5e38\u5f00\u5e02\u3002\u53e6\u5916\uff0c1\u670831\u65e5\uff08\u661f\u671f\u65e5\uff09\u30012\u670814\u65e5\uff08\u661f\u671f\u65e5\uff09\u4e3a\u5468\u672b\u4f11\u5e02\u3002",
+            "| 4\u67083\u65e5\uff08\u661f\u671f\u516d\uff09\u81f34\u67085\u65e5\uff08\u661f\u671f\u4e00\uff09\u4f11\u5e02\uff0c4\u67086\u65e5\uff08\u661f\u671f\u4e8c\uff09\u8d77\u7167\u5e38\u5f00\u5e02\u3002",
+            "| 5\u67081\u65e5\uff08\u661f\u671f\u516d\uff09\u81f35\u67085\u65e5\uff08\u661f\u671f\u4e09\uff09\u4f11\u5e02\uff0c5\u67086\u65e5\uff08\u661f\u671f\u56db\uff09\u8d77\u7167\u5e38\u5f00\u5e02\u3002\u53e6\u5916\uff0c5\u67088\u65e5\uff08\u661f\u671f\u516d\uff09\u4e3a\u5468\u672b\u4f11\u5e02\u3002",
+            "| 6\u67089\u65e5\uff08\u661f\u671f\u4e09\uff09\u4f11\u5e02\uff0c6\u670810\u65e5\uff08\u661f\u671f\u56db\uff09\u8d77\u7167\u5e38\u5f00\u5e02\u3002",
+            "| 9\u670815\u65e5\uff08\u661f\u671f\u4e09\uff09\u4f11\u5e02\uff0c9\u670816\u65e5\uff08\u661f\u671f\u56db\uff09\u8d77\u7167\u5e38\u5f00\u5e02\u3002",
+            "| 10\u67081\u65e5\uff08\u661f\u671f\u4e94\uff09\u81f310\u67087\u65e5\uff08\u661f\u671f\u56db\uff09\u4f11\u5e02\uff0c10\u67088\u65e5\uff08\u661f\u671f\u4e94\uff09\u8d77\u7167\u5e38\u5f00\u5e02\u3002\u53e6\u5916\uff0c9\u670826\u65e5\uff08\u661f\u671f\u65e5\uff09\u300110\u67089\u65e5\uff08\u661f\u671f\u516d\uff09\u4e3a\u5468\u672b\u4f11\u5e02\u3002",
+            "\u5173\u4e8e\u4e0a\u6d77\u8bc1\u5238\u4ea4\u6613\u62402027\u5e74\u90e8\u5206\u8282\u5047\u65e5\u4f11\u5e02\u5b89\u6392\u7684\u901a\u77e5",
+            "2026-12-23"
+          ],
+          "previous_sha256": "7555f215878382acf361470b977b6403095b0207e97187a7ed2c5c978aa178e1",
+          "sha256": "db7b280e89c6d87af2b823a6aab183179d6ea9e39261bcf8cad69e3b966872b6",
+          "status": "OK"
+        },
+        {
+          "id": "notice-xinhua-state-council-2027",
+          "moved": false,
+          "status": "OK"
+        }
+      ],
+      "verdict": "MOVED"
+    },
+    "issuer-specs": {
+      "degraded": [],
+      "sources": [
+        {
+          "changes": [
+            "sha256"
+          ],
+          "gone_line_count": 1,
+          "id": "spec-basistheory-allowances",
+          "moved": true,
+          "new_line_count": 1,
+          "new_lines": [
+            "Last updated on Dec 23, 2026"
+          ],
+          "previous_sha256": "8f62b46ce357abef06f1a6fa7dd5a3f8ea35f0b85119409365733811400db3cb",
+          "sha256": "5f3200eddfd9cfe3a18dbba720439a209a2ef35f5b680315515ce329dc475387",
+          "status": "OK"
+        },
+        {
+          "id": "spec-crossmint-card-permissions",
+          "moved": false,
+          "status": "OK"
+        },
+        {
+          "id": "spec-nevermined-mandates",
+          "moved": false,
+          "status": "OK"
+        },
+        {
+          "id": "spec-prava-create-session",
+          "moved": false,
+          "status": "OK"
+        },
+        {
+          "id": "spec-prava-mandate-get",
+          "moved": false,
+          "status": "OK"
+        },
+        {
+          "id": "spec-reap-recurring-purchases",
+          "moved": false,
+          "status": "OK"
+        },
+        {
+          "id": "spec-skyfire-example-pay-token",
+          "moved": false,
+          "status": "OK"
+        },
+        {
+          "id": "spec-skyfire-kyapay-datatracker",
+          "moved": false,
+          "status": "OK"
+        },
+        {
+          "id": "spec-skyfire-kyapay-draft-04",
+          "moved": false,
+          "status": "OK"
+        },
+        {
+          "id": "spec-stripe-currencies",
+          "moved": false,
+          "status": "OK"
+        },
+        {
+          "id": "spec-stripe-issued-token-object",
+          "moved": false,
+          "status": "OK"
+        }
+      ],
+      "verdict": "MOVED"
+    },
+    "kill-trigger": {
+      "degraded": [],
+      "sources": [
+        {
+          "hits": [],
+          "id": "agt-commits",
+          "moved": false,
+          "other_new_count": 0,
+          "status": "OK"
+        },
+        {
+          "hits": [],
+          "id": "agt-releases",
+          "moved": false,
+          "other_new_count": 0,
+          "status": "OK"
+        },
+        {
+          "hits": [],
+          "id": "cf-blog",
+          "moved": false,
+          "other_new_count": 1,
+          "status": "OK"
+        },
+        {
+          "hits": [],
+          "id": "cf-changelog",
+          "moved": false,
+          "other_new_count": 2,
+          "status": "OK"
+        }
+      ],
+      "verdict": "QUIET"
+    },
+    "mcp-registry": {
+      "degraded": [],
+      "sources": [
+        {
+          "hits": [],
+          "id": "mcp-commits",
+          "moved": false,
+          "other_new_count": 0,
+          "status": "OK"
+        },
+        {
+          "changes": [],
+          "id": "mcp-pr-2133",
+          "moved": false,
+          "status": "OK"
+        },
+        {
+          "hits": [],
+          "id": "mcp-pulls-updated",
+          "moved": false,
+          "other_new_count": 6,
+          "status": "OK"
+        }
+      ],
+      "verdict": "QUIET"
+    },
+    "record": {
+      "checks": {
+        "advanced_since_previous": true,
+        "newest_is_expected": true,
+        "newest_is_yesterday": true,
+        "newest_url_ok": true,
+        "no_failed_steps": true,
+        "no_ots_failed": true,
+        "not_late": true,
+        "sequence_not_regressed": true
+      },
+      "degraded": [],
+      "sources": [
+        {
+          "id": "ho-record",
+          "moved": false,
+          "status": "OK"
+        }
+      ],
+      "verdict": "OK"
+    },
+    "x402-issues": {
+      "degraded": [],
+      "sources": [
+        {
+          "hits": [
+            {
+              "date": "2026-12-23T18:54:15Z",
+              "hit_terms": [],
+              "html_url": "https://github.com/giskard09/argentum-core/commit/99fdbeb08575c17c974941ed6331230992b1d5e2",
+              "sha": "99fdbeb08575c17c974941ed6331230992b1d5e2"
+            },
+            {
+              "date": "2026-12-23T20:34:05Z",
+              "hit_terms": [],
+              "html_url": "https://github.com/giskard09/argentum-core/commit/accf5213d6ea26df0e6e291b11a248a1824a5058",
+              "sha": "accf5213d6ea26df0e6e291b11a248a1824a5058"
+            },
+            {
+              "date": "2026-12-24T14:46:41Z",
+              "hit_terms": [],
+              "html_url": "https://github.com/giskard09/argentum-core/commit/d077c5ce590d9d3342060886ac0387a8b1a2ba14",
+              "sha": "d077c5ce590d9d3342060886ac0387a8b1a2ba14"
+            }
+          ],
+          "id": "argentum-core-commits",
+          "moved": true,
+          "other_new_count": 0,
+          "status": "OK"
+        },
+        {
+          "hits": [],
+          "id": "argentum-core-releases",
+          "moved": false,
+          "other_new_count": 0,
+          "status": "OK"
+        },
+        {
+          "changes": [],
+          "id": "x402-issue-2291",
+          "moved": false,
+          "status": "OK"
+        },
+        {
+          "changes": [],
+          "id": "x402-issue-2332",
+          "moved": false,
+          "status": "OK"
+        },
+        {
+          "changes": [],
+          "id": "x402-issue-2357",
+          "moved": false,
+          "status": "OK"
+        }
+      ],
+      "verdict": "MOVED"
+    }
+  },
+  "previous_date": "2026-12-23",
+  "schema": "ho-radar-summary/1"
+}
