@@ -1,0 +1,368 @@
+{
+  "date": "2026-12-25",
+  "exit_code": 0,
+  "generated_at": "2026-12-25T16:47:53Z",
+  "monitors": {
+    "exchange-notices": {
+      "degraded": [
+        "notice-nyse-hours-calendars"
+      ],
+      "sources": [
+        {
+          "id": "notice-asx-trading-calendar",
+          "moved": false,
+          "status": "OK"
+        },
+        {
+          "id": "notice-b3-holidays",
+          "moved": false,
+          "status": "OK"
+        },
+        {
+          "id": "notice-borsaistanbul-holidays",
+          "moved": false,
+          "status": "OK"
+        },
+        {
+          "id": "notice-borsaitaliana-calendar",
+          "moved": false,
+          "status": "OK"
+        },
+        {
+          "changes": [
+            "sha256"
+          ],
+          "gone_line_count": 1,
+          "id": "notice-cboe-holidays-csv",
+          "moved": true,
+          "new_line_count": 1,
+          "new_lines": [
+            "# Generated: 2026:12:25 00:00:21"
+          ],
+          "previous_sha256": "ff5bf476d89df298746b954429df54131882281ef9b59394665e279bc5dd160c",
+          "sha256": "89935976fc0dad51b1e7c68ca57b518bc87975916c78498c0213ce70b1a98574",
+          "status": "OK"
+        },
+        {
+          "id": "notice-cboe-options-hours",
+          "moved": false,
+          "status": "OK"
+        },
+        {
+          "id": "notice-dfm-circular-03-2026",
+          "moved": false,
+          "status": "OK"
+        },
+        {
+          "id": "notice-dfm-circular-05-2026",
+          "moved": false,
+          "status": "OK"
+        },
+        {
+          "id": "notice-dfm-circular-06-2026",
+          "moved": false,
+          "status": "OK"
+        },
+        {
+          "id": "notice-dfm-circular-08-2026",
+          "moved": false,
+          "status": "OK"
+        },
+        {
+          "id": "notice-dfm-circular-09-2026",
+          "moved": false,
+          "status": "OK"
+        },
+        {
+          "id": "notice-dfm-circular-11-2026",
+          "moved": false,
+          "status": "OK"
+        },
+        {
+          "id": "notice-dfm-circular-12-2025",
+          "moved": false,
+          "status": "OK"
+        },
+        {
+          "id": "notice-employment-nz-holidays",
+          "moved": false,
+          "status": "OK"
+        },
+        {
+          "id": "notice-euronext-hours-holidays",
+          "moved": false,
+          "status": "OK"
+        },
+        {
+          "id": "notice-govhk-holidays-2026",
+          "moved": false,
+          "status": "OK"
+        },
+        {
+          "id": "notice-govhk-holidays-2027",
+          "moved": false,
+          "status": "OK"
+        },
+        {
+          "id": "notice-govza-public-holidays",
+          "moved": false,
+          "status": "OK"
+        },
+        {
+          "id": "notice-hkex-trading-hours",
+          "moved": false,
+          "status": "OK"
+        },
+        {
+          "id": "notice-jpx-calendar",
+          "moved": false,
+          "status": "OK"
+        },
+        {
+          "id": "notice-jpx-trading-hours",
+          "moved": false,
+          "status": "OK"
+        },
+        {
+          "id": "notice-kasi-2026",
+          "moved": false,
+          "status": "OK"
+        },
+        {
+          "id": "notice-kasi-2027",
+          "moved": false,
+          "status": "OK"
+        },
+        {
+          "id": "notice-lse-business-days",
+          "moved": false,
+          "status": "OK"
+        },
+        {
+          "id": "notice-mom-sg-public-holidays",
+          "moved": false,
+          "status": "OK"
+        },
+        {
+          "error": "HTTP 403",
+          "id": "notice-nyse-hours-calendars",
+          "moved": false,
+          "status": "ERROR"
+        },
+        {
+          "id": "notice-nzx-holidays-2025-2027",
+          "moved": false,
+          "status": "OK"
+        },
+        {
+          "id": "notice-sgx-rulebook-pn-8-2-1",
+          "moved": false,
+          "status": "OK"
+        },
+        {
+          "id": "notice-six-calendar-2026",
+          "moved": false,
+          "status": "OK"
+        },
+        {
+          "id": "notice-six-calendar-2027",
+          "moved": false,
+          "status": "OK"
+        },
+        {
+          "id": "notice-sse-closed",
+          "moved": false,
+          "status": "OK"
+        },
+        {
+          "id": "notice-xinhua-state-council-2027",
+          "moved": false,
+          "status": "OK"
+        }
+      ],
+      "verdict": "ERROR"
+    },
+    "issuer-specs": {
+      "degraded": [],
+      "sources": [
+        {
+          "id": "spec-basistheory-allowances",
+          "moved": false,
+          "status": "OK"
+        },
+        {
+          "id": "spec-crossmint-card-permissions",
+          "moved": false,
+          "status": "OK"
+        },
+        {
+          "id": "spec-nevermined-mandates",
+          "moved": false,
+          "status": "OK"
+        },
+        {
+          "id": "spec-prava-create-session",
+          "moved": false,
+          "status": "OK"
+        },
+        {
+          "id": "spec-prava-mandate-get",
+          "moved": false,
+          "status": "OK"
+        },
+        {
+          "id": "spec-reap-recurring-purchases",
+          "moved": false,
+          "status": "OK"
+        },
+        {
+          "id": "spec-skyfire-example-pay-token",
+          "moved": false,
+          "status": "OK"
+        },
+        {
+          "id": "spec-skyfire-kyapay-datatracker",
+          "moved": false,
+          "status": "OK"
+        },
+        {
+          "id": "spec-skyfire-kyapay-draft-04",
+          "moved": false,
+          "status": "OK"
+        },
+        {
+          "id": "spec-stripe-currencies",
+          "moved": false,
+          "status": "OK"
+        },
+        {
+          "id": "spec-stripe-issued-token-object",
+          "moved": false,
+          "status": "OK"
+        }
+      ],
+      "verdict": "QUIET"
+    },
+    "kill-trigger": {
+      "degraded": [],
+      "sources": [
+        {
+          "hits": [],
+          "id": "agt-commits",
+          "moved": false,
+          "other_new_count": 0,
+          "status": "OK"
+        },
+        {
+          "hits": [],
+          "id": "agt-releases",
+          "moved": false,
+          "other_new_count": 0,
+          "status": "OK"
+        },
+        {
+          "hits": [],
+          "id": "cf-blog",
+          "moved": false,
+          "other_new_count": 0,
+          "status": "OK"
+        },
+        {
+          "hits": [],
+          "id": "cf-changelog",
+          "moved": false,
+          "other_new_count": 0,
+          "status": "OK"
+        }
+      ],
+      "verdict": "QUIET"
+    },
+    "mcp-registry": {
+      "degraded": [],
+      "sources": [
+        {
+          "hits": [],
+          "id": "mcp-commits",
+          "moved": false,
+          "other_new_count": 3,
+          "status": "OK"
+        },
+        {
+          "changes": [],
+          "id": "mcp-pr-2133",
+          "moved": false,
+          "status": "OK"
+        },
+        {
+          "hits": [],
+          "id": "mcp-pulls-updated",
+          "moved": false,
+          "other_new_count": 11,
+          "status": "OK"
+        }
+      ],
+      "verdict": "QUIET"
+    },
+    "record": {
+      "checks": {
+        "advanced_since_previous": true,
+        "newest_is_expected": true,
+        "newest_is_yesterday": true,
+        "newest_url_ok": true,
+        "no_failed_steps": true,
+        "no_ots_failed": true,
+        "not_late": true,
+        "sequence_not_regressed": true
+      },
+      "degraded": [],
+      "sources": [
+        {
+          "id": "ho-record",
+          "moved": false,
+          "status": "OK"
+        }
+      ],
+      "verdict": "OK"
+    },
+    "x402-issues": {
+      "degraded": [],
+      "sources": [
+        {
+          "hits": [],
+          "id": "argentum-core-commits",
+          "moved": false,
+          "other_new_count": 0,
+          "status": "OK"
+        },
+        {
+          "hits": [],
+          "id": "argentum-core-releases",
+          "moved": false,
+          "other_new_count": 0,
+          "status": "OK"
+        },
+        {
+          "changes": [],
+          "id": "x402-issue-2291",
+          "moved": false,
+          "status": "OK"
+        },
+        {
+          "changes": [],
+          "id": "x402-issue-2332",
+          "moved": false,
+          "status": "OK"
+        },
+        {
+          "changes": [],
+          "id": "x402-issue-2357",
+          "moved": false,
+          "status": "OK"
+        }
+      ],
+      "verdict": "QUIET"
+    }
+  },
+  "previous_date": "2026-12-24",
+  "schema": "ho-radar-summary/1"
+}
