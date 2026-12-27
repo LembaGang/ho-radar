@@ -1,0 +1,450 @@
+{
+  "date": "2026-12-27",
+  "exit_code": 0,
+  "generated_at": "2026-12-27T16:31:47Z",
+  "monitors": {
+    "exchange-notices": {
+      "degraded": [],
+      "sources": [
+        {
+          "id": "notice-asx-trading-calendar",
+          "moved": false,
+          "status": "OK"
+        },
+        {
+          "id": "notice-b3-holidays",
+          "moved": false,
+          "status": "OK"
+        },
+        {
+          "id": "notice-borsaistanbul-holidays",
+          "moved": false,
+          "status": "OK"
+        },
+        {
+          "id": "notice-borsaitaliana-calendar",
+          "moved": false,
+          "status": "OK"
+        },
+        {
+          "changes": [
+            "sha256"
+          ],
+          "gone_line_count": 1,
+          "id": "notice-cboe-holidays-csv",
+          "moved": true,
+          "new_line_count": 1,
+          "new_lines": [
+            "# Generated: 2026:12:27 00:00:24"
+          ],
+          "previous_sha256": "01286ab3b5818405f53377684039693c440c7322aae04468e8e67a91a7d1f610",
+          "sha256": "6ded1bf4892e741ca18acb579f9dfeee6bcb70387a529ed0dd0b08aeaa4751f4",
+          "status": "OK"
+        },
+        {
+          "id": "notice-cboe-options-hours",
+          "moved": false,
+          "status": "OK"
+        },
+        {
+          "id": "notice-dfm-circular-03-2026",
+          "moved": false,
+          "status": "OK"
+        },
+        {
+          "id": "notice-dfm-circular-05-2026",
+          "moved": false,
+          "status": "OK"
+        },
+        {
+          "id": "notice-dfm-circular-06-2026",
+          "moved": false,
+          "status": "OK"
+        },
+        {
+          "id": "notice-dfm-circular-08-2026",
+          "moved": false,
+          "status": "OK"
+        },
+        {
+          "id": "notice-dfm-circular-09-2026",
+          "moved": false,
+          "status": "OK"
+        },
+        {
+          "id": "notice-dfm-circular-11-2026",
+          "moved": false,
+          "status": "OK"
+        },
+        {
+          "id": "notice-dfm-circular-12-2025",
+          "moved": false,
+          "status": "OK"
+        },
+        {
+          "id": "notice-employment-nz-holidays",
+          "moved": false,
+          "status": "OK"
+        },
+        {
+          "id": "notice-euronext-hours-holidays",
+          "moved": false,
+          "status": "OK"
+        },
+        {
+          "id": "notice-govhk-holidays-2026",
+          "moved": false,
+          "status": "OK"
+        },
+        {
+          "id": "notice-govhk-holidays-2027",
+          "moved": false,
+          "status": "OK"
+        },
+        {
+          "id": "notice-govza-public-holidays",
+          "moved": false,
+          "status": "OK"
+        },
+        {
+          "changes": [
+            "sha256"
+          ],
+          "gone_line_count": 2,
+          "id": "notice-hkex-trading-hours",
+          "moved": true,
+          "new_line_count": 0,
+          "new_lines": [],
+          "previous_sha256": "2e06762e4d200ced027350f327464232f81760c14ef0f1439e0769e6a8ed3775",
+          "sha256": "96b73818523a35679bfcf6a3ef777ae85f85005ad2b1feef734a88cfc11bed3d",
+          "status": "OK"
+        },
+        {
+          "id": "notice-jpx-calendar",
+          "moved": false,
+          "status": "OK"
+        },
+        {
+          "id": "notice-jpx-trading-hours",
+          "moved": false,
+          "status": "OK"
+        },
+        {
+          "id": "notice-kasi-2026",
+          "moved": false,
+          "status": "OK"
+        },
+        {
+          "id": "notice-kasi-2027",
+          "moved": false,
+          "status": "OK"
+        },
+        {
+          "id": "notice-lse-business-days",
+          "moved": false,
+          "status": "OK"
+        },
+        {
+          "id": "notice-mom-sg-public-holidays",
+          "moved": false,
+          "status": "OK"
+        },
+        {
+          "changes": [
+            "sha256"
+          ],
+          "gone_line_count": 34,
+          "id": "notice-nyse-hours-calendars",
+          "moved": true,
+          "new_line_count": 33,
+          "new_lines": [
+            "All NYSE markets observe U.S. holidays as listed below for 2027, 2028, and 2029.",
+            "| 2027 | 2028 | 2029",
+            "New Year's Day | Friday, January 1 |",
+            "--2",
+            "| Monday, January 1",
+            "Martin Luther King, Jr. Day | Monday, January 18 | Monday, January 17 | Monday, January 15",
+            "Washington's Birthday | Monday, February 15 | Monday, February 21 | Monday, February 19",
+            "Good Friday |",
+            "Friday, March 303",
+            "Memorial Day | Monday, May 31 | Monday, May 29 | Monday, May 28",
+            "Juneteenth National Independence Day |",
+            "Friday, June 184",
+            "(Juneteenth National Independence Day observed)",
+            "Monday, June 194",
+            "Tuesday, June 19 4",
+            "Independence Day |",
+            "Monday, July 5",
+            "(Independence Day observed)",
+            "Tuesday, July 55",
+            "Wednesday, July 55",
+            "Labor Day | Monday, September 6 | Monday, September 4 | Monday, September 3",
+            "Thursday, November 226",
+            "Friday, December 247",
+            "| Monday, December 25 |",
+            "Tuesday, December 258",
+            "NYSE Arca Equities operates an Overnight Trading Session from 9:00 p.m. to 4:00 a.m., Sunday night through Thursday night. For each of the holidays listed, NYSE Arca Equities will not run an Overnight Trading Session commencing the evening before the holiday and resume trading with an Overnight Trad",
+            "Because the holiday falls on Saturday, January 1, 2028, no New Year\u2019s Day holiday is observed.",
+            "NYSE Arca Equities will resume trading with an Overnight Trading Session commencing at 9:00 p.m. on Sunday, March 28, 2027, April 16, 2028, and April 1, 2029, respectively.",
+            "NYSE Arca Equities will resume trading with an Overnight Trading Session commencing at 9:00 p.m. on Sunday, June 20, 2027.",
+            "Each market will close early at 1:00 p.m. (1:15 p.m. for eligible options) on Monday, July 3, 2028, and Tuesday, July 3, 2029. NYSE American Equities, NYSE Arca Equities, NYSE National, and NYSE Texas late trading sessions will close at 5:00 p.m.",
+            "Each market will close early at 1:00 p.m. (1:15 p.m. for eligible options) on Friday, November 26, 2027, November 24, 2028, and November 23, 2029, respectively (the day after Thanksgiving). NYSE American Equities, NYSE Arca Equities, NYSE National, and NYSE Texas late trading sessions will close at ",
+            "NYSE American Equities, NYSE Arca Equities, NYSE National, and NYSE Texas late trading sessions will close at 5:00 p.m. NYSE Arca Equities will resume trading with an Overnight Trading Session commencing at 9:00 p.m. on Sunday, December 26, 2027.",
+            "Each market will close early at 1:00 p.m. (1:15 p.m. for eligible options) on Monday, December 24, 2029. NYSE American Equities, NYSE Arca Equities, NYSE National, and NYSE Texas late trading sessions will close at 5:00 p.m."
+          ],
+          "previous_sha256": "52408476dda46186b3e6de6eca3bc552044485af4298943dff4ad0690bbaf9bd",
+          "sha256": "5591f12bcdb7b5b4964a95fa8a9a9a505c44a1fb09232b7b1bcf16cc1003c8de",
+          "status": "OK"
+        },
+        {
+          "id": "notice-nzx-holidays-2025-2027",
+          "moved": false,
+          "status": "OK"
+        },
+        {
+          "id": "notice-sgx-rulebook-pn-8-2-1",
+          "moved": false,
+          "status": "OK"
+        },
+        {
+          "id": "notice-six-calendar-2026",
+          "moved": false,
+          "status": "OK"
+        },
+        {
+          "id": "notice-six-calendar-2027",
+          "moved": false,
+          "status": "OK"
+        },
+        {
+          "id": "notice-sse-closed",
+          "moved": false,
+          "status": "OK"
+        },
+        {
+          "id": "notice-xinhua-state-council-2027",
+          "moved": false,
+          "status": "OK"
+        }
+      ],
+      "verdict": "MOVED"
+    },
+    "issuer-specs": {
+      "degraded": [],
+      "sources": [
+        {
+          "id": "spec-basistheory-allowances",
+          "moved": false,
+          "status": "OK"
+        },
+        {
+          "id": "spec-crossmint-card-permissions",
+          "moved": false,
+          "status": "OK"
+        },
+        {
+          "id": "spec-nevermined-mandates",
+          "moved": false,
+          "status": "OK"
+        },
+        {
+          "id": "spec-prava-create-session",
+          "moved": false,
+          "status": "OK"
+        },
+        {
+          "id": "spec-prava-mandate-get",
+          "moved": false,
+          "status": "OK"
+        },
+        {
+          "id": "spec-reap-recurring-purchases",
+          "moved": false,
+          "status": "OK"
+        },
+        {
+          "id": "spec-skyfire-example-pay-token",
+          "moved": false,
+          "status": "OK"
+        },
+        {
+          "id": "spec-skyfire-kyapay-datatracker",
+          "moved": false,
+          "status": "OK"
+        },
+        {
+          "id": "spec-skyfire-kyapay-draft-04",
+          "moved": false,
+          "status": "OK"
+        },
+        {
+          "id": "spec-stripe-currencies",
+          "moved": false,
+          "status": "OK"
+        },
+        {
+          "id": "spec-stripe-issued-token-object",
+          "moved": false,
+          "status": "OK"
+        }
+      ],
+      "verdict": "QUIET"
+    },
+    "kill-trigger": {
+      "degraded": [],
+      "sources": [
+        {
+          "hits": [],
+          "id": "agt-commits",
+          "moved": false,
+          "other_new_count": 0,
+          "status": "OK"
+        },
+        {
+          "hits": [],
+          "id": "agt-releases",
+          "moved": false,
+          "other_new_count": 0,
+          "status": "OK"
+        },
+        {
+          "hits": [],
+          "id": "cf-blog",
+          "moved": false,
+          "other_new_count": 0,
+          "status": "OK"
+        },
+        {
+          "hits": [],
+          "id": "cf-changelog",
+          "moved": false,
+          "other_new_count": 0,
+          "status": "OK"
+        }
+      ],
+      "verdict": "QUIET"
+    },
+    "mcp-registry": {
+      "degraded": [],
+      "sources": [
+        {
+          "hits": [],
+          "id": "mcp-commits",
+          "moved": false,
+          "other_new_count": 1,
+          "status": "OK"
+        },
+        {
+          "changes": [],
+          "id": "mcp-pr-2133",
+          "moved": false,
+          "status": "OK"
+        },
+        {
+          "hits": [],
+          "id": "mcp-pulls-updated",
+          "moved": false,
+          "other_new_count": 5,
+          "status": "OK"
+        }
+      ],
+      "verdict": "QUIET"
+    },
+    "record": {
+      "checks": {
+        "advanced_since_previous": true,
+        "newest_is_expected": true,
+        "newest_is_yesterday": true,
+        "newest_url_ok": true,
+        "no_failed_steps": true,
+        "no_ots_failed": true,
+        "not_late": true,
+        "sequence_not_regressed": true
+      },
+      "degraded": [],
+      "sources": [
+        {
+          "id": "ho-record",
+          "moved": false,
+          "status": "OK"
+        }
+      ],
+      "verdict": "OK"
+    },
+    "x402-issues": {
+      "degraded": [],
+      "sources": [
+        {
+          "hits": [
+            {
+              "date": "2026-12-26T23:20:59Z",
+              "hit_terms": [],
+              "html_url": "https://github.com/giskard09/argentum-core/commit/03545137dacd8cb8339620ba677d12c3e5573ca5",
+              "sha": "03545137dacd8cb8339620ba677d12c3e5573ca5"
+            },
+            {
+              "date": "2026-12-26T23:45:09Z",
+              "hit_terms": [],
+              "html_url": "https://github.com/giskard09/argentum-core/commit/09580b8b9709f5489588d0efabe0d90170723b25",
+              "sha": "09580b8b9709f5489588d0efabe0d90170723b25"
+            },
+            {
+              "date": "2026-12-26T23:49:50Z",
+              "hit_terms": [],
+              "html_url": "https://github.com/giskard09/argentum-core/commit/8d0ffd4ff5b470a37ce4d1861835cd010da4dd3b",
+              "sha": "8d0ffd4ff5b470a37ce4d1861835cd010da4dd3b"
+            },
+            {
+              "date": "2026-12-26T23:48:06Z",
+              "hit_terms": [],
+              "html_url": "https://github.com/giskard09/argentum-core/commit/a9d994480886b35cf9c136e513335aec2378a95b",
+              "sha": "a9d994480886b35cf9c136e513335aec2378a95b"
+            },
+            {
+              "date": "2026-12-26T23:24:21Z",
+              "hit_terms": [],
+              "html_url": "https://github.com/giskard09/argentum-core/commit/eb92228568d0a4dfe033b224db146e172b66ae5e",
+              "sha": "eb92228568d0a4dfe033b224db146e172b66ae5e"
+            }
+          ],
+          "id": "argentum-core-commits",
+          "moved": true,
+          "other_new_count": 0,
+          "status": "OK"
+        },
+        {
+          "hits": [],
+          "id": "argentum-core-releases",
+          "moved": false,
+          "other_new_count": 0,
+          "status": "OK"
+        },
+        {
+          "changes": [],
+          "id": "x402-issue-2291",
+          "moved": false,
+          "status": "OK"
+        },
+        {
+          "changes": [],
+          "id": "x402-issue-2332",
+          "moved": false,
+          "status": "OK"
+        },
+        {
+          "changes": [
+            "comments",
+            "last_comment",
+            "updated_at"
+          ],
+          "id": "x402-issue-2357",
+          "moved": true,
+          "status": "OK"
+        }
+      ],
+      "verdict": "MOVED"
+    }
+  },
+  "previous_date": "2026-12-26",
+  "schema": "ho-radar-summary/1"
+}
