@@ -1,0 +1,415 @@
+{
+  "date": "2026-12-28",
+  "exit_code": 0,
+  "generated_at": "2026-12-28T20:16:23Z",
+  "monitors": {
+    "exchange-notices": {
+      "degraded": [],
+      "sources": [
+        {
+          "id": "notice-asx-trading-calendar",
+          "moved": false,
+          "status": "OK"
+        },
+        {
+          "id": "notice-b3-holidays",
+          "moved": false,
+          "status": "OK"
+        },
+        {
+          "changes": [
+            "sha256"
+          ],
+          "gone_line_count": 0,
+          "id": "notice-borsaistanbul-holidays",
+          "moved": true,
+          "new_line_count": 12,
+          "new_lines": [
+            "1 January 2027, Friday | New Year's Day | Closed",
+            "8 March 2027, Monday | Ramadan Feast (Half Day) | Until 13:00",
+            "20-21-22 March 2027, Tuesday-Wednesday-Thursday | Ramadan Feast | Closed",
+            "23 April 2027, Friday | National Sovereignty and Children's Day | Closed",
+            "1 May 2027, Saturday | Labour and Solidarity Day | Closed",
+            "15 May 2027, Saturday | Eid Al-Adha (Feast of the Sacrifice) (Half Day) | Closed",
+            "16-17-18-19 May 2027, Sunday-Monday-Tuesday-Wednesday | Eid Al-Adha (Feast of the Sacrifice) | Closed",
+            "19 May 2027, Wednesday | Commemoration of Atat\u00fcrk, Youth and Sports Day | Closed",
+            "15 July 2027, Thursday | Democracy and National Unity Day | Closed",
+            "30 August 2027, Monday | Victory Day | Closed",
+            "28 October 2027, Thursday | Republic Day (Half Day) | Until 13:00",
+            "29 October 2027, Friday | Republic Day | Closed"
+          ],
+          "previous_sha256": "d80759f5799f9564778de9c016a112f577e9c96f08ff6c3a692c2cecf194507e",
+          "sha256": "3cc7165afff3b9d392982caedcd5059ca121bcd98fa467593546571c8d8948ee",
+          "status": "OK"
+        },
+        {
+          "id": "notice-borsaitaliana-calendar",
+          "moved": false,
+          "status": "OK"
+        },
+        {
+          "changes": [
+            "sha256"
+          ],
+          "gone_line_count": 1,
+          "id": "notice-cboe-holidays-csv",
+          "moved": true,
+          "new_line_count": 1,
+          "new_lines": [
+            "# Generated: 2026:12:28 00:00:37"
+          ],
+          "previous_sha256": "6ded1bf4892e741ca18acb579f9dfeee6bcb70387a529ed0dd0b08aeaa4751f4",
+          "sha256": "b62f602f12c823fb0089ac825832db78a1ac03280d162954b23abe1eed6771ef",
+          "status": "OK"
+        },
+        {
+          "id": "notice-cboe-options-hours",
+          "moved": false,
+          "status": "OK"
+        },
+        {
+          "id": "notice-dfm-circular-03-2026",
+          "moved": false,
+          "status": "OK"
+        },
+        {
+          "id": "notice-dfm-circular-05-2026",
+          "moved": false,
+          "status": "OK"
+        },
+        {
+          "id": "notice-dfm-circular-06-2026",
+          "moved": false,
+          "status": "OK"
+        },
+        {
+          "id": "notice-dfm-circular-08-2026",
+          "moved": false,
+          "status": "OK"
+        },
+        {
+          "id": "notice-dfm-circular-09-2026",
+          "moved": false,
+          "status": "OK"
+        },
+        {
+          "id": "notice-dfm-circular-11-2026",
+          "moved": false,
+          "status": "OK"
+        },
+        {
+          "id": "notice-dfm-circular-12-2025",
+          "moved": false,
+          "status": "OK"
+        },
+        {
+          "id": "notice-employment-nz-holidays",
+          "moved": false,
+          "status": "OK"
+        },
+        {
+          "changes": [
+            "sha256"
+          ],
+          "gone_line_count": 0,
+          "id": "notice-euronext-hours-holidays",
+          "moved": true,
+          "new_line_count": 2,
+          "new_lines": [
+            "Regulation & market framework",
+            "History"
+          ],
+          "previous_sha256": "c0944874bea758d54a0fdf8c620ef6299037755606f5a99eb5a059eeeea2dd69",
+          "sha256": "8eeb5b64fd7fd9e889d1799baa50e4f0f37fa8160d8c1ca56778932a5c4520a1",
+          "status": "OK"
+        },
+        {
+          "id": "notice-govhk-holidays-2026",
+          "moved": false,
+          "status": "OK"
+        },
+        {
+          "id": "notice-govhk-holidays-2027",
+          "moved": false,
+          "status": "OK"
+        },
+        {
+          "id": "notice-govza-public-holidays",
+          "moved": false,
+          "status": "OK"
+        },
+        {
+          "id": "notice-hkex-trading-hours",
+          "moved": false,
+          "status": "OK"
+        },
+        {
+          "id": "notice-jpx-calendar",
+          "moved": false,
+          "status": "OK"
+        },
+        {
+          "id": "notice-jpx-trading-hours",
+          "moved": false,
+          "status": "OK"
+        },
+        {
+          "id": "notice-kasi-2026",
+          "moved": false,
+          "status": "OK"
+        },
+        {
+          "id": "notice-kasi-2027",
+          "moved": false,
+          "status": "OK"
+        },
+        {
+          "id": "notice-lse-business-days",
+          "moved": false,
+          "status": "OK"
+        },
+        {
+          "id": "notice-mom-sg-public-holidays",
+          "moved": false,
+          "status": "OK"
+        },
+        {
+          "id": "notice-nyse-hours-calendars",
+          "moved": false,
+          "status": "OK"
+        },
+        {
+          "id": "notice-nzx-holidays-2025-2027",
+          "moved": false,
+          "status": "OK"
+        },
+        {
+          "id": "notice-sgx-rulebook-pn-8-2-1",
+          "moved": false,
+          "status": "OK"
+        },
+        {
+          "id": "notice-six-calendar-2026",
+          "moved": false,
+          "status": "OK"
+        },
+        {
+          "id": "notice-six-calendar-2027",
+          "moved": false,
+          "status": "OK"
+        },
+        {
+          "id": "notice-sse-closed",
+          "moved": false,
+          "status": "OK"
+        },
+        {
+          "id": "notice-xinhua-state-council-2027",
+          "moved": false,
+          "status": "OK"
+        }
+      ],
+      "verdict": "MOVED"
+    },
+    "issuer-specs": {
+      "degraded": [],
+      "sources": [
+        {
+          "id": "spec-basistheory-allowances",
+          "moved": false,
+          "status": "OK"
+        },
+        {
+          "id": "spec-crossmint-card-permissions",
+          "moved": false,
+          "status": "OK"
+        },
+        {
+          "id": "spec-nevermined-mandates",
+          "moved": false,
+          "status": "OK"
+        },
+        {
+          "id": "spec-prava-create-session",
+          "moved": false,
+          "status": "OK"
+        },
+        {
+          "id": "spec-prava-mandate-get",
+          "moved": false,
+          "status": "OK"
+        },
+        {
+          "id": "spec-reap-recurring-purchases",
+          "moved": false,
+          "status": "OK"
+        },
+        {
+          "id": "spec-skyfire-example-pay-token",
+          "moved": false,
+          "status": "OK"
+        },
+        {
+          "id": "spec-skyfire-kyapay-datatracker",
+          "moved": false,
+          "status": "OK"
+        },
+        {
+          "id": "spec-skyfire-kyapay-draft-04",
+          "moved": false,
+          "status": "OK"
+        },
+        {
+          "id": "spec-stripe-currencies",
+          "moved": false,
+          "status": "OK"
+        },
+        {
+          "id": "spec-stripe-issued-token-object",
+          "moved": false,
+          "status": "OK"
+        }
+      ],
+      "verdict": "QUIET"
+    },
+    "kill-trigger": {
+      "degraded": [],
+      "sources": [
+        {
+          "hits": [],
+          "id": "agt-commits",
+          "moved": false,
+          "other_new_count": 0,
+          "status": "OK"
+        },
+        {
+          "hits": [],
+          "id": "agt-releases",
+          "moved": false,
+          "other_new_count": 0,
+          "status": "OK"
+        },
+        {
+          "hits": [],
+          "id": "cf-blog",
+          "moved": false,
+          "other_new_count": 0,
+          "status": "OK"
+        },
+        {
+          "hits": [],
+          "id": "cf-changelog",
+          "moved": false,
+          "other_new_count": 0,
+          "status": "OK"
+        }
+      ],
+      "verdict": "QUIET"
+    },
+    "mcp-registry": {
+      "degraded": [],
+      "sources": [
+        {
+          "hits": [
+            {
+              "date": "2026-12-28T00:51:51Z",
+              "hit_terms": [
+                "extension"
+              ],
+              "html_url": "https://github.com/modelcontextprotocol/modelcontextprotocol/commit/488bb737324f3d72635cf7690f589b98e1acb3b8",
+              "sha": "488bb737324f3d72635cf7690f589b98e1acb3b8"
+            }
+          ],
+          "id": "mcp-commits",
+          "moved": true,
+          "other_new_count": 2,
+          "status": "OK"
+        },
+        {
+          "changes": [],
+          "id": "mcp-pr-2133",
+          "moved": false,
+          "status": "OK"
+        },
+        {
+          "hits": [
+            {
+              "html_url": "https://github.com/modelcontextprotocol/modelcontextprotocol/pull/3704",
+              "merged_at": "2026-12-28T00:51:52Z",
+              "number": 3704,
+              "state": "closed",
+              "title": "docs: add Kody to the extension support matrix",
+              "updated_at": "2026-12-28T00:51:54Z"
+            }
+          ],
+          "id": "mcp-pulls-updated",
+          "moved": true,
+          "other_new_count": 19,
+          "status": "OK"
+        }
+      ],
+      "verdict": "MOVED"
+    },
+    "record": {
+      "checks": {
+        "advanced_since_previous": true,
+        "newest_is_expected": true,
+        "newest_is_yesterday": true,
+        "newest_url_ok": true,
+        "no_failed_steps": true,
+        "no_ots_failed": true,
+        "not_late": true,
+        "sequence_not_regressed": true
+      },
+      "degraded": [],
+      "sources": [
+        {
+          "id": "ho-record",
+          "moved": false,
+          "status": "OK"
+        }
+      ],
+      "verdict": "OK"
+    },
+    "x402-issues": {
+      "degraded": [],
+      "sources": [
+        {
+          "hits": [],
+          "id": "argentum-core-commits",
+          "moved": false,
+          "other_new_count": 0,
+          "status": "OK"
+        },
+        {
+          "hits": [],
+          "id": "argentum-core-releases",
+          "moved": false,
+          "other_new_count": 0,
+          "status": "OK"
+        },
+        {
+          "changes": [],
+          "id": "x402-issue-2291",
+          "moved": false,
+          "status": "OK"
+        },
+        {
+          "changes": [],
+          "id": "x402-issue-2332",
+          "moved": false,
+          "status": "OK"
+        },
+        {
+          "changes": [],
+          "id": "x402-issue-2357",
+          "moved": false,
+          "status": "OK"
+        }
+      ],
+      "verdict": "QUIET"
+    }
+  },
+  "previous_date": "2026-12-27",
+  "schema": "ho-radar-summary/1"
+}
