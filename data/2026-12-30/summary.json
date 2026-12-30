@@ -1,0 +1,445 @@
+{
+  "date": "2026-12-30",
+  "exit_code": 0,
+  "generated_at": "2026-12-30T17:15:01Z",
+  "monitors": {
+    "exchange-notices": {
+      "degraded": [],
+      "sources": [
+        {
+          "id": "notice-asx-trading-calendar",
+          "moved": false,
+          "status": "OK"
+        },
+        {
+          "id": "notice-b3-holidays",
+          "moved": false,
+          "status": "OK"
+        },
+        {
+          "id": "notice-borsaistanbul-holidays",
+          "moved": false,
+          "status": "OK"
+        },
+        {
+          "id": "notice-borsaitaliana-calendar",
+          "moved": false,
+          "status": "OK"
+        },
+        {
+          "changes": [
+            "sha256"
+          ],
+          "gone_line_count": 1,
+          "id": "notice-cboe-holidays-csv",
+          "moved": true,
+          "new_line_count": 1,
+          "new_lines": [
+            "# Generated: 2026:12:30 00:00:31"
+          ],
+          "previous_sha256": "ea23b151852a4e1f9cb99d3f20b1ef836dd91f28a29b7903d8dd1b7684dcc8cf",
+          "sha256": "a338f958944df10dc730a6a628f447d539b00f7a126c07ea1067e134cc8a9e5e",
+          "status": "OK"
+        },
+        {
+          "id": "notice-cboe-options-hours",
+          "moved": false,
+          "status": "OK"
+        },
+        {
+          "id": "notice-dfm-circular-03-2026",
+          "moved": false,
+          "status": "OK"
+        },
+        {
+          "id": "notice-dfm-circular-05-2026",
+          "moved": false,
+          "status": "OK"
+        },
+        {
+          "id": "notice-dfm-circular-06-2026",
+          "moved": false,
+          "status": "OK"
+        },
+        {
+          "id": "notice-dfm-circular-08-2026",
+          "moved": false,
+          "status": "OK"
+        },
+        {
+          "id": "notice-dfm-circular-09-2026",
+          "moved": false,
+          "status": "OK"
+        },
+        {
+          "id": "notice-dfm-circular-11-2026",
+          "moved": false,
+          "status": "OK"
+        },
+        {
+          "id": "notice-dfm-circular-12-2025",
+          "moved": false,
+          "status": "OK"
+        },
+        {
+          "id": "notice-employment-nz-holidays",
+          "moved": false,
+          "status": "OK"
+        },
+        {
+          "id": "notice-euronext-hours-holidays",
+          "moved": false,
+          "status": "OK"
+        },
+        {
+          "id": "notice-govhk-holidays-2026",
+          "moved": false,
+          "status": "OK"
+        },
+        {
+          "id": "notice-govhk-holidays-2027",
+          "moved": false,
+          "status": "OK"
+        },
+        {
+          "id": "notice-govza-public-holidays",
+          "moved": false,
+          "status": "OK"
+        },
+        {
+          "id": "notice-hkex-trading-hours",
+          "moved": false,
+          "status": "OK"
+        },
+        {
+          "id": "notice-jpx-calendar",
+          "moved": false,
+          "status": "OK"
+        },
+        {
+          "id": "notice-jpx-trading-hours",
+          "moved": false,
+          "status": "OK"
+        },
+        {
+          "id": "notice-kasi-2026",
+          "moved": false,
+          "status": "OK"
+        },
+        {
+          "id": "notice-kasi-2027",
+          "moved": false,
+          "status": "OK"
+        },
+        {
+          "id": "notice-lse-business-days",
+          "moved": false,
+          "status": "OK"
+        },
+        {
+          "id": "notice-mom-sg-public-holidays",
+          "moved": false,
+          "status": "OK"
+        },
+        {
+          "changes": [
+            "sha256"
+          ],
+          "gone_line_count": 5,
+          "id": "notice-nyse-hours-calendars",
+          "moved": true,
+          "new_line_count": 6,
+          "new_lines": [
+            "Monday, June 19",
+            "Tuesday, June 19",
+            "Tuesday, July 45",
+            "Wednesday, July 45",
+            "(Christmas Day observed)",
+            "NYSE Arca Equities will resume trading with an Overnight Trading Session commencing at 9:00 p.m. on Sunday, December 26, 2027."
+          ],
+          "previous_sha256": "5591f12bcdb7b5b4964a95fa8a9a9a505c44a1fb09232b7b1bcf16cc1003c8de",
+          "sha256": "15b52488024a8babbef695b134745c649e0997dd51581dec862faf85a1fb01dc",
+          "status": "OK"
+        },
+        {
+          "id": "notice-nzx-holidays-2025-2027",
+          "moved": false,
+          "status": "OK"
+        },
+        {
+          "id": "notice-sgx-rulebook-pn-8-2-1",
+          "moved": false,
+          "status": "OK"
+        },
+        {
+          "id": "notice-six-calendar-2026",
+          "moved": false,
+          "status": "OK"
+        },
+        {
+          "id": "notice-six-calendar-2027",
+          "moved": false,
+          "status": "OK"
+        },
+        {
+          "id": "notice-sse-closed",
+          "moved": false,
+          "status": "OK"
+        },
+        {
+          "id": "notice-xinhua-state-council-2027",
+          "moved": false,
+          "status": "OK"
+        }
+      ],
+      "verdict": "MOVED"
+    },
+    "issuer-specs": {
+      "degraded": [],
+      "sources": [
+        {
+          "changes": [
+            "sha256"
+          ],
+          "gone_line_count": 11,
+          "id": "spec-basistheory-allowances",
+          "moved": true,
+          "new_line_count": 25,
+          "new_lines": [
+            "Agents",
+            "Creates the allowance and initializes a rail for each enabled payment method rail. On a standard allowance, spt needs no cardholder verification. Check both status and credential_formats before minting.",
+            "\"network_business_profile\": \"np_acme_store\",",
+            "BT-MERCHANT-ID | No | Tenant merchant UUID. Use the same value throughout the flow.",
+            "network_business_profile | Conditional | string | Stripe Business Network Profile ID of the seller. Required for Stripe tokens on a merchant-scoped allowance. Omit it on an open allowance. See Stripe recipients",
+            "expires_at | Yes | string | ISO 8601 date-time strictly in the future. For Visa, keep a one-time allowance within 30 days: Visa refuses a longer one, and on Visa Intelligent Commerce V2 only at the first mint, after the customer has verified. A recurring allowance can run longer",
+            "recurring | No | object | Makes the allowance a standing mandate for repeat purchases. Visa only. See recurring allowances",
+            "Unknown properties are rejected with 400 VALIDATION_ERROR.",
+            "Stripe Recipients\u200b",
+            "If you know the seller and need a Stripe token, set network_business_profile alongside merchant when you create the allowance. Use the seller's exact, case-sensitive ID. It starts with np_, nbp_, or profile_, followed by one to 64 letters, digits, or underscores. Each identifier or Stripe MPP reques",
+            "You cannot add or change the profile later. If a scoped allowance lacks a profile, even an active spt rail lists no Stripe credential formats. Create a new allowance with both fields to issue Stripe tokens. Other supported formats remain available on their own rails.",
+            "agentic-token / vic | Preferred merchant name when scoped. V2 sends the mandate on the first mint. | display_name | Name and URL, plus country and category code when present",
+            "Recurring Allowances\u200b",
+            "For repeated purchases on an eligible Visa payment method, include \"recurring\": { \"frequency\": \"monthly\" } at creation. The frequency is fixed. Choose daily, weekly, monthly, yearly, or until_expiry. Basis Theory subtracts each mint from amount_available. That balance never resets. Visa also receive",
+            "For a periodic frequency, a second mint in the same period can return 409 RECURRING_FREQUENCY_EXCEEDED. The API releases the reservation. Wait until the next period to request another credential. until_expiry has no per-period limit. A merchant billing a stored credential initiates a separate transa",
+            "Recurring allowances require a payment method provisioned on Visa Intelligent Commerce V2. Use agentic-token with vic. Unsupported rails such as spt return error with RECURRING_NOT_SUPPORTED. If no rail supports recurrence, creation returns 400 RECURRING_NOT_SUPPORTED. Retrying an unsupported rail c",
+            "Errors: 400 VALIDATION_ERROR, 400 NO_ACTIVE_RAILS, 400 RECURRING_NOT_SUPPORTED, 400 PAYMENT_METHOD_DELETED, 404 PAYMENT_METHOD_NOT_FOUND, 404 AGENT_NOT_FOUND, 409 IDEMPOTENCY_CONFLICT, 409 IDEMPOTENCY_IN_PROGRESS, 409 CREATE_OUTCOME_UNKNOWN, 409 PAYMENT_METHOD_DELETE_IN_PROGRESS.",
+            "At least one of the three is required. Sending {} returns 400 VALIDATION_ERROR without contacting any provider; sending no body at all returns 400 INVALID_BODY. Every other field, including merchant, network_business_profile, recurring, and metadata, is immutable and rejected. An open allowance cann",
+            "A change sends the Visa vic rail back to pending_verification. Verify the rail again before minting. On V2, a change replaces the Visa mandate and cancels the existing instruction if one was issued. Check for any subscriptions using it before editing. Mastercard and spt rails keep their status.",
+            "Errors: 400 VALIDATION_ERROR, 400 RAIL_NOT_FOUND, 400 RAIL_NOT_ACTIVE when the matching payment method rail is not enabled, 400 RECURRING_NOT_SUPPORTED, 400 ALLOWANCE_CANCELLED, 400 ALLOWANCE_EXPIRED, 400 PAYMENT_METHOD_DELETED, 404 ALLOWANCE_NOT_FOUND, 409 when another operation on the payment meth",
+            "network_business_profile | string | The Stripe recipient fixed at creation, when supplied",
+            "recurring | object | Present on a recurring allowance. Contains frequency",
+            "active | Mint a format listed in credential_formats. An empty list means this rail has no available format for the allowance.",
+            "error | Setup failed. Check error.code before retrying. Retrying cannot fix RECURRING_NOT_SUPPORTED.",
+            "Last updated on Dec 30, 2026"
+          ],
+          "previous_sha256": "32baee46bdd442368e1d0231297b74d843b5922d016de7a10e9d55ec99a0c481",
+          "sha256": "3b1f59f55bbae0d61621deda26441eb87aa98494dd104a3243606821b8d62796",
+          "status": "OK"
+        },
+        {
+          "id": "spec-crossmint-card-permissions",
+          "moved": false,
+          "status": "OK"
+        },
+        {
+          "id": "spec-nevermined-mandates",
+          "moved": false,
+          "status": "OK"
+        },
+        {
+          "id": "spec-prava-create-session",
+          "moved": false,
+          "status": "OK"
+        },
+        {
+          "id": "spec-prava-mandate-get",
+          "moved": false,
+          "status": "OK"
+        },
+        {
+          "id": "spec-reap-recurring-purchases",
+          "moved": false,
+          "status": "OK"
+        },
+        {
+          "id": "spec-skyfire-example-pay-token",
+          "moved": false,
+          "status": "OK"
+        },
+        {
+          "id": "spec-skyfire-kyapay-datatracker",
+          "moved": false,
+          "status": "OK"
+        },
+        {
+          "id": "spec-skyfire-kyapay-draft-04",
+          "moved": false,
+          "status": "OK"
+        },
+        {
+          "id": "spec-stripe-currencies",
+          "moved": false,
+          "status": "OK"
+        },
+        {
+          "id": "spec-stripe-issued-token-object",
+          "moved": false,
+          "status": "OK"
+        }
+      ],
+      "verdict": "MOVED"
+    },
+    "kill-trigger": {
+      "degraded": [],
+      "sources": [
+        {
+          "hits": [],
+          "id": "agt-commits",
+          "moved": false,
+          "other_new_count": 0,
+          "status": "OK"
+        },
+        {
+          "hits": [],
+          "id": "agt-releases",
+          "moved": false,
+          "other_new_count": 0,
+          "status": "OK"
+        },
+        {
+          "hits": [],
+          "id": "cf-blog",
+          "moved": false,
+          "other_new_count": 0,
+          "status": "OK"
+        },
+        {
+          "hits": [],
+          "id": "cf-changelog",
+          "moved": false,
+          "other_new_count": 0,
+          "status": "OK"
+        }
+      ],
+      "verdict": "QUIET"
+    },
+    "mcp-registry": {
+      "degraded": [],
+      "sources": [
+        {
+          "hits": [],
+          "id": "mcp-commits",
+          "moved": false,
+          "other_new_count": 0,
+          "status": "OK"
+        },
+        {
+          "changes": [],
+          "id": "mcp-pr-2133",
+          "moved": false,
+          "status": "OK"
+        },
+        {
+          "hits": [],
+          "id": "mcp-pulls-updated",
+          "moved": false,
+          "other_new_count": 1,
+          "status": "OK"
+        }
+      ],
+      "verdict": "QUIET"
+    },
+    "record": {
+      "checks": {
+        "advanced_since_previous": true,
+        "newest_is_expected": true,
+        "newest_is_yesterday": true,
+        "newest_url_ok": true,
+        "no_failed_steps": true,
+        "no_ots_failed": true,
+        "not_late": true,
+        "sequence_not_regressed": true
+      },
+      "degraded": [],
+      "sources": [
+        {
+          "id": "ho-record",
+          "moved": false,
+          "status": "OK"
+        }
+      ],
+      "verdict": "OK"
+    },
+    "x402-issues": {
+      "degraded": [],
+      "sources": [
+        {
+          "hits": [
+            {
+              "date": "2026-12-30T14:31:01Z",
+              "hit_terms": [],
+              "html_url": "https://github.com/giskard09/argentum-core/commit/0230640ce1fbdcb343091790d3e3655b708a478e",
+              "sha": "0230640ce1fbdcb343091790d3e3655b708a478e"
+            },
+            {
+              "date": "2026-12-30T14:09:33Z",
+              "hit_terms": [],
+              "html_url": "https://github.com/giskard09/argentum-core/commit/06632947c75d528c8be60b45b7f00deedde9b2af",
+              "sha": "06632947c75d528c8be60b45b7f00deedde9b2af"
+            },
+            {
+              "date": "2026-12-30T14:47:08Z",
+              "hit_terms": [],
+              "html_url": "https://github.com/giskard09/argentum-core/commit/6e969ab8409d732cb02fd01516b021ca2b8c713a",
+              "sha": "6e969ab8409d732cb02fd01516b021ca2b8c713a"
+            },
+            {
+              "date": "2026-12-30T14:38:02Z",
+              "hit_terms": [],
+              "html_url": "https://github.com/giskard09/argentum-core/commit/806a48c9090ef0da5df2f9644f1d10e26f030606",
+              "sha": "806a48c9090ef0da5df2f9644f1d10e26f030606"
+            },
+            {
+              "date": "2026-12-30T00:56:02Z",
+              "hit_terms": [],
+              "html_url": "https://github.com/giskard09/argentum-core/commit/9dfa0641643dea79ab0dfab254f5c18ad6d76451",
+              "sha": "9dfa0641643dea79ab0dfab254f5c18ad6d76451"
+            }
+          ],
+          "id": "argentum-core-commits",
+          "moved": true,
+          "other_new_count": 0,
+          "status": "OK"
+        },
+        {
+          "hits": [],
+          "id": "argentum-core-releases",
+          "moved": false,
+          "other_new_count": 0,
+          "status": "OK"
+        },
+        {
+          "changes": [],
+          "id": "x402-issue-2291",
+          "moved": false,
+          "status": "OK"
+        },
+        {
+          "changes": [],
+          "id": "x402-issue-2332",
+          "moved": false,
+          "status": "OK"
+        },
+        {
+          "changes": [],
+          "id": "x402-issue-2357",
+          "moved": false,
+          "status": "OK"
+        }
+      ],
+      "verdict": "MOVED"
+    }
+  },
+  "previous_date": "2026-12-29",
+  "schema": "ho-radar-summary/1"
+}
