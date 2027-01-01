@@ -1,0 +1,455 @@
+{
+  "date": "2027-01-01",
+  "exit_code": 0,
+  "generated_at": "2027-01-01T17:39:57Z",
+  "monitors": {
+    "exchange-notices": {
+      "degraded": [],
+      "sources": [
+        {
+          "id": "notice-asx-trading-calendar",
+          "moved": false,
+          "status": "OK"
+        },
+        {
+          "id": "notice-b3-holidays",
+          "moved": false,
+          "status": "OK"
+        },
+        {
+          "changes": [
+            "sha256"
+          ],
+          "gone_line_count": 331,
+          "id": "notice-borsaistanbul-holidays",
+          "moved": true,
+          "new_line_count": 573,
+          "new_lines": [
+            "\ufffd\b\u0000\u0000\u0000\u0000\u0000\u0004\u0003\ufffd\ufffd[s\ufffdH\ufffd.\ufffd>\ufffd\u0002\ufffd",
+            "k\ufffdL\ufffd!\u0012\ufffd\ufffdmy\ufffd\ufffd\ufffdo\ufffdY\u0017\ufffd\ufffd\ufffd\u000e\u0005.E\u0012\u0016\b\ufffd\u0000(\ufffd\ufffd\ufffd\ufffd\ufffd \ufffd\ufffd\ufffd~",
+            "v\ufffd^\ufffd\ufffdi\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd",
+            "\u0000q#\u0005\ufffd\ufffd<k\ufffd;:,\u0012,deee}\ufffdU\ufffd\ufffd\ufffd\ufffd_\ufffdNv/>\ufffd\ufffdK\ufffd`l\ufffd|A\ufffdJ\ufffd\ufffd",
+            "\ufffdk\u0329I\ufffd\ufffdm\ufffd\ufffd\ufffd\ufffdI\u0013\ufffd",
+            "\ufffd\ufffd\ufffd;|\ufffd\ufffd\ufffd\ufffd\u007f^\ufffd\ufffd\ufffd\ufffd\u0598\ufffd",
+            "\ufffd\ufffd\u001a\ufffdd\ufffd\ufffd\ufffd\u0158\u0005\ufffd\ufffdhc\ufffd]\u001b\ufffd\ufffd\ufffdf\ufffdo\u0005L\ufffda\ufffd5\ufffd",
+            "-\ufffd\\P5\\'`N\ufffd]3\u000e\ufffd\ufffd\ufffdo\ufffd\ufffd\ufffd\ufffdp\ufffd\ufffd\u0457\u059b\ufffd?=\u0018\ufffd\ufffd\u000e\u001b\ufffd\ufffdx\ufffd\ufffd\u029bv\ufffd",
+            "\ufffd\ufffd\ufffdFM\ufffd\ufffd\u050d\ufffd\ufffd\ufffd",
+            "oO\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd`f\ufffd\ufffd[_}\ufffd\u001a\u000f\ufffdl\ufffd~f\ufffd\ufffd\ufffd\ufffdq\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd*\ufffd.\ufffdX\ufffd\ufffd[\ufffd\u0015\ufffd\ufffd\u0000\ufffd4\ufffd\ufffd\ufffdG\ufffd\u0015f\ufffd\ufffd\ufffd\u0002",
+            "L\ufffd3\u007f[\ufffd\u0006\ufffdox\u0574\ufffd\ufffd\ufffd\ufffd=\ufffdv\ufffd\ub7e5[\ufffd",
+            "F\ufffd%\ufffd\ufffd\ufffdW\ufffdxQ\u0017\u057f\ufffd-\ufffdZ\ufffdvi\ufffd\ub839vM\u001aAn\u06f5Hb\ufffd\ufffd\ufffd[\ufffd\ufffd\ufffd\ufffd\ufffd\u0007\ufffd\ufffdO\ufffd-\ufffd",
+            "\u05d9Sw\u0007\u0010\ufffd\ufffd\ufffd\ufffd\u0235-S\ufffd\ufffd\ufffd]s\ufffd\ufffd\ufffd\ufffd\u0002\ufffdZ\ufffdb\ufffd}k\ufffd",
+            "\ufffd\u0015dQ\ufffd\ufffd`\ufffd\ufffd\u032f\u001bS?\u0000\u007f)\ufffd\ufffd\u07ee\ufffd\ufffd\ufffd\u000e\u076d\ufffd3\ufffdw\ufffd\ufffds'\ufffd",
+            "f\\]H\u0001\ufffdH%\u0012",
+            "\u007f\u00126Wz\ufffdl.W\ufffd\u053bS\u000f\"\ufffd\ufffdeM)\ufffd\ufffd\u0006V`/eG\ufffd\u007f\ufffdW\ufffdM\ufffd\u007f\ufffd\u03f0\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffdn-h\"\ufffdniF\ufffd\u0014.\ufffd\ufffd\ufffd*b\ufffd\ufffd\ufffd`6I",
+            "\ufffd\ufffd\ufffd\ufffd21=\ufffd'!\ufffdn#1\ufffdS\ufffd\u007fc\ufffd\ufffd]\ufffd\ufffd\u0010\u0188Y\ufffdQ\ufffd\ufffd\ufffd\ufffd\ufffd\u0002\ufffdf'K\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd5\u0002\u060e\\\ufffd\b;\ufffd\u0004\ufffd\u00180a&j",
+            "\ufffd\u0016!\ufffd(\ufffdFs\ufffd\u0011\ufffd\ufffd\u0003\ufffdb\ufffdi\ufffd\u0012\ufffd\u0003o",
+            "\u0265\ufffd\ufffdX\ufffdv\ufffd\ufffd\ufffd(\ufffd\ufffdn\ufffd\ufffd\ufffd2\ufffd\u033f<\ufffd,\ufffd",
+            "\b/|\ufffd",
+            "\ufffdV\ufffd\ufffd",
+            "\ufffdaa\ufffdDc\ufffd\ufffd\ufffd\ufffd\u0007\u001a\u023a\ufffd\u0016\ufffd\ufffdI\u0515\ufffd5.\ufffd\ufffd\ufffdcn\ufffd-\ufffds}w\u0010\ufffd\u03e0\u0007V\ufffd[email]\ufffds\ufffd\u0000M \ufffd\u0013V\ufffdlE\u0019\ufffd\ufffd?\ufffd\ufffd\u0000\u0016\ufffd\ufffd\ufffdS\u01c6\ufffd(C\ufffd\ufffdR\u0019\ufffd",
+            "!\ufffd\u000f\ufffd\ufffd9\ufffdY4\ufffd_\ufffd\ufffd",
+            "\ufffdfs\ufffd\ufffdG\ufffd\ufffd\ufffd\ufffd\u0334\ufffd\ufffdf\ufffdH_ @[handle]\ufffd\u000f\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd7\ufffd",
+            "t\ufffd=\ufffdz|\ufffdi\ufffdO\ufffd?\\N\ufffd\ufffd\ufffduv\ufffd\ufffd",
+            "\ufffd\ufffd\ufffd\ufffd4\u001aW\ufffd\ufffd\ufffd[(\ufffd7\ufffd\u0641\ufffd\ufffd\ufffd\ufffd6\ufffd\ufffdL\ufffd\u0002\ufffd\ufffd\ufffd\u00ff\ufffdN\ufffdN\ufffd'\u007fn9\ufffd=5Q\ufffd\u075d}yp0\ufffd0\ufffd?\ufffd\ufffd\ufffd\ufffdm4\ufffdM\u07a8>\ufffd\ufffd\ufffd\ufffd\ufffd)h\ufffd\ufffd\ufffdo\ufffd\ufffdEk\ufffd\ufffd\ufffd",
+            "\ufffd\ufffdk\ufffd\ufffd^\ufffd\u001b\ufffd\ufffd\u02cf\ufffd\ufffd\ufffd;\ufffdy5\ufffdm\u007f\ufffd\ufffdgw\ufffd",
+            "L]\ufffd\ufffd\ufffd\ufffd\u1de3\ufffd\ufffd\ufffd\ufffdV\ufffd\ufffd=\ufffd\ufffd\ufffdt=\ufffd\ufffd{\ufffd",
+            "\ufffd.}c\ufffd\u007f\ufffd\ufffd\ufffdQ",
+            "\ufffd\ufffd\ufffd\ufffdz\ufffd\ufffdoY\ufffd;\ufffd\ufffdU\ufffd\ufffd\ufffd7g\ufffd\ufffd\ufffd\u001b\ufffd\ufffd\u36f3F\ufffd\ufffd:\ufffd;~\ufffd\ufffd\ufffd^\ufffd8\ufffd\ufffd{\ufffd\ufffd\ufffdup\u07d8",
+            "\ufffdI\ufffd\u07b1\u000f_ \ufffdY'\u05ab\ufffd_\ufffd\ufffdo\u01dd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd_ \ufffd",
+            "L\u052b\ufffd\ufffdc\ufffd\ufffdG\ufffd\ufffd\ufffd\u071c\ufffd{\ufffd\u0017\ufffd\ufffdt\ufffd\ufffd\ufffd\u000f#\ufffds\ufffd\ufffd\ufffd\ufffd_\ufffdo\ufffdC\ufffd\u03bb\ufffd\ufffd\ufffd\ufffd\u0007\u0018\ufffd)",
+            "]\ufffd\ufffd\u0193\ufffdhOsv\ufffd\ufffd'w\ufffd\ufffdT\ufffdw\ufffd^>\ufffd\ufffd^\uef37\ufffd\ufffd~p|tc\ufffd\ufffd`p\u07fa\ufffd\ufffd]U\ufffd{lK\ufffd4",
+            "}",
+            "t\ufffdy\ufffd\ufffd\ufffd\ufffdh~\ufffdh\ufffd\ufffdEp9y\ufffd6\ufffdw\u000e\ufffdO\u000e\ufffd[\u0799p\ufffd\ufffd\ufffd\ufffdf\u06fa\ufffd",
+            "h\ufffd\ufffd\ufffdUZ#+l\ufffd",
+            "\u0005F\ufffd\ufffd\ufffdn\ufffd\ufffd\ufffd5\ufffd\ufffd\ufffd\u0007\ufffd\ufffd;",
+            "\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffdn$\u0014O\ufffd\ufffdx\ufffd(\ufffdox\ufffd$\bAT\ufffdL\ufffd\ufffd\ufffd\u007f\ufffd <\ufffdgiz\ufffd \ufffd6\ufffd\ufffd\u0011\ufffd\ufffd\ufffd\u0007A`9C_\ufffde_\ufffd^\ufffdh\ufffd\ufffd\ufffd\ufffd\ufffd\u001a)\ufffd%\u0720\ufffd_\ufffdg\ufffd\ufffd)\ufffd\ufffd\ufffd9\ufffd\ufffd1\ufffd<\ufffd\u04e7\ufffd\ufffd\ufffd\ufffd\ufffd\ufffdz\ufffd\ufffd\u0089 \ufffd\ufffd;\ufffd\ufffdrj\ufffd\u0007\ufffd\ufffd\ufffdg5\ufffd?\ufffd\ufffd\ufffd\ufffd\ufffd\u00e2\ufffd!\ufffdp\ufffd?P\ufffd=\ufffd4{\ufffd\ufffd0v\ufffd{bc\ufffdh4\ufffd\ufffd?\ufffd`V\ufffd\ufffd{",
+            "\u007f\ufffdo\ufffd\ufffdyp\ufffdj\ufffd\u0270\ufffdz\ufffdv=\u077d\ufffdf\ufffd\u0013\u0340\ufffd\ufffd\u001b[\ufffd\ufffd\ufffd7<\ufffd=\ufffd\ufffd\u000f\ufffd",
+            "H\ufffd\u0007n\ufffd\ufffd\u007fPK=\u0018<w"
+          ],
+          "previous_sha256": "3cc7165afff3b9d392982caedcd5059ca121bcd98fa467593546571c8d8948ee",
+          "sha256": "c53b2a78abeaa9df4d3ebe7d518651cdcc6c613abe44266363c12babcf870c84",
+          "status": "OK"
+        },
+        {
+          "id": "notice-borsaitaliana-calendar",
+          "moved": false,
+          "status": "OK"
+        },
+        {
+          "changes": [
+            "sha256"
+          ],
+          "gone_line_count": 13,
+          "id": "notice-cboe-holidays-csv",
+          "moved": true,
+          "new_line_count": 1,
+          "new_lines": [
+            "# Generated: 2027:01:01 00:00:58"
+          ],
+          "previous_sha256": "458ac1be4235b9ccde72114e905bf741de3f115f8b771ec8272f764dc5a41fe9",
+          "sha256": "31258319055d11ee65b72780b3cb6e54745902a0d92b17874063cd934cf83282",
+          "status": "OK"
+        },
+        {
+          "changes": [
+            "sha256"
+          ],
+          "gone_line_count": 14,
+          "id": "notice-cboe-options-hours",
+          "moved": true,
+          "new_line_count": 1,
+          "new_lines": [
+            "\u00a92027 Cboe Exchange, Inc. All rights reserved."
+          ],
+          "previous_sha256": "af09dd7daff3d578654e784677bf6e6af28c1cb5108cb61e2ff835b45478147c",
+          "sha256": "3780e30e15cb16ed28ccf506417d1883ae7735cf6c5e865700ab4e86c598abb2",
+          "status": "OK"
+        },
+        {
+          "id": "notice-dfm-circular-03-2026",
+          "moved": false,
+          "status": "OK"
+        },
+        {
+          "id": "notice-dfm-circular-05-2026",
+          "moved": false,
+          "status": "OK"
+        },
+        {
+          "id": "notice-dfm-circular-06-2026",
+          "moved": false,
+          "status": "OK"
+        },
+        {
+          "id": "notice-dfm-circular-08-2026",
+          "moved": false,
+          "status": "OK"
+        },
+        {
+          "id": "notice-dfm-circular-09-2026",
+          "moved": false,
+          "status": "OK"
+        },
+        {
+          "id": "notice-dfm-circular-11-2026",
+          "moved": false,
+          "status": "OK"
+        },
+        {
+          "id": "notice-dfm-circular-12-2025",
+          "moved": false,
+          "status": "OK"
+        },
+        {
+          "id": "notice-employment-nz-holidays",
+          "moved": false,
+          "status": "OK"
+        },
+        {
+          "changes": [
+            "sha256"
+          ],
+          "gone_line_count": 1,
+          "id": "notice-euronext-hours-holidays",
+          "moved": true,
+          "new_line_count": 1,
+          "new_lines": [
+            "\u00a9 2027 Euronext"
+          ],
+          "previous_sha256": "8eeb5b64fd7fd9e889d1799baa50e4f0f37fa8160d8c1ca56778932a5c4520a1",
+          "sha256": "32da9f97bd4ce5c4dc00812395fbdbe84243f9385ad7a458824a4d89ac7fe18f",
+          "status": "OK"
+        },
+        {
+          "id": "notice-govhk-holidays-2026",
+          "moved": false,
+          "status": "OK"
+        },
+        {
+          "id": "notice-govhk-holidays-2027",
+          "moved": false,
+          "status": "OK"
+        },
+        {
+          "id": "notice-govza-public-holidays",
+          "moved": false,
+          "status": "OK"
+        },
+        {
+          "changes": [
+            "sha256"
+          ],
+          "gone_line_count": 2,
+          "id": "notice-hkex-trading-hours",
+          "moved": true,
+          "new_line_count": 0,
+          "new_lines": [],
+          "previous_sha256": "dd30fb6c801086fe888c69efa257bc33ae384fc3aff6391b69846b11cff7720a",
+          "sha256": "96b73818523a35679bfcf6a3ef777ae85f85005ad2b1feef734a88cfc11bed3d",
+          "status": "OK"
+        },
+        {
+          "id": "notice-jpx-calendar",
+          "moved": false,
+          "status": "OK"
+        },
+        {
+          "id": "notice-jpx-trading-hours",
+          "moved": false,
+          "status": "OK"
+        },
+        {
+          "id": "notice-kasi-2026",
+          "moved": false,
+          "status": "OK"
+        },
+        {
+          "id": "notice-kasi-2027",
+          "moved": false,
+          "status": "OK"
+        },
+        {
+          "id": "notice-lse-business-days",
+          "moved": false,
+          "status": "OK"
+        },
+        {
+          "id": "notice-mom-sg-public-holidays",
+          "moved": false,
+          "status": "OK"
+        },
+        {
+          "id": "notice-nyse-hours-calendars",
+          "moved": false,
+          "status": "OK"
+        },
+        {
+          "id": "notice-nzx-holidays-2025-2027",
+          "moved": false,
+          "status": "OK"
+        },
+        {
+          "id": "notice-sgx-rulebook-pn-8-2-1",
+          "moved": false,
+          "status": "OK"
+        },
+        {
+          "id": "notice-six-calendar-2026",
+          "moved": false,
+          "status": "OK"
+        },
+        {
+          "id": "notice-six-calendar-2027",
+          "moved": false,
+          "status": "OK"
+        },
+        {
+          "id": "notice-sse-closed",
+          "moved": false,
+          "status": "OK"
+        },
+        {
+          "id": "notice-xinhua-state-council-2027",
+          "moved": false,
+          "status": "OK"
+        }
+      ],
+      "verdict": "MOVED"
+    },
+    "issuer-specs": {
+      "degraded": [],
+      "sources": [
+        {
+          "id": "spec-basistheory-allowances",
+          "moved": false,
+          "status": "OK"
+        },
+        {
+          "id": "spec-crossmint-card-permissions",
+          "moved": false,
+          "status": "OK"
+        },
+        {
+          "id": "spec-nevermined-mandates",
+          "moved": false,
+          "status": "OK"
+        },
+        {
+          "id": "spec-prava-create-session",
+          "moved": false,
+          "status": "OK"
+        },
+        {
+          "id": "spec-prava-mandate-get",
+          "moved": false,
+          "status": "OK"
+        },
+        {
+          "id": "spec-reap-recurring-purchases",
+          "moved": false,
+          "status": "OK"
+        },
+        {
+          "id": "spec-skyfire-example-pay-token",
+          "moved": false,
+          "status": "OK"
+        },
+        {
+          "id": "spec-skyfire-kyapay-datatracker",
+          "moved": false,
+          "status": "OK"
+        },
+        {
+          "id": "spec-skyfire-kyapay-draft-04",
+          "moved": false,
+          "status": "OK"
+        },
+        {
+          "id": "spec-stripe-currencies",
+          "moved": false,
+          "status": "OK"
+        },
+        {
+          "id": "spec-stripe-issued-token-object",
+          "moved": false,
+          "status": "OK"
+        }
+      ],
+      "verdict": "QUIET"
+    },
+    "kill-trigger": {
+      "degraded": [],
+      "sources": [
+        {
+          "hits": [],
+          "id": "agt-commits",
+          "moved": false,
+          "other_new_count": 0,
+          "status": "OK"
+        },
+        {
+          "hits": [],
+          "id": "agt-releases",
+          "moved": false,
+          "other_new_count": 0,
+          "status": "OK"
+        },
+        {
+          "hits": [],
+          "id": "cf-blog",
+          "moved": false,
+          "other_new_count": 0,
+          "status": "OK"
+        },
+        {
+          "hits": [],
+          "id": "cf-changelog",
+          "moved": false,
+          "other_new_count": 0,
+          "status": "OK"
+        }
+      ],
+      "verdict": "QUIET"
+    },
+    "mcp-registry": {
+      "degraded": [],
+      "sources": [
+        {
+          "hits": [],
+          "id": "mcp-commits",
+          "moved": false,
+          "other_new_count": 0,
+          "status": "OK"
+        },
+        {
+          "changes": [],
+          "id": "mcp-pr-2133",
+          "moved": false,
+          "status": "OK"
+        },
+        {
+          "hits": [],
+          "id": "mcp-pulls-updated",
+          "moved": false,
+          "other_new_count": 3,
+          "status": "OK"
+        }
+      ],
+      "verdict": "QUIET"
+    },
+    "record": {
+      "checks": {
+        "advanced_since_previous": true,
+        "newest_is_expected": true,
+        "newest_is_yesterday": true,
+        "newest_url_ok": true,
+        "no_failed_steps": true,
+        "no_ots_failed": true,
+        "not_late": true,
+        "sequence_not_regressed": true
+      },
+      "degraded": [],
+      "sources": [
+        {
+          "id": "ho-record",
+          "moved": false,
+          "status": "OK"
+        }
+      ],
+      "verdict": "OK"
+    },
+    "x402-issues": {
+      "degraded": [],
+      "sources": [
+        {
+          "hits": [
+            {
+              "date": "2027-01-01T15:11:14Z",
+              "hit_terms": [],
+              "html_url": "https://github.com/giskard09/argentum-core/commit/49de2d80f77b1ec5958afcbab243492b93b7b2e0",
+              "sha": "49de2d80f77b1ec5958afcbab243492b93b7b2e0"
+            },
+            {
+              "date": "2027-01-01T15:04:21Z",
+              "hit_terms": [],
+              "html_url": "https://github.com/giskard09/argentum-core/commit/d8992dbc542da2a86bd01982ba53ec87697de718",
+              "sha": "d8992dbc542da2a86bd01982ba53ec87697de718"
+            }
+          ],
+          "id": "argentum-core-commits",
+          "moved": true,
+          "other_new_count": 0,
+          "status": "OK"
+        },
+        {
+          "hits": [],
+          "id": "argentum-core-releases",
+          "moved": false,
+          "other_new_count": 0,
+          "status": "OK"
+        },
+        {
+          "changes": [],
+          "id": "x402-issue-2291",
+          "moved": false,
+          "status": "OK"
+        },
+        {
+          "changes": [],
+          "id": "x402-issue-2332",
+          "moved": false,
+          "status": "OK"
+        },
+        {
+          "changes": [],
+          "id": "x402-issue-2357",
+          "moved": false,
+          "status": "OK"
+        }
+      ],
+      "verdict": "MOVED"
+    }
+  },
+  "previous_date": "2026-12-31",
+  "schema": "ho-radar-summary/1"
+}
